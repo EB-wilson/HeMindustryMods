@@ -35,7 +35,7 @@
     "hidden": false,
     "author": "Catser",
     "lastUpdated": "2026-11-25T03:18:30Z",
-    "stars": 278,
+    "stars": 279,
     "minGameVersion": "156.2",
     "hasScripts": false,
     "hasJava": false,
@@ -118,7 +118,7 @@
     "version": "4.0.6.3",
     "hidden": false,
     "author": "RAdea.exe",
-    "lastUpdated": "2026-11-29T09:24:25Z",
+    "lastUpdated": "2026-11-29T16:37:55Z",
     "stars": 164,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -483,7 +483,7 @@
     "hidden": false,
     "author": "DeerCarbonate",
     "lastUpdated": "2026-11-27T04:59:34Z",
-    "stars": 55,
+    "stars": 56,
     "minGameVersion": "160",
     "hasScripts": true,
     "hasJava": false,
@@ -510,7 +510,7 @@
     "version": "2.1.3.1",
     "hidden": false,
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2026-11-29T14:59:48Z",
+    "lastUpdated": "2026-11-29T17:16:37Z",
     "stars": 52,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -1151,10 +1151,10 @@
     "repo": "determination-wind/logicsugar",
     "internalName": "logicsugar",
     "name": "Logic Sugar",
-    "version": "5.13.1",
+    "version": "6.0.0",
     "hidden": true,
     "author": "DeterMination-Wind",
-    "lastUpdated": "2026-11-29T14:52:48Z",
+    "lastUpdated": "2026-11-29T22:29:12Z",
     "stars": 23,
     "minGameVersion": "160.1",
     "hasScripts": false,
@@ -2604,20 +2604,6 @@
     "description": "[#90DBFF]Vanilla Expansion原版扩展[white]的蓝图附属模组\nschematics add‑on for the [#90DBFF]Vanilla Expansion[white] (VE)\n\n[red]需先启用 Vanilla Expansion 模组。\nRequires Vanilla Expansion to be enabled.[white]\n\n本模组主要收录并优化了来自VE模组交流群的一些蓝图，旨在让玩家能更方便地使用。\nThis pack collects and optimizes community schematics to make them easier for players to import and use.\n\n感谢所有为本合集贡献并参与测试的成员！\nThank you to everyone who contributed and helped test the pack!\n\n[accent]最后更新 / Last updated: 2026-11-08[white]"
   },
   {
-    "repo": "alecthe2nd/tantros",
-    "internalName": "tantros",
-    "name": "Tantros",
-    "version": "1.2.2",
-    "hidden": false,
-    "author": "Alecthe2nd, bob26786",
-    "lastUpdated": "2026-11-29T07:29:21Z",
-    "stars": 8,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Breathes life into Tantros, the planet Anuke has ceased working on. This mod is meant to faithfully recreate what Tantros could have been, had work not ceased."
-  },
-  {
     "repo": "stabu-dev/seam",
     "internalName": "seam",
     "name": "Seam",
@@ -2630,6 +2616,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Library mod for running multiple independent worlds in Mindustry."
+  },
+  {
+    "repo": "alecthe2nd/tantros",
+    "internalName": "tantros",
+    "name": "Tantros",
+    "version": "1.2.2",
+    "hidden": false,
+    "author": "Alecthe2nd, bob26786",
+    "lastUpdated": "2026-11-29T17:44:26Z",
+    "stars": 8,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Breathes life into Tantros, the planet Anuke has ceased working on. This mod is meant to faithfully recreate what Tantros could have been, had work not ceased."
   },
   {
     "repo": "mitemi/blastanium",
@@ -3990,20 +3990,6 @@
     "description": "[#ffffff] Sta[][#e6e6e6]rlight[] [#b3b3b3]Hybrid Mapmaking Toolkit[] []\n\n[#cccccc]A hybrid editor combining advanced map generators, terrain editing utilities, visual tools, and workflow features inspired by Map Filter Ext, Testing Utilities, and Better Terrain Gen v2.[]\n\n[#ffffff]Maps made with Starlight remain[] [#b3b3b3]compatible with the original game.[]\n\n[#ffffff] Fea[][#cccccc]tures[]:[]\n\n[#ffffff]- Adv[][#e6e6e6]anced[] [#808080]Generators[] [#666666] -[]\n\n[#b3b3b3]Procedural terrain tools with noise, octaves, falloff, tilt, and distortion controls; water generation with shallow-water, shoal, and depth-warp options; ruin scatter and structured ruins with rooms, corridors, and step controls; and block rotation tools.[]\n\n[#ffffff]- Ter[][#e6e6e6]rain[] [#808080]Editing and Clipboard[] [#666666] -[]\n\n[#b3b3b3]Select, copy, cut, paste, rotate, and flip terrain regions. Save and reuse terrain schemes, use rectangular or shaped brushes, edit cliffs, draw strict 45-degree lines, and work with terrain-focused erase and editing tools.[]\n\n[#ffffff]- Map[][#e6e6e6]Art[], [#808080]Stencils and Image Tools[] [#666666] -[]\n\n[#b3b3b3]Convert images into map terrain or colored-block structures. Place translucent reference stencils over the map to trace or recreate artwork with precision.[]\n\n[#ffffff]- Map[][#e6e6e6]Utilities[] and Editor Workflow[] [#666666] -[]\n\n[#b3b3b3]Additional map-editor utilities and workflow enhancements, including extended editing controls and tools adapted from the UpperUi and Testing Utilities concepts.[]\n\n[#ffffff]- Map[][#e6e6e6]Filter Tools[] [#666666] -[]\n\n[#b3b3b3]Filter and map inspection features based on the Map Filter Ext concept, integrated into the hybrid toolkit.[]\n\n[#ffffff]- Rem[][#e6e6e6]oved Size Limits[] [#666666] -[]\n\n[#b3b3b3]The built-in map-size unlocker removes standard minimum and maximum size restrictions when creating maps.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] Гиб[][#e6e6e6]ридный[] [#b3b3b3]Инструментарий Карт[] []\n\n[#cccccc]Starlight объединяет генераторы карт, инструменты редактирования рельефа, визуальные утилиты и функции рабочего процесса. Вдохновлён и объединяет идеи Map Filter Ext, Testing Utilities и Better Terrain Gen v2.[]\n\n[#ffffff]Карты Starlight[] [#b3b3b3]совместимы с оригинальной игрой.[]\n\n[#ffffff] Возможности:[]\n\n[#ffffff]- Про[][#e6e6e6]двинутые генераторы[] [#808080] -[]\n\n[#b3b3b3]Процедурная генерация рельефа с настройками шума, октав, спада, наклона и искажения; генерация воды с мелководьем, отмелями и искривлением глубины; разброс руин и создание структур с комнатами, коридорами и настройкой шагов; инструменты вращения блоков.[]\n\n[#ffffff]- Ред[][#e6e6e6]актирование рельефа и буфер[] [#808080] -[]\n\n[#b3b3b3]Выделение, копирование, вырезание, вставка, поворот и отражение участков рельефа. Сохранение и повторное использование схем рельефа, прямоугольные и фигурные кисти, редактор скал, линии строго под 45 градусов и инструменты работы с рельефом.[]\n\n[#ffffff]- Мап[][#e6e6e6] арты, трафареты и изображения[] [#808080] -[]\n\n[#b3b3b3]Преобразование изображений в рельеф карты или структуры из цветных блоков. Полупрозрачные трафареты поверх карты помогают точно переносить и обводить изображения.[]\n\n[#ffffff]- Ут[][#e6e6e6]илиты и улучшения редактора[] [#808080] -[]\n\n[#b3b3b3]Дополнительные инструменты и улучшения рабочего процесса редактора карт, включая функции на основе идей UpperUi и Testing Utilities.[]\n\n[#ffffff]- Фи[][#e6e6e6]льтры карты[] [#808080] -[]\n\n[#b3b3b3]Инструменты фильтрации и анализа карты на основе концепции Map Filter Ext, интегрированные в общий гибридный набор инструментов.[]\n\n[#ffffff]- Сня[][#e6e6e6]тие ограничений размера[] [#808080] -[]\n\n[#b3b3b3]Встроенный модуль разблокировки снимает стандартные ограничения минимального и максимального размера создаваемых карт.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] 高级[][#e6e6e6]地图编辑器[] [#b3b3b3]混合工具集[] []\n\n[#cccccc]Starlight 是一款混合地图编辑工具，整合高级地图生成器、地形编辑、视觉工具与编辑流程功能。灵感及部分功能概念来自 Map Filter Ext、Testing Utilities 和 Better Terrain Gen v2。[]\n\n[#ffffff]使用 Starlight 创建的地图[] [#b3b3b3]与原版游戏兼容。[]\n\n[#ffffff] 功能介绍：[]\n\n[#ffffff]- 高级生成器[] [#808080] -[]\n\n[#b3b3b3]程序化地形生成，提供噪声、八度、衰减、倾斜和扭曲参数；水域生成支持浅水、浅滩和深度扭曲；废墟散布与带房间、走廊及步进参数的结构生成；方块旋转工具。[]\n\n[#ffffff]- 地形编辑与剪贴板[] [#808080] -[]\n\n[#b3b3b3]支持地形区域选择、复制、剪切、粘贴、旋转和翻转。可保存并复用地形方案，使用矩形及形状画笔、悬崖编辑器、严格45度直线和专用地形编辑工具。[]\n\n[#ffffff]- 地图绘图、模板与图像工具[] [#808080] -[]\n\n[#b3b3b3]将图像转换为地图地形或彩色方块结构，并通过半透明参考模板辅助精准绘制。[]\n\n[#ffffff]- 编辑器扩展工具[] [#808080] -[]\n\n[#b3b3b3]整合额外地图编辑工具与流程优化功能，包含基于 UpperUi 和 Testing Utilities 概念的扩展能力。[]\n\n[#ffffff]- 地图过滤工具[] [#808080] -[]\n\n[#b3b3b3]整合基于 Map Filter Ext 概念的地图过滤及检查功能，融入统一的混合工具集。[]\n\n[#ffffff]- 解除地图尺寸限制[] [#808080] -[]\n\n[#b3b3b3]内置解锁功能移除创建地图时的标准最小与最大尺寸限制。[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff]⚠ Glory to VI — Brothers and Sisters! []"
   },
   {
-    "repo": "bowen-h0/mindustry-mod-cryon",
-    "internalName": "cryon",
-    "name": "Project Farstar (Cryon)",
-    "version": "24.4.0",
-    "hidden": false,
-    "author": "Bowen-H0",
-    "lastUpdated": "2026-11-28T21:17:59Z",
-    "stars": 4,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\n"
-  },
-  {
     "repo": "cardillan/mlogdevtools",
     "internalName": "mlog-assertions-8",
     "name": "Mlog Dev Tools",
@@ -4018,13 +4004,27 @@
     "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting and filtering variables, copying variables to the clipboard.\n\n[accent]Memory[] screen for inspecting contents of memory blocks, using the same interface as the [accent]Vars[] screen.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom `log` instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
   },
   {
+    "repo": "bowen-h0/mindustry-mod-cryon",
+    "internalName": "cryon",
+    "name": "Project Farstar (Cryon)",
+    "version": "24.4.0",
+    "hidden": false,
+    "author": "Bowen-H0",
+    "lastUpdated": "2026-11-29T20:31:28Z",
+    "stars": 4,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\n"
+  },
+  {
     "repo": "oleksiy1409liut/periodic-overhaul",
     "internalName": "periodic",
     "name": "[P]eri[O]di[C] [O]verh[Au]l",
     "version": "0.14",
     "hidden": false,
     "author": "oleksiy, credits to polish subfarm for some sprites",
-    "lastUpdated": "2026-11-29T11:08:19Z",
+    "lastUpdated": "2026-11-29T21:10:38Z",
     "stars": 4,
     "minGameVersion": "150",
     "hasScripts": false,
@@ -4746,20 +4746,6 @@
     "description": "A companion mod for Kotlin based mods and plugins."
   },
   {
-    "repo": "redeagle0705/shinny-dustry",
-    "internalName": "mshaders",
-    "name": "Mindustry Shaders",
-    "version": "0.2.4",
-    "hidden": true,
-    "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-11-29T13:48:12Z",
-    "stars": 3,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8."
-  },
-  {
     "repo": "determination-wind/pinyinsearchsupport",
     "internalName": "pinyinsearchsupport-dev",
     "name": "PinyinSearchSupport / 拼音搜索支持",
@@ -4772,6 +4758,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
+  },
+  {
+    "repo": "redeagle0705/shinny-dustry",
+    "internalName": "mshaders",
+    "name": "Mindustry Shaders",
+    "version": "0.2.4",
+    "hidden": true,
+    "author": "REDEagle0705, Claude",
+    "lastUpdated": "2026-11-29T21:00:02Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -7826,20 +7826,6 @@
     "description": "osu in mindustry"
   },
   {
-    "repo": "october-maker/tri-mod",
-    "internalName": "triangle",
-    "name": "triangle-mod",
-    "version": "0.2.2.1",
-    "hidden": false,
-    "author": "October",
-    "lastUpdated": "2026-11-29T05:06:23Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
-  },
-  {
     "repo": "fat-bird-owner/gier-java-side",
     "internalName": "gier-java",
     "name": "Gier: Java Side",
@@ -7894,6 +7880,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "This mod adds a multitude of blocks and mechanics to Serpulo.\n  Here are all the new blocks:\n  The mod adds:\n  Waste incinerators\n  Triple Distributor\n  Explosive walls\n  Conveyors\n  Drills...\n  And all of this is in the Serpulo tech tree!"
+  },
+  {
+    "repo": "xenonixq/infinite-snow",
+    "internalName": "infinite-snow",
+    "name": "Infinite Snow",
+    "version": "1.0",
+    "hidden": true,
+    "author": "Xenonix",
+    "lastUpdated": "2026-11-29T15:21:20Z",
+    "stars": 1,
+    "minGameVersion": "146",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "The weather will be only snowy!"
+  },
+  {
+    "repo": "october-maker/tri-mod",
+    "internalName": "triangle",
+    "name": "triangle-mod",
+    "version": "0.2.2.1",
+    "hidden": false,
+    "author": "October",
+    "lastUpdated": "2026-11-29T16:21:04Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9380,20 +9394,6 @@
     "description": "Smart item-line placement for mixed-tech maps while preserving vanilla placement elsewhere."
   },
   {
-    "repo": "arcyde0078/rampant",
-    "internalName": "rampant",
-    "name": "RAMPANT",
-    "version": "0.8.1",
-    "hidden": true,
-    "author": "ARCYDE",
-    "lastUpdated": "2026-11-28T16:16:21Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Умный и учащийся ИИ врагов. Smarter enemy AI that learns as the game goes on."
-  },
-  {
     "repo": "pproton96/pvp-helper",
     "internalName": "pvp-helper",
     "name": "PvP Helper",
@@ -9420,5 +9420,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Часто долгие ожидания волны или запуска завода надоедают, мод better time control решает эту проблему! вы можете ускорять, замедлять время, это бывает очень полезным."
+  },
+  {
+    "repo": "arcyde0078/rampant",
+    "internalName": "rampant",
+    "name": "RAMPANT",
+    "version": "0.9",
+    "hidden": true,
+    "author": "ARCYDE",
+    "lastUpdated": "2026-11-29T16:02:28Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Умный и учащийся ИИ врагов. Smarter enemy AI that learns as the game goes on."
   }
 ]
