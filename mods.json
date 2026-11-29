@@ -202,7 +202,7 @@
     "version": "4.4.4",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2026-11-28T07:19:15Z",
+    "lastUpdated": "2026-11-29T03:06:05Z",
     "stars": 136,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -2156,20 +2156,6 @@
     "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
   },
   {
-    "repo": "qsbich/stell-product",
-    "internalName": "原版拓展",
-    "name": "钢铁工业",
-    "version": "beta2.5",
-    "hidden": false,
-    "author": "Lock创作室",
-    "lastUpdated": "2026-11-28T04:46:36Z",
-    "stars": 10,
-    "minGameVersion": "154",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "当你在在行星发射终端击退最后敌人时，他们小部分部队逃逸到了更遥远的星系，他们用极快的时间打败了原住民，当你发现他们的时候他们早已占领整个星球以及他旁边的卫星\n为维护 赛普勒斯的和平 我们决定出征 科沃德星系 铲除敌人的残党"
-  },
-  {
     "repo": "unionofsovietsocialistrepublics/sporebiomethane",
     "internalName": "jp",
     "name": "Spore biomethane",
@@ -2182,6 +2168,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds New sector, units and buildings to the game, all zerg flavored.\nWhat does this mod offer?\n - Hardmode and normal mode \n - Campain map for serpulo\n - Possibly a new planet?\n - A bunch of zerggy unit and structure\n - Lore\nRemember to star the mod on github if you enjoy it!"
+  },
+  {
+    "repo": "qsbich/stell-product",
+    "internalName": "原版拓展",
+    "name": "钢铁工业",
+    "version": "beta2.5v3",
+    "hidden": false,
+    "author": "Lock创作室",
+    "lastUpdated": "2026-11-29T04:57:30Z",
+    "stars": 10,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "当你在在行星发射终端击退最后敌人时，他们小部分部队逃逸到了更遥远的星系，他们用极快的时间打败了原住民，当你发现他们的时候他们早已占领整个星球以及他旁边的卫星\n为维护 赛普勒斯的和平 我们决定出征 科沃德星系 铲除敌人的残党"
   },
   {
     "repo": "agzam4/mindustry-mod",
@@ -2610,7 +2610,7 @@
     "version": "1.2.2",
     "hidden": false,
     "author": "Alecthe2nd, bob26786",
-    "lastUpdated": "2026-11-28T03:04:40Z",
+    "lastUpdated": "2026-11-29T03:41:00Z",
     "stars": 8,
     "minGameVersion": "160.8",
     "hasScripts": false,
@@ -7798,20 +7798,6 @@
     "description": "Industry, drones, fuel logistics and particle physics for a new planet."
   },
   {
-    "repo": "october-maker/tri-mod",
-    "internalName": "triangle",
-    "name": "triangle-mod",
-    "version": "0.2.2.1",
-    "hidden": false,
-    "author": "October",
-    "lastUpdated": "2026-11-28T11:08:17Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
-  },
-  {
     "repo": "fat-bird-owner/gier-java-side",
     "internalName": "gier-java",
     "name": "Gier: Java Side",
@@ -7838,6 +7824,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Runs one campaign sector per server instance, with a shared campaign folder (sector saves, sector info, research). Server-side only. Part of the multi-sector campaign setup."
+  },
+  {
+    "repo": "kernelitt/osu-mindustry",
+    "internalName": "kernelit-osu-mindustry",
+    "name": "osu!Mindustry",
+    "version": "0.2",
+    "hidden": true,
+    "author": "Kernelit",
+    "lastUpdated": "2026-11-29T03:24:57Z",
+    "stars": 1,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "osu in mindustry"
+  },
+  {
+    "repo": "october-maker/tri-mod",
+    "internalName": "triangle",
+    "name": "triangle-mod",
+    "version": "0.2.2.1",
+    "hidden": false,
+    "author": "October",
+    "lastUpdated": "2026-11-29T05:06:23Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9350,19 +9364,5 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Умный и учащийся ИИ врагов. Smarter enemy AI that learns as the game goes on."
-  },
-  {
-    "repo": "kernelitt/osu-mindustry",
-    "internalName": "kernelit-osu-mindustry",
-    "name": "osu!Mindustry",
-    "version": "0.1",
-    "hidden": true,
-    "author": "Kernelit",
-    "lastUpdated": "2026-11-28T23:31:08Z",
-    "stars": 0,
-    "minGameVersion": "160.3",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "osu in mindustry"
   }
 ]
