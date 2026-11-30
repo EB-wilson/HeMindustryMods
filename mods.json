@@ -7,7 +7,7 @@
     "hidden": false,
     "author": "Yuria & Lao",
     "lastUpdated": "2026-11-16T12:43:18Z",
-    "stars": 651,
+    "stars": 652,
     "minGameVersion": "159.7",
     "hasScripts": false,
     "hasJava": true,
@@ -35,7 +35,7 @@
     "hidden": false,
     "author": "Catser",
     "lastUpdated": "2026-11-25T03:18:30Z",
-    "stars": 279,
+    "stars": 280,
     "minGameVersion": "156.2",
     "hasScripts": false,
     "hasJava": false,
@@ -168,6 +168,20 @@
     "description": "QOL Mod, powerful assists to vanilla gameplay. For destined Mindustry players."
   },
   {
+    "repo": "eschatologue/unlimited-armament-works",
+    "internalName": "uaw",
+    "name": "Unlimited Armament Works",
+    "version": "v0.8",
+    "hidden": false,
+    "author": "Eschatologue",
+    "lastUpdated": "2026-10-04T14:23:40Z",
+    "stars": 142,
+    "minGameVersion": "138",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "UAW is a port and sequel to Heavy Armaments Industries, implementing new unique content to vanilla Mindustry, from more turrets, units, and crafters/factories.\n\nA lot of work and improvements goes into UAW, if you want to show some support or like the content, please give the mod a star on GitHub, Thank you!"
+  },
+  {
     "repo": "stabu-dev/omaloon",
     "internalName": "omaloon",
     "name": "Omaloon",
@@ -182,27 +196,13 @@
     "description": "An ambitious campaign expansion featuring a brand new star system.\n\n[red]⚠️ Stable Build is Outdated ⚠️[]\nThe current stable release doesn't support Mindustry v8. All new features and v8 compatibility are actively being built in [accent]Indev[] (In-Development) snapshots.\n\n[accent]How to play the v8 Indevs:[]\nThe default install button ignores pre-releases. To get the latest content:\n[gray]1.[] Tap [accent]View Releases[] in this menu.\n[gray]2.[] Select the newest [orange]indev[] version.\n[gray]3.[] Install it manually."
   },
   {
-    "repo": "eschatologue/unlimited-armament-works",
-    "internalName": "uaw",
-    "name": "Unlimited Armament Works",
-    "version": "v0.8",
-    "hidden": false,
-    "author": "Eschatologue",
-    "lastUpdated": "2026-10-04T14:23:40Z",
-    "stars": 141,
-    "minGameVersion": "138",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "UAW is a port and sequel to Heavy Armaments Industries, implementing new unique content to vanilla Mindustry, from more turrets, units, and crafters/factories.\n\nA lot of work and improvements goes into UAW, if you want to show some support or like the content, please give the mod a star on GitHub, Thank you!"
-  },
-  {
     "repo": "twcash/aquarion",
     "internalName": "aquarion",
     "name": "Aquarion",
-    "version": "4.4.5",
+    "version": "4.5.1",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2026-11-30T05:39:20Z",
+    "lastUpdated": "2026-11-30T11:05:28Z",
     "stars": 136,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -329,11 +329,25 @@
     "hidden": false,
     "author": "VvSeanGtvV",
     "lastUpdated": "2026-10-05T19:04:11Z",
-    "stars": 78,
+    "stars": 79,
     "minGameVersion": "146",
     "hasScripts": false,
     "hasJava": true,
     "description": "A Mindustry builds including some classic ones are added to Mindustry v7!"
+  },
+  {
+    "repo": "tnmspiroct/exoprosopa",
+    "internalName": "exoprosopa",
+    "name": "Exoprosopa",
+    "version": "0.96",
+    "hidden": false,
+    "author": "TnmSpiroct",
+    "lastUpdated": "2026-11-30T09:43:58Z",
+    "stars": 76,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "  [#93E2EE]Exoprosopa[] adds a new planet, Frostnova, into the game.\n  Frostnova is a deceptively frozen planet. A volatile and hazardous tundra hides a dormant faction, Astral.\n  It has a fully playable campaign with 20 campaign and 11 optional maps. \n  \n  Polished content & linear campaign progression.\n  Contains over 320 pieces of unique content, including blocks, liquids, items, units and specialized guardian.\n  Pure modded without reuse any vanilla content.\n  \n  [accent]If you find any issues or want to gives suggestions\n  feel free to join the Exoprosopa Discord server.\n  Check it on my profile. My username is tnmspiroctmain[].\n  \n  [#93E2EE]Exoprosopa[] is available in the following languages:\n  - English\n  - Indonesian\n  - Russian\n  - Simplified Chinese\n\nEnjoy!"
   },
   {
     "repo": "pointifix/autodrill",
@@ -348,20 +362,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds tools for automatically filling resource patches with drills"
-  },
-  {
-    "repo": "tnmspiroct/exoprosopa",
-    "internalName": "exoprosopa",
-    "name": "Exoprosopa",
-    "version": "0.96",
-    "hidden": false,
-    "author": "TnmSpiroct",
-    "lastUpdated": "2026-11-25T05:36:31Z",
-    "stars": 75,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "  [#93E2EE]Exoprosopa[] adds a new planet, Frostnova, into the game.\n  Frostnova is a deceptively frozen planet. A volatile and hazardous tundra hides a dormant faction, Astral.\n  It has a fully playable campaign with 20 campaign and 11 optional maps. \n  \n  Polished content & linear campaign progression.\n  Contains over 320 pieces of unique content, including blocks, liquids, items, units and specialized guardian.\n  Pure modded without reuse any vanilla content.\n  \n  [accent]If you find any issues or want to gives suggestions\n  feel free to join the Exoprosopa Discord server.\n  Check it on my profile. My username is tnmspiroctmain[].\n  \n  [#93E2EE]Exoprosopa[] is available in the following languages:\n  - English\n  - Indonesian\n  - Russian\n  - Simplified Chinese\n\nEnjoy!"
   },
   {
     "repo": "teamoct/fos",
@@ -672,6 +672,20 @@
     "description": "testbuild.A advance library of mod, contains so many tools and method, please see the usage doc on github.\n\n一个高级的mod开发前置库，提供了很多有用的工具和方法，用法内容请参见github使用文档。"
   },
   {
+    "repo": "retodera/technologium",
+    "internalName": "t",
+    "name": "Technologium",
+    "version": "v0.4",
+    "hidden": false,
+    "author": "[#ff]retodera[] - основатель мода и единственный работающий над ним\n\nА также благодарности:\n\nxDer - генератор идей\n\nПризрак - основатель сервера Дискорд\n\nnadocd - иногда помогает с кодом\n\ngkugfk3 - сделал саундтрек\n\nИ все, кто поставили звёздочку <3",
+    "lastUpdated": "2025-12-31T23:19:03Z",
+    "stars": 41,
+    "minGameVersion": "145",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "<RU>[]\n\n[#00fff2]Technologium[] будет очередным большим модом для Mindustry. Уже многое запланировано, хотя практически ничто из этого не сделано.\n\n\n\nМод будет содержать в себе 2 солнечные системы, может даже больше; множество новых механик, много кампаний, ещё больше блоков, особенно предметов, жидкостей, юнитов и не только.\n\nПока что, только один человек - retodera - работает над модом. Но, если вы хороший спрайтер/кодер, вы можете помочь мне с всем этим. \nЕсли это не так, вы всё ещё можете мотивировать меня, поставив звёздочку на репозитории.\n\nВы также можете присоединиться к нашему говносерверу Дискорд в репозитории.\n\n[#7f7f7f]Мод должен расти.[]\n\n\n\n\n<ENG>[]\n\n[#00fff2]Technologium[] will be another big mod for Mindustry. There's already so much planned, though practically none of it is finished.\n\n\n\nThe mod will contain a whole 2 solar systems, or maybe even more; lots of new mechanics, many campaigns, even more blocks, especially items, liquids, units and not only.\n\nFor now, only one person - retodera - works on the mod. But, if you're a good spriter/coder, you could help me with all of this. \nIf not, you could still motivate me by giving a star on the repository.\n\nYou also could join our shitty Discord server in the repository.\n\n[#7f7f7f]The mod must grow.[]"
+  },
+  {
     "repo": "coaldeficit/moredefences",
     "internalName": "md3",
     "name": "MoreDefences",
@@ -684,20 +698,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "A mod made by [grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[] that overhauls the campaign, significantly modifying [#7457ce]Serpulo[]'s campaign and adding a new planet, [blue]Fieros[].\n\nAmidst the features in this mod are:\n[grey]-[] [accent]18[] New [accent]Turrets[] to defend with\n[grey]-[] [accent]21[] New [accent]Units[] to attack with\n[grey]-[] [accent]16[] New campaign [accent]Sectors[] to play on, including [accent]2 Remakes[] of vanilla sectors\n[grey]-[] [accent]Post-Surge Alloy-tier[] content for Serpulo\n[grey]-[] [accent]12[] New Miscellaneous blocks to mess around with on Serpulo\n\n[#e38a88]⚠ This mod moves Serpulo sectors around without moving their saves, backup your game data in [ SETTINGS > GAME DATA ] before enabling/disabling this mod to prevent campaign corruption if you have any campaign saves. ⚠[]\n\n[grey]Discord: https://discord.gg/9YHA3q8HHq[]"
-  },
-  {
-    "repo": "retodera/technologium",
-    "internalName": "t",
-    "name": "Technologium",
-    "version": "v0.4",
-    "hidden": false,
-    "author": "[#ff]retodera[] - основатель мода и единственный работающий над ним\n\nА также благодарности:\n\nxDer - генератор идей\n\nПризрак - основатель сервера Дискорд\n\nnadocd - иногда помогает с кодом\n\ngkugfk3 - сделал саундтрек\n\nИ все, кто поставили звёздочку <3",
-    "lastUpdated": "2025-12-31T23:19:03Z",
-    "stars": 40,
-    "minGameVersion": "145",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "<RU>[]\n\n[#00fff2]Technologium[] будет очередным большим модом для Mindustry. Уже многое запланировано, хотя практически ничто из этого не сделано.\n\n\n\nМод будет содержать в себе 2 солнечные системы, может даже больше; множество новых механик, много кампаний, ещё больше блоков, особенно предметов, жидкостей, юнитов и не только.\n\nПока что, только один человек - retodera - работает над модом. Но, если вы хороший спрайтер/кодер, вы можете помочь мне с всем этим. \nЕсли это не так, вы всё ещё можете мотивировать меня, поставив звёздочку на репозитории.\n\nВы также можете присоединиться к нашему говносерверу Дискорд в репозитории.\n\n[#7f7f7f]Мод должен расти.[]\n\n\n\n\n<ENG>[]\n\n[#00fff2]Technologium[] will be another big mod for Mindustry. There's already so much planned, though practically none of it is finished.\n\n\n\nThe mod will contain a whole 2 solar systems, or maybe even more; lots of new mechanics, many campaigns, even more blocks, especially items, liquids, units and not only.\n\nFor now, only one person - retodera - works on the mod. But, if you're a good spriter/coder, you could help me with all of this. \nIf not, you could still motivate me by giving a star on the repository.\n\nYou also could join our shitty Discord server in the repository.\n\n[#7f7f7f]The mod must grow.[]"
   },
   {
     "repo": "fat-bird-owner/gier-revitalized",
@@ -1151,10 +1151,10 @@
     "repo": "determination-wind/logicsugar",
     "internalName": "logicsugar",
     "name": "Logic Sugar",
-    "version": "6.0.0",
+    "version": "6.1.2",
     "hidden": true,
     "author": "DeterMination-Wind",
-    "lastUpdated": "2026-11-29T22:36:43Z",
+    "lastUpdated": "2026-11-30T15:39:41Z",
     "stars": 23,
     "minGameVersion": "160.1",
     "hasScripts": false,
@@ -1372,6 +1372,20 @@
     "description": "BETA sandbox only! requires blackhole render by meep of faith"
   },
   {
+    "repo": "tyt-xexebe/qol-control",
+    "internalName": "qol-control",
+    "name": "QoL Control",
+    "version": "7.12",
+    "hidden": true,
+    "author": "TyTxexebe",
+    "lastUpdated": "2026-11-04T18:27:35Z",
+    "stars": 17,
+    "minGameVersion": "159.5",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A lot of useful & QoL features\n\nyou can add your mlog codes in Mindustry directory /files/qol/mlog/ to use them with !mlog\n\nyou can add your regex in Mindustry directory /files/qol/mlog/regex.json to use it in !detector\n\nmore detailed mod info on github page, please give me a star :>\n\ndiscord: @tytxexebe"
+  },
+  {
     "repo": "namakayo/astheriveregenesis",
     "internalName": "arg",
     "name": "A:RG",
@@ -1414,20 +1428,6 @@
     "description": "A mod which allows players to customize campaign difficulty, music and so on.\n一个允许玩家自定义战役难度，音乐等选项的模组。"
   },
   {
-    "repo": "tyt-xexebe/qol-control",
-    "internalName": "qol-control",
-    "name": "QoL Control",
-    "version": "7.12",
-    "hidden": true,
-    "author": "TyTxexebe",
-    "lastUpdated": "2026-11-04T18:27:35Z",
-    "stars": 16,
-    "minGameVersion": "159.5",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "A lot of useful & QoL features\n\nyou can add your mlog codes in Mindustry directory /files/qol/mlog/ to use them with !mlog\n\nyou can add your regex in Mindustry directory /files/qol/mlog/regex.json to use it in !detector\n\nmore detailed mod info on github page, please give me a star :>\n\ndiscord: @tytxexebe"
-  },
-  {
     "repo": "meepoffaith/hallucinogen",
     "internalName": "hallucinogen",
     "name": "Hallucinogen",
@@ -1454,6 +1454,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "\n\n  本模组的战役较难，不适合初次接触此游戏的玩家\n  模组难点体现在：\n波次时间短\n地形复杂\n敌人强大\n建议多多发展后勤资源\n使用发射台来提供源源不断的资源\n-\nThe campaign of this mod is very difficult and not suitable for players who are new to this game\nIt is recommended to have an understanding of the game after clearing the original version before playing this mod\nThe difficulty of the module is reflected in:\nWaves are very short\nComplex terrain\nthe enemy is strong\nIt is recommended to develop more logistical resources\nUse launch pads to provide a steady stream of resources\n------------------创世神起源\n"
+  },
+  {
+    "repo": "namakayo/kratha",
+    "internalName": "kratha",
+    "name": "KRATHA",
+    "version": "0.3",
+    "hidden": false,
+    "author": "namaka",
+    "lastUpdated": "2026-08-22T01:55:38Z",
+    "stars": 15,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "[accent]A Mindustry Java Mod\n\nCurrent version : 0.3"
   },
   {
     "repo": "teamoct/erekir-music",
@@ -1524,20 +1538,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Etigei Exilium offers a fresh and uniquely creative modded experience, featuring two planets and adding 161 blocks, 23 items, 22 units, and 20 sectors. \n\nEstablish colonies on the frozen planet of [sky]Neoulandia[white] and experience its own tech tree, destructible environment, such as destructible trees from which you can harvest timber, emphasis on unit cargo, and unique map design. The entire Neoulandia campaign is intimately interconnected with each map being adjacent and having connections to other maps, branching into economy-focused sectors or classic survival or attack maps. \n\n[orange]Rubiginosus[white] presents a collection of hardcore maps, inspired by Rusted Warfare, initially designed for multiplayer using Serpulo and Erekir technology. These missions have been retrofitted for a campaign experience with unique challenges for each map. Completing the Rubiginosus campaign will unlock a special resource on Neoulandia.\n\n[red]Requires Timber (EDT) as a dependency.\n\n[white]Discord:[blue] https://discord.com/invite/TJKZgr6UDg"
-  },
-  {
-    "repo": "namakayo/kratha",
-    "internalName": "kratha",
-    "name": "KRATHA",
-    "version": "0.3",
-    "hidden": false,
-    "author": "namaka",
-    "lastUpdated": "2026-08-22T01:55:38Z",
-    "stars": 14,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "[accent]A Mindustry Java Mod\n\nCurrent version : 0.3"
   },
   {
     "repo": "routerxdd/icicle-world",
@@ -3976,20 +3976,6 @@
     "description": "idk."
   },
   {
-    "repo": "cardillan/mlogdevtools",
-    "internalName": "mlog-assertions-8",
-    "name": "Mlog Dev Tools",
-    "version": "0.13.0",
-    "hidden": true,
-    "author": "cardillan",
-    "lastUpdated": "2026-11-29T09:29:07Z",
-    "stars": 4,
-    "minGameVersion": "160.5",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting and filtering variables, copying variables to the clipboard.\n\n[accent]Memory[] screen for inspecting contents of memory blocks, using the same interface as the [accent]Vars[] screen.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom `log` instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
-  },
-  {
     "repo": "bowen-h0/mindustry-mod-cryon",
     "internalName": "cryon",
     "name": "Project Farstar (Cryon)",
@@ -4004,20 +3990,6 @@
     "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\n"
   },
   {
-    "repo": "oleksiy1409liut/periodic-overhaul",
-    "internalName": "periodic",
-    "name": "[P]eri[O]di[C] [O]verh[Au]l",
-    "version": "0.14",
-    "hidden": false,
-    "author": "oleksiy, credits to polish subfarm for some sprites",
-    "lastUpdated": "2026-11-29T21:10:38Z",
-    "stars": 4,
-    "minGameVersion": "150",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
-  },
-  {
     "repo": "itzmellory/starlight",
     "internalName": "starlight",
     "name": "Starlight",
@@ -4030,6 +4002,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "[#ffffff] Sta[][#e6e6e6]rlight[] [#b3b3b3]Hybrid Mapmaking Toolkit[] []\n\n[#cccccc]A hybrid editor combining advanced map generators, terrain editing utilities, visual tools, and workflow features inspired by Map Filter Ext, Testing Utilities, and Better Terrain Gen v2.[]\n\n[#ffffff]Maps made with Starlight remain[] [#b3b3b3]compatible with the original game.[]\n\n[#ffffff] Fea[][#cccccc]tures[]:[]\n\n[#ffffff]- Adv[][#e6e6e6]anced[] [#808080]Generators[] [#666666] -[]\n\n[#b3b3b3]Procedural terrain tools with noise, octaves, falloff, tilt, and distortion controls; water generation with shallow-water, shoal, and depth-warp options; ruin scatter and structured ruins with rooms, corridors, and step controls; and block rotation tools.[]\n\n[#ffffff]- Ter[][#e6e6e6]rain[] [#808080]Editing and Clipboard[] [#666666] -[]\n\n[#b3b3b3]Select, copy, cut, paste, rotate, and flip terrain regions. Save and reuse terrain schemes, use rectangular or shaped brushes, edit cliffs, draw strict 45-degree lines, and work with terrain-focused erase and editing tools.[]\n\n[#ffffff]- Map[][#e6e6e6]Art[], [#808080]Stencils and Image Tools[] [#666666] -[]\n\n[#b3b3b3]Convert images into map terrain or colored-block structures. Place translucent reference stencils over the map to trace or recreate artwork with precision.[]\n\n[#ffffff]- Map[][#e6e6e6]Utilities[] and Editor Workflow[] [#666666] -[]\n\n[#b3b3b3]Additional map-editor utilities and workflow enhancements, including extended editing controls and tools adapted from the UpperUi and Testing Utilities concepts.[]\n\n[#ffffff]- Map[][#e6e6e6]Filter Tools[] [#666666] -[]\n\n[#b3b3b3]Filter and map inspection features based on the Map Filter Ext concept, integrated into the hybrid toolkit.[]\n\n[#ffffff]- Rem[][#e6e6e6]oved Size Limits[] [#666666] -[]\n\n[#b3b3b3]The built-in map-size unlocker removes standard minimum and maximum size restrictions when creating maps.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] Гиб[][#e6e6e6]ридный[] [#b3b3b3]Инструментарий Карт[] []\n\n[#cccccc]Starlight объединяет генераторы карт, инструменты редактирования рельефа, визуальные утилиты и функции рабочего процесса. Вдохновлён и объединяет идеи Map Filter Ext, Testing Utilities и Better Terrain Gen v2.[]\n\n[#ffffff]Карты Starlight[] [#b3b3b3]совместимы с оригинальной игрой.[]\n\n[#ffffff] Возможности:[]\n\n[#ffffff]- Про[][#e6e6e6]двинутые генераторы[] [#808080] -[]\n\n[#b3b3b3]Процедурная генерация рельефа с настройками шума, октав, спада, наклона и искажения; генерация воды с мелководьем, отмелями и искривлением глубины; разброс руин и создание структур с комнатами, коридорами и настройкой шагов; инструменты вращения блоков.[]\n\n[#ffffff]- Ред[][#e6e6e6]актирование рельефа и буфер[] [#808080] -[]\n\n[#b3b3b3]Выделение, копирование, вырезание, вставка, поворот и отражение участков рельефа. Сохранение и повторное использование схем рельефа, прямоугольные и фигурные кисти, редактор скал, линии строго под 45 градусов и инструменты работы с рельефом.[]\n\n[#ffffff]- Мап[][#e6e6e6] арты, трафареты и изображения[] [#808080] -[]\n\n[#b3b3b3]Преобразование изображений в рельеф карты или структуры из цветных блоков. Полупрозрачные трафареты поверх карты помогают точно переносить и обводить изображения.[]\n\n[#ffffff]- Ут[][#e6e6e6]илиты и улучшения редактора[] [#808080] -[]\n\n[#b3b3b3]Дополнительные инструменты и улучшения рабочего процесса редактора карт, включая функции на основе идей UpperUi и Testing Utilities.[]\n\n[#ffffff]- Фи[][#e6e6e6]льтры карты[] [#808080] -[]\n\n[#b3b3b3]Инструменты фильтрации и анализа карты на основе концепции Map Filter Ext, интегрированные в общий гибридный набор инструментов.[]\n\n[#ffffff]- Сня[][#e6e6e6]тие ограничений размера[] [#808080] -[]\n\n[#b3b3b3]Встроенный модуль разблокировки снимает стандартные ограничения минимального и максимального размера создаваемых карт.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] 高级[][#e6e6e6]地图编辑器[] [#b3b3b3]混合工具集[] []\n\n[#cccccc]Starlight 是一款混合地图编辑工具，整合高级地图生成器、地形编辑、视觉工具与编辑流程功能。灵感及部分功能概念来自 Map Filter Ext、Testing Utilities 和 Better Terrain Gen v2。[]\n\n[#ffffff]使用 Starlight 创建的地图[] [#b3b3b3]与原版游戏兼容。[]\n\n[#ffffff] 功能介绍：[]\n\n[#ffffff]- 高级生成器[] [#808080] -[]\n\n[#b3b3b3]程序化地形生成，提供噪声、八度、衰减、倾斜和扭曲参数；水域生成支持浅水、浅滩和深度扭曲；废墟散布与带房间、走廊及步进参数的结构生成；方块旋转工具。[]\n\n[#ffffff]- 地形编辑与剪贴板[] [#808080] -[]\n\n[#b3b3b3]支持地形区域选择、复制、剪切、粘贴、旋转和翻转。可保存并复用地形方案，使用矩形及形状画笔、悬崖编辑器、严格45度直线和专用地形编辑工具。[]\n\n[#ffffff]- 地图绘图、模板与图像工具[] [#808080] -[]\n\n[#b3b3b3]将图像转换为地图地形或彩色方块结构，并通过半透明参考模板辅助精准绘制。[]\n\n[#ffffff]- 编辑器扩展工具[] [#808080] -[]\n\n[#b3b3b3]整合额外地图编辑工具与流程优化功能，包含基于 UpperUi 和 Testing Utilities 概念的扩展能力。[]\n\n[#ffffff]- 地图过滤工具[] [#808080] -[]\n\n[#b3b3b3]整合基于 Map Filter Ext 概念的地图过滤及检查功能，融入统一的混合工具集。[]\n\n[#ffffff]- 解除地图尺寸限制[] [#808080] -[]\n\n[#b3b3b3]内置解锁功能移除创建地图时的标准最小与最大尺寸限制。[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff]⚠ Glory to VI — Brothers and Sisters! []"
+  },
+  {
+    "repo": "oleksiy1409liut/periodic-overhaul",
+    "internalName": "periodic",
+    "name": "[P]eri[O]di[C] [O]verh[Au]l",
+    "version": "0.14",
+    "hidden": false,
+    "author": "oleksiy, credits to polish subfarm for some sprites",
+    "lastUpdated": "2026-11-30T19:43:53Z",
+    "stars": 4,
+    "minGameVersion": "150",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
+  },
+  {
+    "repo": "cardillan/mlogdevtools",
+    "internalName": "mlog-assertions-8",
+    "name": "Mlog Dev Tools",
+    "version": "0.13.0",
+    "hidden": true,
+    "author": "cardillan",
+    "lastUpdated": "2026-11-30T19:47:02Z",
+    "stars": 4,
+    "minGameVersion": "160.5",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting and filtering variables, copying variables to the clipboard.\n\n[accent]Memory[] screen for inspecting contents of memory blocks, using the same interface as the [accent]Vars[] screen.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom `log` instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4732,20 +4732,6 @@
     "description": "Quick bar + tabbed menu: help builders, build planner, auto mine, auto Heal, speed boost, anti-grief with rebuild, overlays, and user detection."
   },
   {
-    "repo": "xpdustry/kotlin-runtime",
-    "internalName": "kotlin-runtime",
-    "name": "KotlinRuntime",
-    "version": "4.3.9",
-    "hidden": true,
-    "author": "Xpdustry",
-    "lastUpdated": "2026-11-27T15:22:58Z",
-    "stars": 3,
-    "minGameVersion": "157",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A companion mod for Kotlin based mods and plugins."
-  },
-  {
     "repo": "determination-wind/pinyinsearchsupport",
     "internalName": "pinyinsearchsupport-dev",
     "name": "PinyinSearchSupport / 拼音搜索支持",
@@ -4772,6 +4758,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8."
+  },
+  {
+    "repo": "xpdustry/kotlin-runtime",
+    "internalName": "kotlin-runtime",
+    "name": "KotlinRuntime",
+    "version": "4.3.9",
+    "hidden": true,
+    "author": "Xpdustry",
+    "lastUpdated": "2026-11-30T06:34:27Z",
+    "stars": 3,
+    "minGameVersion": "157",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A companion mod for Kotlin based mods and plugins."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -4968,6 +4968,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "一个自娱自乐的模组."
+  },
+  {
+    "repo": "maksimk792/some-music.",
+    "internalName": "some music",
+    "name": "Some Music",
+    "version": "1.0",
+    "hidden": true,
+    "author": "Maksim",
+    "lastUpdated": "2025-04-18T02:51:51Z",
+    "stars": 2,
+    "minGameVersion": "140",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Adds some OST from Infinitode 2 and Portal Stories: Mel"
   },
   {
     "repo": "dx-36/trolldustry",
@@ -5628,20 +5642,6 @@
     "description": "a mod that add tier list as localization\nEnglish only\n"
   },
   {
-    "repo": "hamsterhat/oct-lib",
-    "internalName": "octlib",
-    "name": "Octopus Defence Library",
-    "version": "1.3",
-    "hidden": false,
-    "author": "HamsterHat",
-    "lastUpdated": "2026-11-02T08:36:52Z",
-    "stars": 2,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "No description provided."
-  },
-  {
     "repo": "determination-wind/betterterraingen-v2",
     "internalName": "betterterraingen-v2",
     "name": "Better Terrain Gen V2 / 更自然的地形生成 V2",
@@ -5894,18 +5894,46 @@
     "description": "Red Alert 2 battlefield announcer with the original Sophia (Zofia) voice: waves, base alerts, rally and core-threat detection, manual control marking, unit/building loss reports with callout names, production and high-value target alerts, command-mode unit watch, plus a right-side event feed. 红警2索菲亚语音战场播报:波次/基地警报、敌方集结与核心威胁、单控标点、带具体类别的损失与生产播报、指挥模式单位监控、右侧事件卡片。"
   },
   {
+    "repo": "kernelitt/osu-mindustry",
+    "internalName": "kernelit-osu-mindustry",
+    "name": "osu!Mindustry",
+    "version": "0.2",
+    "hidden": true,
+    "author": "Kernelit",
+    "lastUpdated": "2026-11-29T03:24:57Z",
+    "stars": 2,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "osu in mindustry"
+  },
+  {
     "repo": "newxaky/neowex",
     "internalName": "newex",
-    "name": "NeoWex 1.0.12 J",
-    "version": "1.0.12",
+    "name": "NeoWex v1.0.23 J",
+    "version": "1.0.23",
     "hidden": false,
     "author": "XakyW56",
-    "lastUpdated": "2026-11-30T06:10:38Z",
+    "lastUpdated": "2026-11-30T12:37:52Z",
     "stars": 2,
     "minGameVersion": "157",
     "hasScripts": false,
     "hasJava": true,
     "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
+  },
+  {
+    "repo": "hamsterhat/oct-lib",
+    "internalName": "octlib",
+    "name": "Octopus Defence Library",
+    "version": "1.3",
+    "hidden": false,
+    "author": "HamsterHat",
+    "lastUpdated": "2026-11-30T18:41:41Z",
+    "stars": 2,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "No description provided."
   },
   {
     "repo": "lehanchic/factory-units",
@@ -6214,20 +6242,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Makes Pal.accent color random on each game boot and adds a button to do it from menu. Refresh your style!"
-  },
-  {
-    "repo": "maksimk792/some-music.",
-    "internalName": "some music",
-    "name": "Some Music",
-    "version": "1.0",
-    "hidden": true,
-    "author": "Maksim",
-    "lastUpdated": "2025-04-18T02:51:51Z",
-    "stars": 1,
-    "minGameVersion": "140",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "Adds some OST from Infinitode 2 and Portal Stories: Mel"
   },
   {
     "repo": "cardillan/launchpads",
@@ -7798,34 +7812,6 @@
     "description": "Industry, drones, fuel logistics and particle physics for a new planet."
   },
   {
-    "repo": "kernelitt/osu-mindustry",
-    "internalName": "kernelit-osu-mindustry",
-    "name": "osu!Mindustry",
-    "version": "0.2",
-    "hidden": true,
-    "author": "Kernelit",
-    "lastUpdated": "2026-11-29T03:24:57Z",
-    "stars": 1,
-    "minGameVersion": "160.3",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "osu in mindustry"
-  },
-  {
-    "repo": "fat-bird-owner/gier-java-side",
-    "internalName": "gier-java",
-    "name": "Gier: Java Side",
-    "version": "v1",
-    "hidden": false,
-    "author": "Fat Bird's Owner",
-    "lastUpdated": "2026-11-29T08:23:25Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Java import of gier: revitalized."
-  },
-  {
     "repo": "wu20100210/sector-production-overview",
     "internalName": "sector-production-overview",
     "name": "Sector Production Overview / 区块产量总览",
@@ -7882,20 +7868,6 @@
     "description": "The weather will be only snowy!"
   },
   {
-    "repo": "october-maker/tri-mod",
-    "internalName": "triangle",
-    "name": "triangle-mod",
-    "version": "0.2.2.1",
-    "hidden": false,
-    "author": "October",
-    "lastUpdated": "2026-11-29T16:21:04Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
-  },
-  {
     "repo": "xpdustry/slf4md",
     "internalName": "slf4md",
     "name": "SLF4MD",
@@ -7908,6 +7880,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A basic SLF4J implementation for Mindustry."
+  },
+  {
+    "repo": "fat-bird-owner/gier-java-side",
+    "internalName": "gier-java",
+    "name": "Gier: Java Side",
+    "version": "v1",
+    "hidden": false,
+    "author": "Fat Bird's Owner",
+    "lastUpdated": "2026-11-30T14:04:40Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Java import of gier: revitalized."
+  },
+  {
+    "repo": "october-maker/tri-mod",
+    "internalName": "triangle",
+    "name": "triangle-mod",
+    "version": "0.2.2.1",
+    "hidden": false,
+    "author": "October",
+    "lastUpdated": "2026-11-30T16:00:27Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
