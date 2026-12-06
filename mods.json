@@ -202,7 +202,7 @@
     "version": "4.5.1",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2026-12-05T12:59:13Z",
+    "lastUpdated": "2026-12-06T17:51:56Z",
     "stars": 136,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -482,7 +482,7 @@
     "version": "0.51",
     "hidden": false,
     "author": "DeerCarbonate",
-    "lastUpdated": "2026-12-05T14:07:57Z",
+    "lastUpdated": "2026-12-06T14:45:36Z",
     "stars": 56,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -1680,6 +1680,20 @@
     "description": "The officially acknowledged port of New Console for v147-above.\n\nAdds a console UI superior to the built-in one and the ones provided by any other mods.\nUser-friendly interface, an actual code editor with syntax highlighting and indentation guides, assistance and more:\nA good log panel, execution history - all of that is included in this mod.\n\nIn addition to the console, this mod offers:\n- An ability to save as many scripts as you want and to either execute them or copy to the console\n- An ability to execute scripts when certain events get fired\n- A full-blown file browser (be careful, you can cause real harm with that!)\n\nSee README.md for more info."
   },
   {
+    "repo": "laohuajiofficial/unitarsenal",
+    "internalName": "unit-arsenal",
+    "name": "Unit Arsenal",
+    "version": "1.16.3",
+    "hidden": false,
+    "author": "LaoHuaJi",
+    "lastUpdated": "2026-12-06T12:09:41Z",
+    "stars": 13,
+    "minGameVersion": "160.6",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A mindustry mod which allow customize player's unit via using existing contents."
+  },
+  {
     "repo": "bloody-ocean/bloodyvisual",
     "internalName": "vu",
     "name": "Visual Units",
@@ -1826,7 +1840,7 @@
     "version": "101.5",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-06T06:25:55Z",
+    "lastUpdated": "2026-12-06T14:52:16Z",
     "stars": 12,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -1874,6 +1888,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "the ultimate ratio hell, a designer's challenge"
+  },
+  {
+    "repo": "electricgun/video-to-logic",
+    "internalName": "v2logic",
+    "name": "Video to Logic",
+    "version": "1.07",
+    "hidden": true,
+    "author": "ElectricGun",
+    "lastUpdated": "2025-08-09T13:41:40Z",
+    "stars": 11,
+    "minGameVersion": "138",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "[red]THIS MOD HAS NO GUI\nPLEASE READ THE MOD'S GITHUB PAGE FOR THE TUTORIAL ON HOW TO USE THIS \n\nREQUIRES: electricgun/message-block-commands \n\n This mod allows for the creation of vanilla logic gif schematics"
   },
   {
     "repo": "new-guys5634/mechy-chaos",
@@ -1974,20 +2002,6 @@
     "description": "[#ff0000]Aziris[] is a planet of breathtaking beauty and immense value, coveted by many factions for the rare and powerful [#bf2851]Erythronite Crystals[].\nFor centuries, Aziris has remained in the hands of the [blue]Sentinels[]. Now it is up to you to conquer this planet and seize its resources for yourself.\n\n-------\n\nThis is a WIP mod that adds a new planet, Aziris, with plenty of new content to explore.\nThere isn't a campaign yet, but all mod content can be checked out in sandbox, and you can join the discord for custom maps (and more!):\n\n[purple] https://discord.gg/2qc4WaCreP []\n\nCurrently unavailable for mobile platforms, sorry :/"
   },
   {
-    "repo": "laohuajiofficial/unitarsenal",
-    "internalName": "unit-arsenal",
-    "name": "Unit Arsenal",
-    "version": "1.16.3",
-    "hidden": false,
-    "author": "LaoHuaJi",
-    "lastUpdated": "2026-12-06T12:09:41Z",
-    "stars": 11,
-    "minGameVersion": "160.6",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A mindustry mod which allow customize player's unit via using existing contents."
-  },
-  {
     "repo": "redstonneur1256/mindustry-modlib",
     "internalName": "!mod-library",
     "name": "Mod Library",
@@ -2028,20 +2042,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Important:\n\nThis is an addition to the Enhancement Units mod, which modifies several towers, sometimes improving them, then changing the shooting mechanics to create some kind of balance between units and towers.\n\nPlease pay attention:\n\nThe mod significantly reworks the mechanics of turrets, changes the balance and, in general, can simplify the game without the EU. Don't forget to make a backup in case you don't like the changes that the mod itself makes.\n\nP.S. The mod is made for ALE maps."
-  },
-  {
-    "repo": "electricgun/video-to-logic",
-    "internalName": "v2logic",
-    "name": "Video to Logic",
-    "version": "1.07",
-    "hidden": true,
-    "author": "ElectricGun",
-    "lastUpdated": "2025-08-09T13:41:40Z",
-    "stars": 10,
-    "minGameVersion": "138",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "[red]THIS MOD HAS NO GUI\nPLEASE READ THE MOD'S GITHUB PAGE FOR THE TUTORIAL ON HOW TO USE THIS \n\nREQUIRES: electricgun/message-block-commands \n\n This mod allows for the creation of vanilla logic gif schematics"
   },
   {
     "repo": "electricgun/toggle-editor-mode",
@@ -2114,20 +2114,6 @@
     "description": "[#037300]Eventide is an ambitious mod focused on creating a new campaign with its own unique lore. It takes place on a planet that once teemed with abundant, long-standing life but became a desolate wasteland following a massive catastrophe (though not one devoid of life). The planet is rich in valuable minerals and inhabited by numerous, extremely territorial life-forms.\n\n[#FF0000]Note: The mod is still in early development; many things may change in the future, such as sprites, sounds, enemies, lore, etc.\n\nArachnophobia warning for sensitive individuals.\n\nIf you would like to contribute to the mod in any way, join our Discord server."
   },
   {
-    "repo": "routerxdd/forgotten-depths",
-    "internalName": "fd",
-    "name": "Forgotten Depths",
-    "version": "0.1A",
-    "hidden": false,
-    "author": "Unauthorized",
-    "lastUpdated": "2026-11-18T19:14:45Z",
-    "stars": 10,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Mod themed around game: Corebound by Overcurve\n\nOriginally supposed to be an april fools version of Buried In Ice but i fucked up with deadlines\n\n\nWARNING: Mod is not going to explain its own mechanics directly so... READ THE DAMN DESCRIPTIONS OF BLOCKS please...\n"
-  },
-  {
     "repo": "unionofsovietsocialistrepublics/sporebiomethane",
     "internalName": "jp",
     "name": "Spore biomethane",
@@ -2156,20 +2142,6 @@
     "description": "Novae technologiae modulares. Build your own machines using blocks and modules, and customize it however you like."
   },
   {
-    "repo": "palle00/eclipse-build",
-    "internalName": "eclipse",
-    "name": "ECLIPSE",
-    "version": "1.1.0",
-    "hidden": false,
-    "author": "palle00",
-    "lastUpdated": "2026-12-02T14:08:15Z",
-    "stars": 10,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
-  },
-  {
     "repo": "huanxefh/lovecraftian-laboratory",
     "internalName": "loveclab",
     "name": "Lovecraftian Laboratory",
@@ -2182,6 +2154,34 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
+  },
+  {
+    "repo": "palle00/eclipse-build",
+    "internalName": "eclipse",
+    "name": "ECLIPSE",
+    "version": "1.1.0",
+    "hidden": false,
+    "author": "palle00",
+    "lastUpdated": "2026-12-06T18:50:53Z",
+    "stars": 10,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
+  },
+  {
+    "repo": "routerxdd/forgotten-depths",
+    "internalName": "fd",
+    "name": "Forgotten Depths",
+    "version": "0.1A",
+    "hidden": false,
+    "author": "Unauthorized",
+    "lastUpdated": "2026-12-06T19:26:31Z",
+    "stars": 10,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Mod themed around game: Corebound by Overcurve\n\nOriginally supposed to be an april fools version of Buried In Ice but i fucked up with deadlines\n\n\nWARNING: Mod is not going to explain its own mechanics directly so... READ THE DAMN DESCRIPTIONS OF BLOCKS please...\n"
   },
   {
     "repo": "agzam4/mindustry-mod",
@@ -4018,20 +4018,6 @@
     "description": "idk."
   },
   {
-    "repo": "colorgarden/campaignserverside",
-    "internalName": "campaign server side",
-    "name": "Campaign Server Side",
-    "version": "1.0.0",
-    "hidden": true,
-    "author": "CampaignServerSide",
-    "lastUpdated": "2026-12-02T07:03:03Z",
-    "stars": 4,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands."
-  },
-  {
     "repo": "useroreo/sb-technology",
     "internalName": "sb科技",
     "name": "SB科技",
@@ -4058,6 +4044,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting and filtering variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
+  },
+  {
+    "repo": "colorgarden/campaignserverside",
+    "internalName": "campaign server side",
+    "name": "Campaign Server Side",
+    "version": "1.0.0",
+    "hidden": true,
+    "author": "CampaignServerSide",
+    "lastUpdated": "2026-12-06T20:03:54Z",
+    "stars": 4,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4828,6 +4828,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the gear button in the top-left corner."
+  },
+  {
+    "repo": "oleksiy1409liut/oleksiysstuff",
+    "internalName": "oleksiyresprites",
+    "name": "oleksiy's stuff",
+    "version": "0.15",
+    "hidden": false,
+    "author": "oleskiy",
+    "lastUpdated": "2026-12-06T21:10:00Z",
+    "stars": 3,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS\ndoes he know"
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -5990,20 +6004,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
-  },
-  {
-    "repo": "oleksiy1409liut/oleksiysstuff",
-    "internalName": "oleksiyresprites",
-    "name": "oleksiy's stuff",
-    "version": "0.15",
-    "hidden": false,
-    "author": "oleskiy",
-    "lastUpdated": "2026-12-06T12:25:00Z",
-    "stars": 2,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS\ndoes he know"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -7700,20 +7700,6 @@
     "description": "A planet shrouded in arcane mystery."
   },
   {
-    "repo": "xerxes-anominus/nevix",
-    "internalName": "nevix",
-    "name": "Nevix",
-    "version": "Beta: 0.2.1",
-    "hidden": false,
-    "author": "[#9B59D0]X[#B56BE8]e[#D86FEA]a[#FF69B4]n[]",
-    "lastUpdated": "2026-11-22T00:55:07Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Nevix—a mod inspired by Newex—introduces a turret system with a vast array of upgrade options, opening up an entirely new playstyle."
-  },
-  {
     "repo": "lebrops/sporbels-inventions",
     "internalName": "sporbel's inventions",
     "name": "SporBel's Inventions",
@@ -7754,20 +7740,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Client-side Alt+WASD free camera. Home returns to player."
-  },
-  {
-    "repo": "xerxes-anominus/jpro",
-    "internalName": "java-processor",
-    "name": "JProcessor",
-    "version": "1",
-    "hidden": false,
-    "author": "Xean",
-    "lastUpdated": "2026-11-24T13:32:00Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": ""
   },
   {
     "repo": "akilis81x/fenadi",
@@ -7966,20 +7938,6 @@
     "description": "基本独立于原版内容，请勿与原版混用。\n没做兼容哦，崩了就别怪我啦。\n若是mod本身存在问题，请及时反馈给我，我会非常感谢你的！虽然没什么奖励就是了。\n没有华丽的制作团队，只有作者一人的挣扎..."
   },
   {
-    "repo": "j-n-ix/directional-unit-mindustry-",
-    "internalName": "template-dir-unit",
-    "name": "Directional Unit",
-    "version": "1.1",
-    "hidden": false,
-    "author": "jinx",
-    "lastUpdated": "2026-12-06T10:53:03Z",
-    "stars": 1,
-    "minGameVersion": "146",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "A template of a completely different sprite system used on a unit."
-  },
-  {
     "repo": "wang-0-1/random-enhancement",
     "internalName": "raen",
     "name": " 随机强化  Random Enhancement",
@@ -7992,6 +7950,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "一个给单位或子弹提供随机强化的Java模组\n A Java mod that gives random buffs to units or bullets"
+  },
+  {
+    "repo": "j-n-ix/directional-unit-mindustry-",
+    "internalName": "template-dir-unit",
+    "name": "Directional Unit",
+    "version": "1.1",
+    "hidden": false,
+    "author": "jinx",
+    "lastUpdated": "2026-12-06T14:34:52Z",
+    "stars": 1,
+    "minGameVersion": "146",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A template of a completely different sprite system used on a unit."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9366,20 +9338,6 @@
     "description": "按指定键选择一个建筑，然后按住另一个键框选多个建筑的并以选择批量配置\n默认按键是h和h\n因为anuken没留绝对位置api所以你只能在单人里将处理器配置为同样的连接"
   },
   {
-    "repo": "16626661626236/mod-helper",
-    "internalName": "1662666test",
-    "name": "Mod 制作助手",
-    "version": "2.2.2",
-    "hidden": false,
-    "author": "166",
-    "lastUpdated": "2026-11-21T10:14:49Z",
-    "stars": 0,
-    "minGameVersion": "160.5",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "帮助制作 Mindustry 基础模组的游戏内工具：新建 Mod、编辑、调试武器。Modding help basically 帮助制作基础模组"
-  },
-  {
     "repo": "jstational/bigger-message-block",
     "internalName": "bigger-world-message-block",
     "name": "Bigger world message block",
@@ -9588,5 +9546,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
+  },
+  {
+    "repo": "16626661626236/mod-helper",
+    "internalName": "1662666test",
+    "name": "Mod 制作助手",
+    "version": "2.3.0",
+    "hidden": false,
+    "author": "166",
+    "lastUpdated": "2026-12-06T14:02:47Z",
+    "stars": 0,
+    "minGameVersion": "160.5",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "帮助制作 Mindustry 基础模组的游戏内工具：新建 Mod、编辑、调试武器。Modding help basically 帮助制作基础模组"
   }
 ]
