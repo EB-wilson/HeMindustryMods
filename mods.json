@@ -7,7 +7,7 @@
     "hidden": false,
     "author": "Yuria & Lao",
     "lastUpdated": "2026-12-04T16:14:30Z",
-    "stars": 654,
+    "stars": 655,
     "minGameVersion": "159.7",
     "hasScripts": false,
     "hasJava": true,
@@ -507,15 +507,15 @@
     "repo": "martian238/vanilla-expansion-mod",
     "internalName": "ve",
     "name": "Vanilla Expansion",
-    "version": "2.1.3.1",
+    "version": "2.1.3.3",
     "hidden": false,
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2026-12-05T00:19:08Z",
+    "lastUpdated": "2026-12-06T10:52:53Z",
     "stars": 52,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
-    "description": "[#90DBFF]原版扩展(VE)\n[#90DBFF]Vanilla Expansion\n\n[white]当前版本：[#FF835E]2.1.3.1 - 区块更新第五部分\n[white]Current version: [#FF835E]2.1.3.1 - Sector Update Part 5.\n\n[green]最新可玩区块：镜林潭、霜金河、暗岩哨站、瓜瓤平原\n[green]Newest playable sector: Mirror Swamp, Metallic Glacier, Slate Guardpost, Fruit Flats\n\n[white]当前开发阶段：第二章 - [#ff835e]玛瑞斯\n[white]Current development phase: Chapter 2 - [#ff835e]Maress\n\n[red]请及时跟进版本。\nThe newer the better.\n\n\n反馈请到QQ群：1036743313(7群)\nAlso discuss everything and report issues on Vanilla Expansion's Discord server!\n\n\n[white]增加了少量原版科技树扩展内容以及塞普罗战役、行星发射终端后的一系列新内容。\n\n\n[white]经过一段时间的战役，塞普罗上的敌军已遭受重创，然而这些敌方炮塔与单位只是按照简单逻辑行事的空壳，敌人的活跃部队早在反击开始之前就已通过行星际加速器抵达并驻扎在另一颗星球了。尽快拿下行星发射终端，做好准备，追击敌人。\n[white]Enemies on Serpulo had been almost eradicated now. But these enemy facilities were just simple, unconscious dummies. The real, active army of Crux had already arrived at another planet far away from Serpulo through the interplanetary accelerator, slowly constructing new, more powerful bases there. Capture planetary launch terminal as soon as possible. And then, chase them.\n\n\n[white]注：新内容剧情时期为终端后，占领行星发射终端才能进行新的战役，即使这些区块的难度并不对应终端后。\n[white]Caution: Serpulo campaign (PLT&pre-PLT) fully completion is required.\n\n\n[accent]特别感谢名单：\n[accent]Special thanks:\n\n[accent]·悠闲的小凡[white]（拉进交流群、参与测试等）\n[accent]·Momiji142857[white]（整理并发布蓝图集、制作模组Java版、参与测试、指出地图错误等）\n[accent]·LS[white]（Java多配方工厂前置库）\n[accent]·CN方柠檬FNM[white]（新建队伍JS）\n[accent]·closesnew[white]（激发模组制作、拉进交流群、制作hc版地图）\n[accent]·pardon[white]（多配方工厂教程）\n[accent]·III_埃米伊斯_III[white]（提供Json星球写法参考）\n[accent]·RC-C814[white]（提供数据库排序JS参考）\n[accent]·€dm align[white]（\n[accent]·桜[white]（提供区块图标文件名参考、指出地图错误等）\n[accent]·⌬⌬苏泽[white]（处理autotile贴图）\n[accent]·miner[white]（PartProgress高级写法、Json列表添加写法）\n[accent]·guiY归某人[white]（提供数据库共享内容思路）\n[accent]·希恩斯[white]（参与测试、指出地图错误等）\n[accent]·裙带菜Undaria[white]（提供替换UI图标方法、制作材质包）\n[accent]·牢迁[white]（建筑连锁特性）\n[accent]·燧影[white]（爆混厂贴图）\n[accent]·屑钍.exe[white]（飞碟压制场）\n[accent]·DeepSeek[white]（单位命名、Bundle批量重排）\n[accent]·刘啊庆云[white]\n[accent]·bro只是喜欢猫猫\n[accent]·水桶\n[accent]·玖撧一壹丨\n[accent]·Jimmy\n[accent]·幽灵\n[accent]·一个双管炮\n[accent]·Editors of Mindustry Unofficial Fandom Wiki[white]（Mindustry Lore）\n[accent]·所有参与测试、提出建议和汇报错误的网友们\n\n\n[accent]模组游玩反馈说明：\n[accent]Feedback instructions:\n\n[white]模组的开发、讨论与反馈集中在小凡群及其分群。模组没有开放专属的群，现有的群不限制交流内容。\n反馈问题前，请检查模组版本、游戏版本、内容描述等信息，不要问已在模组文本中给出方案或新版本中已解决的问题，除非方案不可用、不清晰或问题未完全解决。\n模组在移动端可能有卡顿甚至装上后无法游戏，这类问题暂无法解决，尽量不要混模。\n模组的某些版本可能含有影响体验的错误或者常见问题，这些错误和问题暂时无法解决，是对应版本的正常现象。请耐心等待修复，不要反馈，否则后果自负。\nThe mod might be laggy on phones. Sometimes it may cause crashes when trying to enter the game. So far, such issues have no solutions. Loading VE together with other large mods is not recommended.\nThere might be issues or problems that cannot be resolved right now. Please wait for later solutions patiently."
+    "description": "[#90DBFF]原版扩展(VE)\n[#90DBFF]Vanilla Expansion\n\n[white]当前版本：[#FF835E]2.1.3.3 - 区块更新第五部分\n[white]Current version: [#FF835E]2.1.3.3 - Sector Update Part 5.\n\n[green]最新可玩区块：镜林潭、霜金河、暗岩哨站、瓜瓤平原\n[green]Newest playable sector: Mirror Swamp, Metallic Glacier, Slate Guardpost, Fruit Flats\n\n[white]当前开发阶段：第二章 - [#ff835e]玛瑞斯\n[white]Current development phase: Chapter 2 - [#ff835e]Maress\n\n[red]请及时跟进版本。\nThe newer the better.\n\n\n反馈请到QQ群：1036743313(7群)\nAlso discuss everything and report issues on Vanilla Expansion's Discord server!\n\n\n[white]增加了少量原版科技树扩展内容以及塞普罗战役、行星发射终端后的一系列新内容。\n\n\n[white]经过一段时间的战役，塞普罗上的敌军已遭受重创，然而这些敌方炮塔与单位只是按照简单逻辑行事的空壳，敌人的活跃部队早在反击开始之前就已通过行星际加速器抵达并驻扎在另一颗星球了。尽快拿下行星发射终端，做好准备，追击敌人。\n[white]Enemies on Serpulo had been almost eradicated now. But these enemy facilities were just simple, unconscious dummies. The real, active army of Crux had already arrived at another planet far away from Serpulo through the interplanetary accelerator, slowly constructing new, more powerful bases there. Capture planetary launch terminal as soon as possible. And then, chase them.\n\n\n[white]注：新内容剧情时期为终端后，占领行星发射终端才能进行新的战役，即使这些区块的难度并不对应终端后。\n[white]Caution: Serpulo campaign (PLT&pre-PLT) fully completion is required.\n\n\n[accent]特别感谢名单：\n[accent]Special thanks:\n\n[accent]·悠闲的小凡[white]（拉进交流群、参与测试等）\n[accent]·Momiji142857[white]（整理并发布蓝图集、制作模组Java版、参与测试、指出地图错误等）\n[accent]·LS[white]（Java多配方工厂前置库）\n[accent]·CN方柠檬FNM[white]（新建队伍JS）\n[accent]·closesnew[white]（激发模组制作、拉进交流群、制作hc版地图）\n[accent]·pardon[white]（多配方工厂教程）\n[accent]·III_埃米伊斯_III[white]（提供Json星球写法参考）\n[accent]·RC-C814[white]（提供数据库排序JS参考）\n[accent]·€dm align[white]（\n[accent]·桜[white]（提供区块图标文件名参考、指出地图错误等）\n[accent]·⌬⌬苏泽[white]（处理autotile贴图）\n[accent]·miner[white]（PartProgress高级写法、Json列表添加写法）\n[accent]·guiY归某人[white]（提供数据库共享内容思路）\n[accent]·希恩斯[white]（参与测试、指出地图错误等）\n[accent]·裙带菜Undaria[white]（提供替换UI图标方法、制作材质包）\n[accent]·牢迁[white]（建筑连锁特性）\n[accent]·燧影[white]（爆混厂贴图）\n[accent]·屑钍.exe[white]（飞碟压制场）\n[accent]·DeepSeek[white]（单位命名、Bundle批量重排）\n[accent]·刘啊庆云[white]\n[accent]·bro只是喜欢猫猫\n[accent]·水桶\n[accent]·玖撧一壹丨\n[accent]·Jimmy\n[accent]·幽灵\n[accent]·一个双管炮\n[accent]·Editors of Mindustry Unofficial Fandom Wiki[white]（Mindustry Lore）\n[accent]·所有参与测试、提出建议和汇报错误的网友们\n\n\n[accent]模组游玩反馈说明：\n[accent]Feedback instructions:\n\n[white]模组的开发、讨论与反馈集中在小凡群及其分群。模组没有开放专属的群，现有的群不限制交流内容。\n反馈问题前，请检查模组版本、游戏版本、内容描述等信息，不要问已在模组文本中给出方案或新版本中已解决的问题，除非方案不可用、不清晰或问题未完全解决。\n模组在移动端可能有卡顿甚至装上后无法游戏，这类问题暂无法解决，尽量不要混模。\n模组的某些版本可能含有影响体验的错误或者常见问题，这些错误和问题暂时无法解决，是对应版本的正常现象。请耐心等待修复，不要反馈，否则后果自负。\nThe mod might be laggy on phones. Sometimes it may cause crashes when trying to enter the game. So far, such issues have no solutions. Loading VE together with other large mods is not recommended.\nThere might be issues or problems that cannot be resolved right now. Please wait for later solutions patiently."
   },
   {
     "repo": "uujuju1/steam-works",
@@ -546,6 +546,20 @@
     "description": "A fun mod that contains Animals, Plants, Natural disasters and a lot more!"
   },
   {
+    "repo": "sh1penfire/meld",
+    "internalName": "meld",
+    "name": "Meld",
+    "version": "",
+    "hidden": false,
+    "author": "Sh1penfire",
+    "lastUpdated": "2026-09-25T08:14:01Z",
+    "stars": 48,
+    "minGameVersion": "146",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "[accent]An experimental RTS mod. Features a rich environment and a unique cast of enemies to fight.[]\n\nTrudge through Ikaru, home to [#ea9ad6]Meld[]. Salvage the remains of previous incursions. Fend off the wildlife.\n\nPlay as a field commander. Rally tierless specialists to push back the flood of constructs.\n\n[red]DEFEND, TAKE GROUND, HARVEST, REPEAT[]\n\n[accent]*Campaign will not be worked on till sufficient content is finished. There are custom game maps to play though!\n\nThis type of project takes lots of time to develop so if you wana know what's happening with the mod, join the Mindustry discord server and look for Meld in the fourm thread :D[]\n"
+  },
+  {
     "repo": "uenhe/fire",
     "internalName": "fire",
     "name": "Fire",
@@ -572,20 +586,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "\nA mod that increases the schematic size limit to 512 blocks! Adds admins, renderer and building tools. Has an updater, keybinds and AI support.\nThis mod is not the original port of Scheme Size — it is a custom port. The developer of the original mod is not involved in this in any way.\n!!!ATTENTION: VERSIONS BELOW v159 ARE NOT SUPPORTED!!!\nVanilla Only!\n\n   - Release!\n   - Settings\n   - Java 8\n   - Controls\n   - Updater\n   - Mobile Support\n   - Admins Tools\n\n   - Building Tools\n   - AI Power\n   - Renderer Tools\n   - Deep Cleaning\n   - Schematic Shortcuts\n   - Cursed Schematics\n   - Advanced Dev Console\n   - Rule setter\n"
-  },
-  {
-    "repo": "sh1penfire/meld",
-    "internalName": "meld",
-    "name": "Meld",
-    "version": "",
-    "hidden": false,
-    "author": "Sh1penfire",
-    "lastUpdated": "2026-09-25T08:14:01Z",
-    "stars": 47,
-    "minGameVersion": "146",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "[accent]An experimental RTS mod. Features a rich environment and a unique cast of enemies to fight.[]\n\nTrudge through Ikaru, home to [#ea9ad6]Meld[]. Salvage the remains of previous incursions. Fend off the wildlife.\n\nPlay as a field commander. Rally tierless specialists to push back the flood of constructs.\n\n[red]DEFEND, TAKE GROUND, HARVEST, REPEAT[]\n\n[accent]*Campaign will not be worked on till sufficient content is finished. There are custom game maps to play though!\n\nThis type of project takes lots of time to develop so if you wana know what's happening with the mod, join the Mindustry discord server and look for Meld in the fourm thread :D[]\n"
   },
   {
     "repo": "xpdustry/claj",
@@ -1084,7 +1084,7 @@
     "version": "101.5",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-04T16:38:24Z",
+    "lastUpdated": "2026-12-06T06:27:40Z",
     "stars": 24,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -1375,10 +1375,10 @@
     "repo": "lu69159/morecustomsettings",
     "internalName": "mcs",
     "name": "More Custom Settings",
-    "version": "1.13.4",
+    "version": "1.13.5",
     "hidden": true,
     "author": "Space",
-    "lastUpdated": "2026-12-05T12:33:12Z",
+    "lastUpdated": "2026-12-06T08:44:37Z",
     "stars": 17,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -1806,20 +1806,6 @@
     "description": "Additional functionality"
   },
   {
-    "repo": "huanxefh/lovecraftian-library-java",
-    "internalName": "lovec",
-    "name": "Lovecraftian Library",
-    "version": "101.5",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-05T13:59:08Z",
-    "stars": 12,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
-    "hasJava": true,
-    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
-  },
-  {
     "repo": "sputnuc/deepsea",
     "internalName": "deepsea",
     "name": "Project: Deep Sea",
@@ -1832,6 +1818,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "The mod is about underwater campaign and more. \n[#4b457a]You're going TOO DEEP to come back[white] \n\nSpecial thanks to: \n [#ef75ff]Cirrusisakey (c4anide) - for many things[white] \n [#ffb969]AnDashik - some help[white] \n [#ff3d61]Skifor - some sounds[white] \n [#d488db]Scp Solverion - music[white]"
+  },
+  {
+    "repo": "huanxefh/lovecraftian-library-java",
+    "internalName": "lovec",
+    "name": "Lovecraftian Library",
+    "version": "101.5",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-06T06:25:55Z",
+    "stars": 12,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": true,
+    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
   },
   {
     "repo": "guiymou/sakana-and-chinanago",
@@ -1918,20 +1918,6 @@
     "description": "Adds extra utilities to map editor."
   },
   {
-    "repo": "laohuajiofficial/unitarsenal",
-    "internalName": "unit-arsenal",
-    "name": "Unit Arsenal",
-    "version": "1.03",
-    "hidden": true,
-    "author": "LaoHuaJi",
-    "lastUpdated": "2026-06-01T19:06:36Z",
-    "stars": 11,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A mindustry mod which allow customize player's unit via using existing contents."
-  },
-  {
     "repo": "zaxerf1234/scheme-size-port-charo",
     "internalName": "scheme-size",
     "name": "Scheme Size Port (Charo)",
@@ -1980,12 +1966,26 @@
     "version": "0.4.1",
     "hidden": false,
     "author": "Slashkig, IAmRustee, VoidThreader",
-    "lastUpdated": "2026-12-05T14:34:11Z",
+    "lastUpdated": "2026-12-06T03:07:20Z",
     "stars": 11,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
     "description": "[#ff0000]Aziris[] is a planet of breathtaking beauty and immense value, coveted by many factions for the rare and powerful [#bf2851]Erythronite Crystals[].\nFor centuries, Aziris has remained in the hands of the [blue]Sentinels[]. Now it is up to you to conquer this planet and seize its resources for yourself.\n\n-------\n\nThis is a WIP mod that adds a new planet, Aziris, with plenty of new content to explore.\nThere isn't a campaign yet, but all mod content can be checked out in sandbox, and you can join the discord for custom maps (and more!):\n\n[purple] https://discord.gg/2qc4WaCreP []\n\nCurrently unavailable for mobile platforms, sorry :/"
+  },
+  {
+    "repo": "laohuajiofficial/unitarsenal",
+    "internalName": "unit-arsenal",
+    "name": "Unit Arsenal",
+    "version": "1.16.3",
+    "hidden": false,
+    "author": "LaoHuaJi",
+    "lastUpdated": "2026-12-06T12:09:41Z",
+    "stars": 11,
+    "minGameVersion": "160.6",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A mindustry mod which allow customize player's unit via using existing contents."
   },
   {
     "repo": "redstonneur1256/mindustry-modlib",
@@ -2176,7 +2176,7 @@
     "version": "101.5",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-04T16:38:03Z",
+    "lastUpdated": "2026-12-06T06:26:51Z",
     "stars": 10,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -2238,6 +2238,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Для работы на сервере нужен плагин: https://github.com/MindustryInside/JSEval\nи админ"
+  },
+  {
+    "repo": "silinveredno/newhorizonmod-schematics",
+    "internalName": "nh-scheme-pack",
+    "name": "New Horizon schematics pack",
+    "version": "0.5.1",
+    "hidden": true,
+    "author": "Silin Veredno",
+    "lastUpdated": "2026-07-04T19:46:32Z",
+    "stars": 9,
+    "minGameVersion": "146",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "\nRU\nМод добавляет Схемы для модификации New Horizon. Тег: +\n\nENG\nThe mod adds Schematics for the New Horizon modification. Tag: +\nMy Discord: silinveredno_edmstep\n"
   },
   {
     "repo": "mnchetra/mapgenerator",
@@ -2420,20 +2434,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "frozen farlands mod except almost all of its textures are different\n\npls star twin\n\nfrozen farlands description:\n\n[yellow]Before you'll play this mod, let me tell you that [red]skill and patience are highly required.\n[yellow]You need to learn from your mistakes and lost battles in order to complete some sectors.[white]\nWelcome to the Frozen farlands,\nhere, where there is no such thing called heat, Serpulo's Moon Awaits you!\nZilo, a place colonized by Bushark the fraction from Tantros,\nEven if that's only a moon there are many new things, new resources, blocks, units, turrets, just everything.\nThere is one more place we would like you to visit... Gheţar\nA Lonely Asteroid orbiting behind Zilo,\nMaybe it's a small place but it doesn't means it is going to be easy in there, but surely you'd be having fun...\n\nThis mod contains custom soundtracks, please do not steal them... instead get a better vibe while playing\nAnd Thanks to [#8c0303]Świrek[white] for helping us with code.\nWe hope you'll enjoy our mod\nThis Isn't our last creation, we have a huge plans upcoming, if you are interested in our plans, concepts and updates join our discord server\nOur contributtors: [#36a855]RouterXdd[white], [#327db3]Silin Veredno[white] and [#dba642]Catana8735[white]\nlink: [blue]https://discord.gg/TQTW3mfYyf[white]\nWe also have it on a disboard."
-  },
-  {
-    "repo": "silinveredno/newhorizonmod-schematics",
-    "internalName": "nh-scheme-pack",
-    "name": "New Horizon schematics pack",
-    "version": "0.5.1",
-    "hidden": true,
-    "author": "Silin Veredno",
-    "lastUpdated": "2026-07-04T19:46:32Z",
-    "stars": 8,
-    "minGameVersion": "146",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "\nRU\nМод добавляет Схемы для модификации New Horizon. Тег: +\n\nENG\nThe mod adds Schematics for the New Horizon modification. Tag: +\nMy Discord: silinveredno_edmstep\n"
   },
   {
     "repo": "7003mars/bridges",
@@ -3262,20 +3262,6 @@
     "description": "My planet mod for Mindustry. Heavily unfinished.\nMindustry V8 is required for the mod to work.\nMeowkitty contributed with sprites and maps for this mod.\n\nCredits go the the rest of the MoreDefences team for their code, LixieWulf for Allure's planet code (which I modified to make the planet) and Catana791 for some bits of code from Asthosus used in my crafting blocks."
   },
   {
-    "repo": "nosbhghggg/jump-line-color",
-    "internalName": "logic-assist",
-    "name": "Logic Assist",
-    "version": "1.2.0",
-    "hidden": true,
-    "author": "VT4JIGMQG",
-    "lastUpdated": "2026-09-24T05:13:35Z",
-    "stars": 5,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Logic editor enhancements: jump line coloring, box select, expression editor, scrollbar enhancement, JUMP navigation, and label copy. See https://github.com/nosbhghggg/logic-assist for details."
-  },
-  {
     "repo": "fghjk455rg/items-reforged-by-captain-doshik",
     "internalName": "ir",
     "name": "Items Reforged",
@@ -3400,6 +3386,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "幻境永无止境\n模组交流群：470748556\n密码：2023730\n服务器:103.40.14.91:42275\n备用:114.66.28.186:45689"
+  },
+  {
+    "repo": "nosbhghggg/jump-line-color",
+    "internalName": "logic-assist",
+    "name": "Logic Assist",
+    "version": "1.2.1",
+    "hidden": true,
+    "author": "VT4JIGMQG",
+    "lastUpdated": "2026-12-06T07:36:37Z",
+    "stars": 5,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Logic editor enhancements: jump-line coloring, box select and batch editing, colored scrollbar navigation, JUMP navigation, label copy, and a responsive variable panel with ellipsis and click-to-copy. 逻辑编辑器增强：按目标为跳转线着色、框选与批量编辑、彩色滚动条导航、JUMP 快速定位、标签复制，以及支持省略显示和点击复制的自适应变量面板。"
   },
   {
     "repo": "koctz34/canvases",
@@ -4032,18 +4032,32 @@
     "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands."
   },
   {
+    "repo": "useroreo/sb-technology",
+    "internalName": "sb科技",
+    "name": "SB科技",
+    "version": "9.1.5",
+    "hidden": false,
+    "author": "The_SB",
+    "lastUpdated": "2026-12-06T09:14:07Z",
+    "stars": 4,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "这条科技树来自某个极度贫瘠的地方,\n那里只有铜和铅,还有极少量的液体和钛,\n然而那颗星球上面的文明是如此的强大,\n用着最烂的资源,造出最强的科技"
+  },
+  {
     "repo": "cardillan/mlogdevtools",
     "internalName": "mlog-assertions-8",
     "name": "Mlog Dev Tools",
-    "version": "0.13.7",
+    "version": "0.14.0",
     "hidden": true,
     "author": "cardillan",
-    "lastUpdated": "2026-12-05T16:13:25Z",
+    "lastUpdated": "2026-12-06T11:36:08Z",
     "stars": 4,
     "minGameVersion": "160.5",
     "hasScripts": false,
     "hasJava": true,
-    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting and filtering variables, copying variables to the clipboard.\n\n[accent]Memory[] screen for inspecting contents of memory blocks, using the same interface as the [accent]Vars[] screen.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom `log` instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
+    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting and filtering variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -5908,34 +5922,6 @@
     "description": "Aims to completely redesign almost all of Mindustry's block textures, primarily on Serpulo."
   },
   {
-    "repo": "newxaky/neowex",
-    "internalName": "newex",
-    "name": "NeoWex v1.0.28 T",
-    "version": "v1.0.28",
-    "hidden": false,
-    "author": "XakyW56",
-    "lastUpdated": "2026-12-05T12:19:37Z",
-    "stars": 2,
-    "minGameVersion": "157",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
-  },
-  {
-    "repo": "wu20100210/sector-production-overview",
-    "internalName": "sector-production-overview",
-    "name": "Sector Production Overview / 区块产量总览",
-    "version": "1.8",
-    "hidden": false,
-    "author": "123456",
-    "lastUpdated": "2026-12-05T14:49:44Z",
-    "stars": 2,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；模组的资源统计会替代原版区块详情页的资源统计，在区块中时总览置顶显示当前区块，并在当前区块资源产量为负时按设定间隔提醒；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、负产量提醒开关与间隔、视野缩放范围、镜头缩放速度与更新镜像站。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod's resource stats replace the vanilla sector stats page, the current sector is pinned at the top while playing, and negative resource output triggers a reminder at the configured interval. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, a negative-output reminder toggle and interval, the camera zoom range and zoom speed, plus a configurable update mirror."
-  },
-  {
     "repo": "hamsterhat/oct-lib",
     "internalName": "octlib",
     "name": "Octopus Defence Library",
@@ -5950,20 +5936,6 @@
     "description": "No description provided."
   },
   {
-    "repo": "oleksiy1409liut/oleksiysstuff",
-    "internalName": "oleksiyresprites",
-    "name": "oleksiy's stuff",
-    "version": "0.15",
-    "hidden": false,
-    "author": "oleskiy",
-    "lastUpdated": "2026-12-05T20:28:08Z",
-    "stars": 2,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS\ndoes he know"
-  },
-  {
     "repo": "determination-wind/ra2announcer",
     "internalName": "ra2-announcer",
     "name": "RA2 Announcer 索菲亚战场播报",
@@ -5976,6 +5948,62 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Red Alert 2 battlefield announcer with the original Sophia (Zofia) voice: waves, base alerts, rally and core-threat detection, manual control marking, unit/building loss reports with callout names, production and high-value target alerts, command-mode unit watch, plus a right-side event feed. 红警2索菲亚语音战场播报:波次/基地警报、敌方集结与核心威胁、单控标点、带具体类别的损失与生产播报、指挥模式单位监控、右侧事件卡片。"
+  },
+  {
+    "repo": "wu20100210/sector-production-overview",
+    "internalName": "sector-production-overview",
+    "name": "Sector Production Overview / 区块产量总览",
+    "version": "1.9.1",
+    "hidden": false,
+    "author": "123456",
+    "lastUpdated": "2026-12-06T08:39:41Z",
+    "stars": 2,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；模组的资源统计会替代原版区块详情页的资源统计，在区块中时总览置顶显示当前区块，并在当前区块资源产量为负时按设定间隔提醒；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、负产量提醒开关、间隔与显示位置、阻止设备息屏、视野缩放范围、镜头缩放速度与更新镜像站。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod's resource stats replace the vanilla sector stats page, the current sector is pinned at the top while playing, and negative resource output triggers a reminder at the configured interval. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, a negative-output reminder toggle, interval and display position, keep-screen-awake, the camera zoom range and zoom speed, plus a configurable update mirror."
+  },
+  {
+    "repo": "sonip362/endustry",
+    "internalName": "endustry",
+    "name": "Endustry",
+    "version": "0.1.0",
+    "hidden": false,
+    "author": "Endustry Team",
+    "lastUpdated": "2026-12-06T10:54:47Z",
+    "stars": 2,
+    "minGameVersion": "136",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
+  },
+  {
+    "repo": "newxaky/neowex",
+    "internalName": "newex",
+    "name": "NeoWex v1.0.28 T",
+    "version": "v1.0.28",
+    "hidden": false,
+    "author": "XakyW56",
+    "lastUpdated": "2026-12-06T12:15:11Z",
+    "stars": 2,
+    "minGameVersion": "157",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
+  },
+  {
+    "repo": "oleksiy1409liut/oleksiysstuff",
+    "internalName": "oleksiyresprites",
+    "name": "oleksiy's stuff",
+    "version": "0.15",
+    "hidden": false,
+    "author": "oleskiy",
+    "lastUpdated": "2026-12-06T12:25:00Z",
+    "stars": 2,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS\ndoes he know"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -7840,20 +7868,6 @@
     "description": "Java import of gier: revitalized."
   },
   {
-    "repo": "wang-0-1/random-enhancement",
-    "internalName": "raen",
-    "name": " 随机强化  Random Enhancement",
-    "version": "160.4.14",
-    "hidden": false,
-    "author": "WaNg-0-1",
-    "lastUpdated": "2026-12-03T22:49:44Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "一个给单位或子弹提供随机强化的Java模组\n A Java mod that gives random buffs to units or bullets"
-  },
-  {
     "repo": "chax0180/challenge-additions",
     "internalName": "chad",
     "name": "Challenge Additions",
@@ -7924,20 +7938,6 @@
     "description": "The weather will be only snowy!"
   },
   {
-    "repo": "mullibenmolly/starshineplan",
-    "internalName": "xx-mod",
-    "name": "StarshinePlan",
-    "version": "0.0.3_v160.5",
-    "hidden": false,
-    "author": "molo\nmullibenMolly",
-    "lastUpdated": "2026-12-05T19:34:14Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "基本独立于原版内容，请勿与原版混用。\n没做兼容哦，崩了就别怪我啦。\n若是mod本身存在问题，请及时反馈给我，我会非常感谢你的！虽然没什么奖励就是了。\n没有华丽的制作团队，只有作者一人的挣扎..."
-  },
-  {
     "repo": "deuzaoliveira759-cyber/pumps-mod",
     "internalName": "my-pump-mod",
     "name": "More Pumps",
@@ -7950,6 +7950,48 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "mod Adds liquid pumps."
+  },
+  {
+    "repo": "mullibenmolly/starshineplan",
+    "internalName": "xx-mod",
+    "name": "StarshinePlan",
+    "version": "0.0.3_v160.5",
+    "hidden": false,
+    "author": "molo\nmullibenMolly",
+    "lastUpdated": "2026-12-06T09:39:06Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "基本独立于原版内容，请勿与原版混用。\n没做兼容哦，崩了就别怪我啦。\n若是mod本身存在问题，请及时反馈给我，我会非常感谢你的！虽然没什么奖励就是了。\n没有华丽的制作团队，只有作者一人的挣扎..."
+  },
+  {
+    "repo": "j-n-ix/directional-unit-mindustry-",
+    "internalName": "template-dir-unit",
+    "name": "Directional Unit",
+    "version": "1.1",
+    "hidden": false,
+    "author": "jinx",
+    "lastUpdated": "2026-12-06T10:53:03Z",
+    "stars": 1,
+    "minGameVersion": "146",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A template of a completely different sprite system used on a unit."
+  },
+  {
+    "repo": "wang-0-1/random-enhancement",
+    "internalName": "raen",
+    "name": " 随机强化  Random Enhancement",
+    "version": "160.4.15",
+    "hidden": false,
+    "author": "WaNg-0-1",
+    "lastUpdated": "2026-12-06T12:53:22Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "一个给单位或子弹提供随机强化的Java模组\n A Java mod that gives random buffs to units or bullets"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9506,20 +9548,6 @@
     "description": "TODO"
   },
   {
-    "repo": "ffw-99/notva",
-    "internalName": "notva",
-    "name": "Notva",
-    "version": "0.2",
-    "hidden": false,
-    "author": "FFW",
-    "lastUpdated": "2026-12-05T12:03:40Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
-  },
-  {
     "repo": "wwc92222khang-afk/mod",
     "internalName": "good-mod",
     "name": "good-mod",
@@ -9540,11 +9568,25 @@
     "version": "0.1",
     "hidden": true,
     "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
-    "lastUpdated": "2026-12-06T02:22:29Z",
+    "lastUpdated": "2026-12-06T04:14:37Z",
     "stars": 0,
     "minGameVersion": "159",
     "hasScripts": true,
     "hasJava": false,
     "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n20/92 (3/75 maps complete)[]"
+  },
+  {
+    "repo": "ffw-99/notva",
+    "internalName": "notva",
+    "name": "Notva",
+    "version": "0.2",
+    "hidden": false,
+    "author": "FFW",
+    "lastUpdated": "2026-12-06T10:39:05Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
   }
 ]
