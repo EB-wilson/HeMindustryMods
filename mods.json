@@ -35,7 +35,7 @@
     "hidden": false,
     "author": "Catser",
     "lastUpdated": "2026-11-25T03:18:30Z",
-    "stars": 281,
+    "stars": 282,
     "minGameVersion": "156.2",
     "hasScripts": false,
     "hasJava": false,
@@ -63,7 +63,7 @@
     "hidden": true,
     "author": "[#FFC2D1]S[#FFADC2]h[#FF97B3]a[#FF81A3]r[#FF6C94]l[#F45885]o[#E84375]t[#DD2F67]t[#D11A58]e[]",
     "lastUpdated": "2026-11-15T20:09:54Z",
-    "stars": 263,
+    "stars": 264,
     "minGameVersion": "160.7",
     "hasScripts": false,
     "hasJava": true,
@@ -510,7 +510,7 @@
     "version": "2.1.3.3",
     "hidden": false,
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2026-12-07T15:05:29Z",
+    "lastUpdated": "2026-12-08T07:33:31Z",
     "stars": 52,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -762,7 +762,7 @@
     "version": "200000",
     "hidden": true,
     "author": "DeterMination (BEK)",
-    "lastUpdated": "2026-12-04T02:18:44Z",
+    "lastUpdated": "2026-12-08T09:37:55Z",
     "stars": 35,
     "minGameVersion": "160.1",
     "hasScripts": false,
@@ -1064,6 +1064,20 @@
     "description": "A library for mods that allows you to create factories with [yellow]multiple recipes[] in a single block.\n\n[lightgray]Official port and rewrite of the original library [gray]MutliCrafterLib[].[]\n\n[red]⚠[] Does [red]NOT[] add any content on its own, but is [gold]required[] for mods that want to use the library."
   },
   {
+    "repo": "huanxefh/project-reindustrialization",
+    "internalName": "projreind",
+    "name": "Project Reindustrialization",
+    "version": "101.5",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-07T14:17:18Z",
+    "stars": 25,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "OBJECTIVE: Retrieve the forgotten technology.\n\n\nA mod inspired by Greg's Tech and Factorio that makes manufacturing realistic and even harder.\nRemade and improved version of Reindustrialization.\n\nMod features:\n- Distinct style of gameplay with realistic and hardcore production.\n- Peaceful sectors focused on mass production.\n- A separate and complex tech tree.\n- Tons of multi-crafters and intermediates.\n- Pipe corrosion and more mechanics stolen from Greg's Tech.\n\n\nRequired mods:\n- Lovecraftian Library\n- Lovecraftian Laboratory\n- Fluid Cells\n\n\nOptional mods:\n- TooManyItems\n\n\nWARNING: RECIPE HELL AHEAD!\n\n\nDo not directly download ProjReind and its dependencies in mod browser. The game chooses latest version differently for Java mods and JS/JSON mods, which can lead to unmatched version or even crash.\n\nDownload every single mod from \"View Releases\" manually. Do not rely on any means of auto-download or auto-update.\n\nVersion number including a date number (xxx.x.xxxxxxxx) is for unstable test versions. Normally you shouldn't download them, do not try test versions unless you're ready."
+  },
+  {
     "repo": "sunkenmelody/rospule",
     "internalName": "rospule",
     "name": "「Rospule」",
@@ -1076,20 +1090,6 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "\r\n[unlaunched]A personal[white] Serpulo campaign rework. Designed to be [#6d72af]a love letter[white] for those new to this game. \r\nHas [sky]minor buffs[white] on few vanilla weak blocks.\r\nThis mod is fixed at [sky]NORMAL[white] difficulty and cannot be changed.\r\n[sky]Contains 55+[white] sectors!\r\nAll maps are Serpulo environment compatible.\r\n\r\n[#c5cbff]Have fun[white].\r\n\r\n\r\nUpdate log: V0.7 -- Stage 6-1 to 6-5 added. Multiple bugfixes, added more text hints in previous sectors.\r\n\r\n--Credits--\r\n[#cccccc]Coding:Everdusk22\r\nSector icon:Seabed\r\nMusic selection:しかみど☆\r\nBundle Polish:Plooey\r\n"
-  },
-  {
-    "repo": "huanxefh/project-reindustrialization",
-    "internalName": "projreind",
-    "name": "Project Reindustrialization",
-    "version": "101.5",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-07T14:17:18Z",
-    "stars": 24,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "OBJECTIVE: Retrieve the forgotten technology.\n\n\nA mod inspired by Greg's Tech and Factorio that makes manufacturing realistic and even harder.\nRemade and improved version of Reindustrialization.\n\nMod features:\n- Distinct style of gameplay with realistic and hardcore production.\n- Peaceful sectors focused on mass production.\n- A separate and complex tech tree.\n- Tons of multi-crafters and intermediates.\n- Pipe corrosion and more mechanics stolen from Greg's Tech.\n\n\nRequired mods:\n- Lovecraftian Library\n- Lovecraftian Laboratory\n- Fluid Cells\n\n\nOptional mods:\n- TooManyItems\n\n\nWARNING: RECIPE HELL AHEAD!\n\n\nDo not directly download ProjReind and its dependencies in mod browser. The game chooses latest version differently for Java mods and JS/JSON mods, which can lead to unmatched version or even crash.\n\nDownload every single mod from \"View Releases\" manually. Do not rely on any means of auto-download or auto-update.\n\nVersion number including a date number (xxx.x.xxxxxxxx) is for unstable test versions. Normally you shouldn't download them, do not try test versions unless you're ready."
   },
   {
     "repo": "lehanchic25/testplanetmindustry",
@@ -1140,7 +1140,7 @@
     "version": "6.3.0",
     "hidden": true,
     "author": "DeterMination-Wind",
-    "lastUpdated": "2026-12-06T01:43:35Z",
+    "lastUpdated": "2026-12-08T14:56:26Z",
     "stars": 23,
     "minGameVersion": "160.1",
     "hasScripts": false,
@@ -1680,6 +1680,20 @@
     "description": "The officially acknowledged port of New Console for v147-above.\n\nAdds a console UI superior to the built-in one and the ones provided by any other mods.\nUser-friendly interface, an actual code editor with syntax highlighting and indentation guides, assistance and more:\nA good log panel, execution history - all of that is included in this mod.\n\nIn addition to the console, this mod offers:\n- An ability to save as many scripts as you want and to either execute them or copy to the console\n- An ability to execute scripts when certain events get fired\n- A full-blown file browser (be careful, you can cause real harm with that!)\n\nSee README.md for more info."
   },
   {
+    "repo": "huanxefh/lovecraftian-library-java",
+    "internalName": "lovec",
+    "name": "Lovecraftian Library",
+    "version": "101.5",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-07T15:40:09Z",
+    "stars": 13,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": true,
+    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
+  },
+  {
     "repo": "laohuajiofficial/unitarsenal",
     "internalName": "unit-arsenal",
     "name": "Unit Arsenal",
@@ -1734,20 +1748,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A Java Mindustry mod that adds a new campaign on the planet Xilion. Currently still in pre-alpha"
-  },
-  {
-    "repo": "m1cxzfw3q/endfield_industry",
-    "internalName": "endfield-industry",
-    "name": "Endfield Industry",
-    "version": "0.1",
-    "hidden": false,
-    "author": "[sky]114514[white]",
-    "lastUpdated": "2026-02-25T06:14:59Z",
-    "stars": 12,
-    "minGameVersion": "155",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "\n神秘mod\n贴图抠得依托势，但胜在能看（）\n"
   },
   {
     "repo": "racti2037/real-military-techic-mod",
@@ -1834,18 +1834,18 @@
     "description": "The mod is about underwater campaign and more. \n[#4b457a]You're going TOO DEEP to come back[white] \n\nSpecial thanks to: \n [#ef75ff]Cirrusisakey (c4anide) - for many things[white] \n [#ffb969]AnDashik - some help[white] \n [#ff3d61]Skifor - some sounds[white] \n [#d488db]Scp Solverion - music[white]"
   },
   {
-    "repo": "huanxefh/lovecraftian-library-java",
-    "internalName": "lovec",
-    "name": "Lovecraftian Library",
-    "version": "101.5",
+    "repo": "m1cxzfw3q/endfield_industries",
+    "internalName": "endfield-industry",
+    "name": "Endfield Industry",
+    "version": "0.1",
     "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-07T15:40:09Z",
+    "author": "[sky]114514[white]",
+    "lastUpdated": "2026-12-08T10:49:27Z",
     "stars": 12,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
+    "minGameVersion": "155",
+    "hasScripts": false,
     "hasJava": true,
-    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
+    "description": "\n神秘mod\n贴图抠得依托势，但胜在能看（）\n"
   },
   {
     "repo": "guiymou/sakana-and-chinanago",
@@ -2002,6 +2002,20 @@
     "description": "[#ff0000]Aziris[] is a planet of breathtaking beauty and immense value, coveted by many factions for the rare and powerful [#bf2851]Erythronite Crystals[].\nFor centuries, Aziris has remained in the hands of the [blue]Sentinels[]. Now it is up to you to conquer this planet and seize its resources for yourself.\n\n-------\n\nThis is a WIP mod that adds a new planet, Aziris, with plenty of new content to explore.\nThere isn't a campaign yet, but all mod content can be checked out in sandbox, and you can join the discord for custom maps (and more!):\n\n[purple] https://discord.gg/2qc4WaCreP []\n\nCurrently unavailable for mobile platforms, sorry :/"
   },
   {
+    "repo": "huanxefh/lovecraftian-laboratory",
+    "internalName": "loveclab",
+    "name": "Lovecraftian Laboratory",
+    "version": "101.5",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-07T14:16:55Z",
+    "stars": 11,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
+  },
+  {
     "repo": "redstonneur1256/mindustry-modlib",
     "internalName": "!mod-library",
     "name": "Mod Library",
@@ -2100,6 +2114,20 @@
     "description": "A plugin mod for Mindustry that gives you more control over your saves: back up and restore a whole save (maps, schematics and progress settings included), edit the maps inside a save or a backup without leaving the game, keep several independent players on one device, and sync a save between devices with a cloud save server you host yourself. It adds no game content and does not affect net multiplayer. More details in the GitHub repo."
   },
   {
+    "repo": "justtheblazinggear/advanceddifficulties",
+    "internalName": "advdiff",
+    "name": "Advanced Difficulties",
+    "version": "1.0.1",
+    "hidden": false,
+    "author": "[#ffb876]BlazingGear",
+    "lastUpdated": "2026-10-12T20:07:28Z",
+    "stars": 10,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A mod that overhauls the difficulty selection mechanic with better visuals, more flexible and new unique settings.\n\nThanks to lu69159/MoreCustomSettings for the modifiers that persist for each planet and some other code."
+  },
+  {
     "repo": "ayla669/eventide",
     "internalName": "eventide",
     "name": "Eventide",
@@ -2168,20 +2196,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
-  },
-  {
-    "repo": "huanxefh/lovecraftian-laboratory",
-    "internalName": "loveclab",
-    "name": "Lovecraftian Laboratory",
-    "version": "101.5",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-07T14:16:55Z",
-    "stars": 10,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
   },
   {
     "repo": "agzam4/mindustry-mod",
@@ -2268,20 +2282,6 @@
     "description": "A mod that adds a procedurally generated map option with adjustable game modes including an expanding Tower Defense mode!"
   },
   {
-    "repo": "justtheblazinggear/advanceddifficulties",
-    "internalName": "advdiff",
-    "name": "Advanced Difficulties",
-    "version": "1.0.1",
-    "hidden": false,
-    "author": "[#ffb876]BlazingGear",
-    "lastUpdated": "2026-10-12T20:07:28Z",
-    "stars": 9,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A mod that overhauls the difficulty selection mechanic with better visuals, more flexible and new unique settings.\n\nThanks to lu69159/MoreCustomSettings for the modifiers that persist for each planet and some other code."
-  },
-  {
     "repo": "nikitos-f/signaturew",
     "internalName": "signaturew",
     "name": "Signature W",
@@ -2294,20 +2294,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "RU: мод, ориентированный на долгое и тяжелое пвп, играющееся от глухой обороны и сильное промышленности (В будущем)\n\n\nEN: A mod focused on long and heavy PVP, played from a blind defense and a strong industry (In distant future)\n\n\n\nВступайте в наш дискорд \nJoin our discord server\n\nhttps://discord.gg/AsHckERqCW"
-  },
-  {
-    "repo": "undefined-1026/mindustry_multidimensionalmod",
-    "internalName": "mdimension",
-    "name": "Multi Dimensional",
-    "version": "0.2.1",
-    "hidden": false,
-    "author": "Bilibili:arknights player / Github:undefined-1026",
-    "lastUpdated": "2026-11-16T12:43:41Z",
-    "stars": 9,
-    "minGameVersion": "160.3",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A to be produced mod"
   },
   {
     "repo": "determination-wind/radial-build-menu-hud-",
@@ -2364,6 +2350,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Breathes life into Tantros, the planet Anuke has ceased working on. This mod is meant to faithfully recreate what Tantros could have been, had work not ceased."
+  },
+  {
+    "repo": "undefined-1026/mindustry_multidimensionalmod",
+    "internalName": "mdimension",
+    "name": "Multi Dimensional",
+    "version": "0.2.1",
+    "hidden": false,
+    "author": "Bilibili:arknights player / Github:undefined-1026",
+    "lastUpdated": "2026-12-08T13:53:06Z",
+    "stars": 9,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A to be produced mod"
   },
   {
     "repo": "p101q/snowdustry",
@@ -3990,20 +3990,6 @@
     "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
   },
   {
-    "repo": "florfir/md-proxy",
-    "internalName": "md-proxy",
-    "name": "Proxy Mod",
-    "version": "1.0",
-    "hidden": true,
-    "author": "kuko",
-    "lastUpdated": "2026-12-01T14:37:31Z",
-    "stars": 4,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "idk."
-  },
-  {
     "repo": "useroreo/sb-technology",
     "internalName": "sb科技",
     "name": "SB科技",
@@ -4032,20 +4018,6 @@
     "description": "[#ffffff] Sta[][#e6e6e6]rlight[] [#b3b3b3]Hybrid Mapmaking Toolkit[] []\n\n[#cccccc]A hybrid editor combining advanced map generators, terrain editing utilities, visual tools, and workflow features inspired by Map Filter Ext, Testing Utilities, and Better Terrain Gen v2.[]\n\n[#ffffff]Maps made with Starlight remain[] [#b3b3b3]compatible with the original game.[]\n\n[#ffffff] Fea[][#cccccc]tures[]:[]\n\n[#ffffff]- Adv[][#e6e6e6]anced[] [#808080]Generators[] [#666666] -[]\n\n[#b3b3b3]Procedural terrain tools with noise, octaves, falloff, tilt, and distortion controls; water generation with shallow-water, shoal, and depth-warp options; ruin scatter and structured ruins with rooms, corridors, and step controls; and block rotation tools.[]\n\n[#ffffff]- Ter[][#e6e6e6]rain[] [#808080]Editing and Clipboard[] [#666666] -[]\n\n[#b3b3b3]Select, copy, cut, paste, rotate, and flip terrain regions. Save and reuse terrain schemes, use rectangular or shaped brushes, edit cliffs, draw strict 45-degree lines, and work with terrain-focused erase and editing tools.[]\n\n[#ffffff]- Map[][#e6e6e6]Art[], [#808080]Stencils and Image Tools[] [#666666] -[]\n\n[#b3b3b3]Convert images into map terrain or colored-block structures. Place translucent reference stencils over the map to trace or recreate artwork with precision.[]\n\n[#ffffff]- Map[][#e6e6e6]Utilities[] and Editor Workflow[] [#666666] -[]\n\n[#b3b3b3]Additional map-editor utilities and workflow enhancements, including extended editing controls and tools adapted from the UpperUi and Testing Utilities concepts.[]\n\n[#ffffff]- Map[][#e6e6e6]Filter Tools[] [#666666] -[]\n\n[#b3b3b3]Filter and map inspection features based on the Map Filter Ext concept, integrated into the hybrid toolkit.[]\n\n[#ffffff]- Rem[][#e6e6e6]oved Size Limits[] [#666666] -[]\n\n[#b3b3b3]The built-in map-size unlocker removes standard minimum and maximum size restrictions when creating maps.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] Гиб[][#e6e6e6]ридный[] [#b3b3b3]Инструментарий Карт[] []\n\n[#cccccc]Starlight объединяет генераторы карт, инструменты редактирования рельефа, визуальные утилиты и функции рабочего процесса. Вдохновлён и объединяет идеи Map Filter Ext, Testing Utilities и Better Terrain Gen v2.[]\n\n[#ffffff]Карты Starlight[] [#b3b3b3]совместимы с оригинальной игрой.[]\n\n[#ffffff] Возможности:[]\n\n[#ffffff]- Про[][#e6e6e6]двинутые генераторы[] [#808080] -[]\n\n[#b3b3b3]Процедурная генерация рельефа с настройками шума, октав, спада, наклона и искажения; генерация воды с мелководьем, отмелями и искривлением глубины; разброс руин и создание структур с комнатами, коридорами и настройкой шагов; инструменты вращения блоков.[]\n\n[#ffffff]- Ред[][#e6e6e6]актирование рельефа и буфер[] [#808080] -[]\n\n[#b3b3b3]Выделение, копирование, вырезание, вставка, поворот и отражение участков рельефа. Сохранение и повторное использование схем рельефа, прямоугольные и фигурные кисти, редактор скал, линии строго под 45 градусов и инструменты работы с рельефом.[]\n\n[#ffffff]- Мап[][#e6e6e6] арты, трафареты и изображения[] [#808080] -[]\n\n[#b3b3b3]Преобразование изображений в рельеф карты или структуры из цветных блоков. Полупрозрачные трафареты поверх карты помогают точно переносить и обводить изображения.[]\n\n[#ffffff]- Ут[][#e6e6e6]илиты и улучшения редактора[] [#808080] -[]\n\n[#b3b3b3]Дополнительные инструменты и улучшения рабочего процесса редактора карт, включая функции на основе идей UpperUi и Testing Utilities.[]\n\n[#ffffff]- Фи[][#e6e6e6]льтры карты[] [#808080] -[]\n\n[#b3b3b3]Инструменты фильтрации и анализа карты на основе концепции Map Filter Ext, интегрированные в общий гибридный набор инструментов.[]\n\n[#ffffff]- Сня[][#e6e6e6]тие ограничений размера[] [#808080] -[]\n\n[#b3b3b3]Встроенный модуль разблокировки снимает стандартные ограничения минимального и максимального размера создаваемых карт.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] 高级[][#e6e6e6]地图编辑器[] [#b3b3b3]混合工具集[] []\n\n[#cccccc]Starlight 是一款混合地图编辑工具，整合高级地图生成器、地形编辑、视觉工具与编辑流程功能。灵感及部分功能概念来自 Map Filter Ext、Testing Utilities 和 Better Terrain Gen v2。[]\n\n[#ffffff]使用 Starlight 创建的地图[] [#b3b3b3]与原版游戏兼容。[]\n\n[#ffffff] 功能介绍：[]\n\n[#ffffff]- 高级生成器[] [#808080] -[]\n\n[#b3b3b3]程序化地形生成，提供噪声、八度、衰减、倾斜和扭曲参数；水域生成支持浅水、浅滩和深度扭曲；废墟散布与带房间、走廊及步进参数的结构生成；方块旋转工具。[]\n\n[#ffffff]- 地形编辑与剪贴板[] [#808080] -[]\n\n[#b3b3b3]支持地形区域选择、复制、剪切、粘贴、旋转和翻转。可保存并复用地形方案，使用矩形及形状画笔、悬崖编辑器、严格45度直线和专用地形编辑工具。[]\n\n[#ffffff]- 地图绘图、模板与图像工具[] [#808080] -[]\n\n[#b3b3b3]将图像转换为地图地形或彩色方块结构，并通过半透明参考模板辅助精准绘制。[]\n\n[#ffffff]- 编辑器扩展工具[] [#808080] -[]\n\n[#b3b3b3]整合额外地图编辑工具与流程优化功能，包含基于 UpperUi 和 Testing Utilities 概念的扩展能力。[]\n\n[#ffffff]- 地图过滤工具[] [#808080] -[]\n\n[#b3b3b3]整合基于 Map Filter Ext 概念的地图过滤及检查功能，融入统一的混合工具集。[]\n\n[#ffffff]- 解除地图尺寸限制[] [#808080] -[]\n\n[#b3b3b3]内置解锁功能移除创建地图时的标准最小与最大尺寸限制。[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff]⚠ Glory to VI — Brothers and Sisters! []"
   },
   {
-    "repo": "cardillan/mlogdevtools",
-    "internalName": "mlog-assertions-8",
-    "name": "Mlog Dev Tools",
-    "version": "0.14.0",
-    "hidden": true,
-    "author": "cardillan",
-    "lastUpdated": "2026-12-07T21:54:26Z",
-    "stars": 4,
-    "minGameVersion": "160.5",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting and filtering variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
-  },
-  {
     "repo": "colorgarden/campaignserverside",
     "internalName": "campaign server side",
     "name": "Campaign Server Side",
@@ -4058,6 +4030,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands."
+  },
+  {
+    "repo": "cardillan/mlogdevtools",
+    "internalName": "mlog-assertions-8",
+    "name": "Mlog Dev Tools",
+    "version": "0.14.1",
+    "hidden": true,
+    "author": "cardillan",
+    "lastUpdated": "2026-12-08T06:52:16Z",
+    "stars": 4,
+    "minGameVersion": "160.5",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting, filtering and searching variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
+  },
+  {
+    "repo": "florfir/md-proxy",
+    "internalName": "md-proxy",
+    "name": "Proxy Mod",
+    "version": "1.0",
+    "hidden": true,
+    "author": "kuko",
+    "lastUpdated": "2026-12-08T14:07:37Z",
+    "stars": 4,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "idk."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4634,20 +4634,6 @@
     "description": "Make RTS control groups easier to create, select, and recognize."
   },
   {
-    "repo": "determination-wind/foreignservertranslator",
-    "internalName": "foreignservertranslator-dev",
-    "name": "Foreign Server Translator / 外语服务器翻译",
-    "version": "1.2.1",
-    "hidden": true,
-    "author": "DeterMination (BEK)",
-    "lastUpdated": "2026-11-05T08:14:35Z",
-    "stars": 3,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Client-side translator for marked foreign-language Mindustry servers. / 标记外语服务器后自动翻译聊天的 Mindustry 客户端模组。"
-  },
-  {
     "repo": "determination-wind/random",
     "internalName": "random",
     "name": "Random",
@@ -4690,6 +4676,20 @@
     "description": "krucaaaa - mod\n Elder - maps.\n \n \n \n \nA simple mod, that adds 12 new sectors to Erekir"
   },
   {
+    "repo": "huanxefh/fluid-cells",
+    "internalName": "fcell",
+    "name": "Fluid Cells",
+    "version": "105",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-11-22T19:48:33Z",
+    "stars": 3,
+    "minGameVersion": "156",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Automatically adds fluid cell items for every fluid in game, including those from mods."
+  },
+  {
     "repo": "itsxeroc/scheme-size",
     "internalName": "scheme-size",
     "name": "!Scheme Size",
@@ -4730,20 +4730,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Quick bar + tabbed menu: help builders, build planner, auto mine, auto Heal, speed boost, anti-grief with rebuild, overlays, and user detection."
-  },
-  {
-    "repo": "determination-wind/pinyinsearchsupport",
-    "internalName": "pinyinsearchsupport-dev",
-    "name": "PinyinSearchSupport / 拼音搜索支持",
-    "version": "2.3.2",
-    "hidden": true,
-    "author": "DeterMination",
-    "lastUpdated": "2026-11-29T14:55:08Z",
-    "stars": 3,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
   },
   {
     "repo": "xpdustry/kotlin-runtime",
@@ -4816,18 +4802,32 @@
     "description": "组合工厂QQ群:973942058\n1.2 组合普通工厂/地形加成工厂/分离机/普通钻头/挖墙钻头（含震地钻头），支持跨模组覆盖（关闭模组后原版建筑需重新解锁）\n1.3 组合发电机\n1.4 组合力墙、修复投影、超速投影、发射台\n1.5 组合仓库\n1.6 组合泵、接收台、挖墙钻\n1.7 组合逻辑处理器，蓝图里的建筑也会被替换为组合建筑\n1.8 组合炮台、组合抽水机、组合墙\n1.9 支持过剧情\n2.0 核心机多线程建造\n2.1 组合单位工厂、组合单位升级厂\n2.2 每种物品、每种液体各自独立储存（不再共用一份总量）；发电机燃料消耗与原版一致、不再一次吞掉多个燃料；组合仓库连通核心时给核心扩容；物品外送改为每 tick 一次（塞得满传送带/管道）；联机时建造菜单里的组合建筑不再消失\n2.3 新增协作组合：继承原版类、自己写了新功能的方块（js 与 java 子类）也能组合 —— 物品/液体/容量/电力/热量共享，支持跨类型组合，中间产物留在组内，点击方块可在其正上方查看整组内容；新增组合连接器与组合节点：同样能组合 js/java 子类与组合方块，支持节点激光跨距离连接，接起来的组合体共用一份库存、容量与信息面板都按整张网络算；建造武器按 E 可停掉全部线程、并优先去帮正在施工的建筑；放置组合节点时会标出可连接的组合体\n2.4更了组合石油钻井，修了一点东西\n2.5 设置里可按名字搜索、逐个开关「协作组合」（js/java 功能扩展建筑），开关立刻生效；核反应堆的发电效率按核反应堆自己的容量算（组合里塞了大容量建筑也不需要多喂燃料），效率上限 100%；组合节点不再自动连线（放下后要连谁得自己点），点已连目标即断开；组合墙血池的修复量按整组算，修复投影能把整组修满（不再一直显示破损）；修废墟时蓝图框里的建筑会被立刻全部重建；组合节点与组合连接器也能给被替换的组合建筑接上完整组合功能（组合墙接上就共享血量、拆线即拆组）；矿渣制热机等产热机对外只报自己那一份热量（多台并排不会被重复计入）；修好 Erekir 发射核心时误要铜/铅（星球默认核心没跟着换成组合核心 新增液体卸载器（从相邻建筑抽选定的液体倒给下游）。组合连接器、组合节点、液体卸载器进了塞普罗与埃里克尔两棵科技树：塞普罗用铜铅（卸载器加钢化玻璃），埃里克尔用铍钨氧化物，研究解锁；组合节点可以互相连线接力，把组合范围延伸出去\n2.6更新:组合单位\n2.7更新:炮台合体，组合单位独立\n2.8.3更新:①工厂组合（跟组合炮台一样，尽量不要太乱，串料不太好解决），②钻头组合/矿物阴影（选取需要的矿物范围之后会自动打上阴影，钻头放上去会自动排序。且每个矿物点属于一个钻头，并且满载运行）③传送带组合/叠加（建造一遍传送带后，在原本传送带上面可额外再建造4层［满5层］建造的层数会在左下角显示出来）！以上3点更新所有建造后拆除不会返还任何资源，谨慎建造"
   },
   {
-    "repo": "oleksiy1409liut/oleksiysstuff",
-    "internalName": "oleksiyresprites",
-    "name": "oleksiy's stuff",
-    "version": "0.15",
-    "hidden": false,
-    "author": "oleskiy",
-    "lastUpdated": "2026-12-07T20:21:42Z",
+    "repo": "determination-wind/foreignservertranslator",
+    "internalName": "foreignservertranslator-dev",
+    "name": "Foreign Server Translator / 外语服务器翻译",
+    "version": "1.2.1",
+    "hidden": true,
+    "author": "DeterMination (BEK)",
+    "lastUpdated": "2026-12-08T09:19:10Z",
+    "stars": 3,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Client-side translator for marked foreign-language Mindustry servers. / 标记外语服务器后自动翻译聊天的 Mindustry 客户端模组。"
+  },
+  {
+    "repo": "determination-wind/pinyinsearchsupport",
+    "internalName": "pinyinsearchsupport-dev",
+    "name": "PinyinSearchSupport / 拼音搜索支持",
+    "version": "2.3.2",
+    "hidden": true,
+    "author": "DeterMination",
+    "lastUpdated": "2026-12-08T09:30:21Z",
     "stars": 3,
     "minGameVersion": "154",
     "hasScripts": false,
-    "hasJava": false,
-    "description": "random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS\ndoes he know"
+    "hasJava": true,
+    "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
   },
   {
     "repo": "redeagle0705/shinny-dustry",
@@ -4836,7 +4836,7 @@
     "version": "0.2.10",
     "hidden": true,
     "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-07T23:37:53Z",
+    "lastUpdated": "2026-12-08T09:33:09Z",
     "stars": 3,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -4850,12 +4850,26 @@
     "version": "v1.0.28",
     "hidden": false,
     "author": "XakyW56",
-    "lastUpdated": "2026-12-08T04:36:20Z",
+    "lastUpdated": "2026-12-08T11:54:15Z",
     "stars": 3,
     "minGameVersion": "157",
     "hasScripts": false,
     "hasJava": true,
     "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
+  },
+  {
+    "repo": "oleksiy1409liut/oleksiysstuff",
+    "internalName": "oleksiyresprites",
+    "name": "oleksiy's stuff",
+    "version": "0.15",
+    "hidden": false,
+    "author": "oleskiy",
+    "lastUpdated": "2026-12-08T17:09:13Z",
+    "stars": 3,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS\ndoes he know"
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -5866,20 +5880,6 @@
     "description": "世界は新たに創造され、我々は文明を再構築する"
   },
   {
-    "repo": "huanxefh/fluid-cells",
-    "internalName": "fcell",
-    "name": "Fluid Cells",
-    "version": "105",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-11-22T19:48:33Z",
-    "stars": 2,
-    "minGameVersion": "156",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Automatically adds fluid cell items for every fluid in game, including those from mods."
-  },
-  {
     "repo": "determination-wind/chineseredstone",
     "internalName": "chineseredstone",
     "name": "吃呢瑟",
@@ -5920,20 +5920,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Add long-window moving-average logistics speed rows under vanilla item speed display. / 在原版物流速度显示下方追加长窗口滑动平均行。"
-  },
-  {
-    "repo": "determination-wind/tripwire",
-    "internalName": "tripwire-dev",
-    "name": "Tripwire",
-    "version": "1.1.1",
-    "hidden": true,
-    "author": "DeterMination",
-    "lastUpdated": "2026-11-28T16:20:14Z",
-    "stars": 2,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Tripwire geofence alerts for Mindustry. Mindustry 地理围栏报警模组。"
   },
   {
     "repo": "kernelitt/osu-mindustry",
@@ -6006,20 +5992,6 @@
     "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；模组的资源统计会替代原版区块详情页的资源统计，在区块中时总览置顶显示当前区块，并在当前区块资源产量为负时按设定间隔提醒；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、负产量提醒开关、间隔与显示位置、阻止设备息屏、视野缩放范围、镜头缩放速度与更新镜像站。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod's resource stats replace the vanilla sector stats page, the current sector is pinned at the top while playing, and negative resource output triggers a reminder at the configured interval. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, a negative-output reminder toggle, interval and display position, keep-screen-awake, the camera zoom range and zoom speed, plus a configurable update mirror."
   },
   {
-    "repo": "sonip362/endustry",
-    "internalName": "endustry",
-    "name": "Endustry",
-    "version": "0.1.0",
-    "hidden": false,
-    "author": "Endustry Team",
-    "lastUpdated": "2026-12-06T10:54:47Z",
-    "stars": 2,
-    "minGameVersion": "136",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
-  },
-  {
     "repo": "hamsterhat/oct-lib",
     "internalName": "octlib",
     "name": "Octopus Defence Library",
@@ -6032,6 +6004,48 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "No description provided."
+  },
+  {
+    "repo": "sonip362/endustry",
+    "internalName": "endustry",
+    "name": "Endustry",
+    "version": "0.1.0",
+    "hidden": false,
+    "author": "Endustry Team",
+    "lastUpdated": "2026-12-08T08:57:53Z",
+    "stars": 2,
+    "minGameVersion": "136",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
+  },
+  {
+    "repo": "determination-wind/tripwire",
+    "internalName": "tripwire-dev",
+    "name": "Tripwire",
+    "version": "1.1.1",
+    "hidden": true,
+    "author": "DeterMination",
+    "lastUpdated": "2026-12-08T09:17:47Z",
+    "stars": 2,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Tripwire geofence alerts for Mindustry. Mindustry 地理围栏报警模组。"
+  },
+  {
+    "repo": "hiboy16/biomes",
+    "internalName": "biomes",
+    "name": "Biomes",
+    "version": "v0.2",
+    "hidden": false,
+    "author": "24Lowie",
+    "lastUpdated": "2026-12-08T12:42:08Z",
+    "stars": 2,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Sectors, Planets, And biomes will be added here"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -7602,20 +7616,6 @@
     "description": "Мод добавляющий много нового контента."
   },
   {
-    "repo": "determination-wind/betterprojectoroverlay",
-    "internalName": "betterprojectoroverlay",
-    "name": "BetterProjectorOverlay",
-    "version": "1.2.2",
-    "hidden": true,
-    "author": "DeterMination",
-    "lastUpdated": "2026-11-05T08:14:19Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Predict overdrive placement impact on power balance, scan and mark conflicting projectors, and provide optional chat/map warnings. / 预判超速投影放置后的电网盈亏，扫描并标记冲突投影，支持聊天与地图提示。"
-  },
-  {
     "repo": "determination-wind/hidewhatprocessorsshow",
     "internalName": "hidewhatprocessorsshow",
     "name": "Hide What Processors Show",
@@ -7628,20 +7628,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "通过两个独立快捷键隐藏世界处理器特效与动态 Marker，不修改地图逻辑。\nUse separate hotkeys to hide world processor effects and dynamic markers without changing map logic."
-  },
-  {
-    "repo": "determination-wind/betterminimap",
-    "internalName": "betterminimap",
-    "name": "betterMiniMap",
-    "version": "1.1.2",
-    "hidden": true,
-    "author": "DeterMination",
-    "lastUpdated": "2026-11-05T08:15:45Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Enhanced minimap overlay with directional unit icons, smart unit clustering, and optional building markers with team-aware filters. / 提供带朝向的单位图标、智能单位聚合与可筛选建筑标记的小地图增强层。"
   },
   {
     "repo": "loshpedina234-arch/visualoverhaul",
@@ -7964,6 +7950,48 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "A template of a completely different sprite system used on a unit."
+  },
+  {
+    "repo": "skyeboxuwu/erekir-092",
+    "internalName": "erekir092",
+    "name": "Erekir-092",
+    "version": "0.1",
+    "hidden": true,
+    "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
+    "lastUpdated": "2026-12-08T00:08:46Z",
+    "stars": 1,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n20/92 (3/75 maps complete)[]"
+  },
+  {
+    "repo": "determination-wind/betterminimap",
+    "internalName": "betterminimap",
+    "name": "betterMiniMap",
+    "version": "1.1.2",
+    "hidden": true,
+    "author": "DeterMination",
+    "lastUpdated": "2026-12-08T09:19:31Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Enhanced minimap overlay with directional unit icons, smart unit clustering, and optional building markers with team-aware filters. / 提供带朝向的单位图标、智能单位聚合与可筛选建筑标记的小地图增强层。"
+  },
+  {
+    "repo": "determination-wind/betterprojectoroverlay",
+    "internalName": "betterprojectoroverlay",
+    "name": "BetterProjectorOverlay",
+    "version": "1.2.2",
+    "hidden": true,
+    "author": "DeterMination",
+    "lastUpdated": "2026-12-08T09:20:26Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Predict overdrive placement impact on power balance, scan and mark conflicting projectors, and provide optional chat/map warnings. / 预判超速投影放置后的电网盈亏，扫描并标记冲突投影，支持聊天与地图提示。"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9574,19 +9602,5 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
-  },
-  {
-    "repo": "skyeboxuwu/erekir-092",
-    "internalName": "erekir092",
-    "name": "Erekir-092",
-    "version": "0.1",
-    "hidden": true,
-    "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
-    "lastUpdated": "2026-12-08T00:08:46Z",
-    "stars": 0,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n20/92 (3/75 maps complete)[]"
   }
 ]
