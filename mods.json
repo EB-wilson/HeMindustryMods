@@ -202,7 +202,7 @@
     "version": "4.5.1",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2026-12-06T17:51:56Z",
+    "lastUpdated": "2026-12-09T02:53:00Z",
     "stars": 136,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -4864,10 +4864,10 @@
     "version": "0.15",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-08T17:09:13Z",
+    "lastUpdated": "2026-12-08T20:30:45Z",
     "stars": 3,
     "minGameVersion": "154",
-    "hasScripts": false,
+    "hasScripts": true,
     "hasJava": false,
     "description": "random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS\ndoes he know"
   },
@@ -7994,6 +7994,20 @@
     "description": "Predict overdrive placement impact on power balance, scan and mark conflicting projectors, and provide optional chat/map warnings. / 预判超速投影放置后的电网盈亏，扫描并标记冲突投影，支持聊天与地图提示。"
   },
   {
+    "repo": "theking0661/mindustry-speedrun-timer",
+    "internalName": "speedrun-timer",
+    "name": "Speedrun Timer",
+    "version": "1.2",
+    "hidden": true,
+    "author": "The_King61",
+    "lastUpdated": "2026-12-08T18:52:17Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Timing-only mod for Mindustry speedruns. Shows RTA and IGT on screen and controls LiveSplit automatically. Does not change gameplay."
+  },
+  {
     "repo": "lorendoscsharp/tzarbimbajava",
     "internalName": "tzarbimbajava",
     "name": "tzarbimbajava",
@@ -9562,20 +9576,6 @@
     "description": "帮助制作 Mindustry 基础模组的游戏内工具：新建 Mod、编辑、调试武器。Modding help basically 帮助制作基础模组"
   },
   {
-    "repo": "theking0661/mindustry-speedrun-timer",
-    "internalName": "speedrun-timer",
-    "name": "Speedrun Timer",
-    "version": "1.1",
-    "hidden": true,
-    "author": "The_King61",
-    "lastUpdated": "2026-12-07T15:04:30Z",
-    "stars": 0,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Timing-only mod for Mindustry speedruns. Shows RTA and IGT on screen and controls LiveSplit automatically. Does not change gameplay."
-  },
-  {
     "repo": "deuzaoliveira759-cyber/resonanceaddon",
     "internalName": "resonance-addon",
     "name": "Resonance Addon",
@@ -9602,5 +9602,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
+  },
+  {
+    "repo": "coolvovanchik/sahed-drones",
+    "internalName": "sahed",
+    "name": "Sahed Drones",
+    "version": "0.1.0",
+    "hidden": false,
+    "author": "pinaplast",
+    "lastUpdated": "2026-12-08T21:43:39Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds plastic, batteries, and a kamikaze drone launcher for Serpulo. Fully AI-generated and unfinished: expect rough edges and unbalanced numbers."
   }
 ]
