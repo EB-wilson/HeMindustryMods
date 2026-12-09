@@ -202,7 +202,7 @@
     "version": "4.5.1",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2026-12-09T02:53:00Z",
+    "lastUpdated": "2026-12-09T16:09:01Z",
     "stars": 136,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -468,7 +468,7 @@
     "version": "0.51",
     "hidden": false,
     "author": "DeerCarbonate",
-    "lastUpdated": "2026-12-06T14:45:36Z",
+    "lastUpdated": "2026-12-09T04:41:45Z",
     "stars": 57,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -510,7 +510,7 @@
     "version": "2.1.3.3",
     "hidden": false,
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2026-12-08T07:33:31Z",
+    "lastUpdated": "2026-12-09T15:51:27Z",
     "stars": 52,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -692,7 +692,7 @@
     "version": "3.2.10",
     "hidden": false,
     "author": "[grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[]",
-    "lastUpdated": "2026-09-21T08:47:40Z",
+    "lastUpdated": "2026-12-09T05:54:00Z",
     "stars": 41,
     "minGameVersion": "159.7",
     "hasScripts": true,
@@ -1070,7 +1070,7 @@
     "version": "101.5",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-07T14:17:18Z",
+    "lastUpdated": "2026-12-09T07:21:18Z",
     "stars": 25,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -1120,20 +1120,6 @@
     "description": "A library mod for rendering black holes."
   },
   {
-    "repo": "jirocab/nyfalis",
-    "internalName": "olupis",
-    "name": "Nyfalis (Olupis)",
-    "version": "1.7.9",
-    "hidden": false,
-    "author": " ;3\nProgramming:\nRushieWashie, Siede, WMF Industries, Otamamori \n---------------------\nSprites:\nRushieWashie, NightmarishWolf, Ethanol10, kapzduke, Otamamori, Catana, Lixie, ItsKirby69\n---------------------\nMaps:\nRushieWashie, MrApple, NightmarishWolf ",
-    "lastUpdated": "2026-12-04T04:21:33Z",
-    "stars": 23,
-    "minGameVersion": "136",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "(⚠Work in progress⚠)\n Yet another planet mod \nThat does it's best to give the player(s) a bit of something new,\n with a minor hint of what the base game has to offer, focus on RTS controls, and pain on top"
-  },
-  {
     "repo": "determination-wind/logicsugar",
     "internalName": "logicsugar",
     "name": "Logic Sugar",
@@ -1146,6 +1132,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog."
+  },
+  {
+    "repo": "jirocab/nyfalis",
+    "internalName": "olupis",
+    "name": "Nyfalis (Olupis)",
+    "version": "1.7.9",
+    "hidden": false,
+    "author": " ;3\nProgramming:\nRushieWashie, Siede, WMF Industries, Otamamori \n---------------------\nSprites:\nRushieWashie, NightmarishWolf, Ethanol10, kapzduke, Otamamori, Catana, Lixie, ItsKirby69\n---------------------\nMaps:\nRushieWashie, MrApple, NightmarishWolf ",
+    "lastUpdated": "2026-12-09T05:20:55Z",
+    "stars": 23,
+    "minGameVersion": "136",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "(⚠Work in progress⚠)\n Yet another planet mod \nThat does it's best to give the player(s) a bit of something new,\n with a minor hint of what the base game has to offer, focus on RTS controls, and pain on top"
   },
   {
     "repo": "dong-wo-long/enhancementunits",
@@ -1442,6 +1442,20 @@
     "description": "\n\n  本模组的战役较难，不适合初次接触此游戏的玩家\n  模组难点体现在：\n波次时间短\n地形复杂\n敌人强大\n建议多多发展后勤资源\n使用发射台来提供源源不断的资源\n-\nThe campaign of this mod is very difficult and not suitable for players who are new to this game\nIt is recommended to have an understanding of the game after clearing the original version before playing this mod\nThe difficulty of the module is reflected in:\nWaves are very short\nComplex terrain\nthe enemy is strong\nIt is recommended to develop more logistical resources\nUse launch pads to provide a steady stream of resources\n------------------创世神起源\n"
   },
   {
+    "repo": "routerxdd/icicle-world",
+    "internalName": "icicle-world",
+    "name": "Buried in Ice",
+    "version": "0.9.6",
+    "hidden": false,
+    "author": "R.O.T.\nSpecial thanks:\nyesC48 for editing english translation\nxhstoyea for chinese translation",
+    "lastUpdated": "2026-10-09T18:26:19Z",
+    "stars": 15,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A mod that adds a new planet, where we will play in underground"
+  },
+  {
     "repo": "teamoct/erekir-music",
     "internalName": "erekir-music",
     "name": "Team Oct's Erekir Music",
@@ -1524,20 +1538,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Etigei Exilium offers a fresh and uniquely creative modded experience, featuring two planets and adding 161 blocks, 23 items, 22 units, and 20 sectors. \n\nEstablish colonies on the frozen planet of [sky]Neoulandia[white] and experience its own tech tree, destructible environment, such as destructible trees from which you can harvest timber, emphasis on unit cargo, and unique map design. The entire Neoulandia campaign is intimately interconnected with each map being adjacent and having connections to other maps, branching into economy-focused sectors or classic survival or attack maps. \n\n[orange]Rubiginosus[white] presents a collection of hardcore maps, inspired by Rusted Warfare, initially designed for multiplayer using Serpulo and Erekir technology. These missions have been retrofitted for a campaign experience with unique challenges for each map. Completing the Rubiginosus campaign will unlock a special resource on Neoulandia.\n\n[red]Requires Timber (EDT) as a dependency.\n\n[white]Discord:[blue] https://discord.com/invite/TJKZgr6UDg"
-  },
-  {
-    "repo": "routerxdd/icicle-world",
-    "internalName": "icicle-world",
-    "name": "Buried in Ice",
-    "version": "0.9.6",
-    "hidden": false,
-    "author": "R.O.T.\nSpecial thanks:\nyesC48 for editing english translation\nxhstoyea for chinese translation",
-    "lastUpdated": "2026-10-09T18:26:19Z",
-    "stars": 14,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A mod that adds a new planet, where we will play in underground"
   },
   {
     "repo": "sh1penfire/meld-java",
@@ -1680,18 +1680,18 @@
     "description": "The officially acknowledged port of New Console for v147-above.\n\nAdds a console UI superior to the built-in one and the ones provided by any other mods.\nUser-friendly interface, an actual code editor with syntax highlighting and indentation guides, assistance and more:\nA good log panel, execution history - all of that is included in this mod.\n\nIn addition to the console, this mod offers:\n- An ability to save as many scripts as you want and to either execute them or copy to the console\n- An ability to execute scripts when certain events get fired\n- A full-blown file browser (be careful, you can cause real harm with that!)\n\nSee README.md for more info."
   },
   {
-    "repo": "huanxefh/lovecraftian-library-java",
-    "internalName": "lovec",
-    "name": "Lovecraftian Library",
-    "version": "101.5",
+    "repo": "sputnuc/deepsea",
+    "internalName": "deepsea",
+    "name": "Project: Deep Sea",
+    "version": "0.4 (indev)",
     "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-07T15:40:09Z",
+    "author": "[#ffd469]Sputnuc",
+    "lastUpdated": "2026-12-05T20:32:34Z",
     "stars": 13,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
+    "minGameVersion": "159",
+    "hasScripts": false,
     "hasJava": true,
-    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
+    "description": "The mod is about underwater campaign and more. \n[#4b457a]You're going TOO DEEP to come back[white] \n\nSpecial thanks to: \n [#ef75ff]Cirrusisakey (c4anide) - for many things[white] \n [#ffb969]AnDashik - some help[white] \n [#ff3d61]Skifor - some sounds[white] \n [#d488db]Scp Solverion - music[white]"
   },
   {
     "repo": "laohuajiofficial/unitarsenal",
@@ -1706,6 +1706,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A mindustry mod which allow customize player's unit via using existing contents."
+  },
+  {
+    "repo": "huanxefh/lovecraftian-library-java",
+    "internalName": "lovec",
+    "name": "Lovecraftian Library",
+    "version": "101.5",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-09T07:19:19Z",
+    "stars": 13,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": true,
+    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
   },
   {
     "repo": "bloody-ocean/bloodyvisual",
@@ -1818,20 +1832,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Additional functionality"
-  },
-  {
-    "repo": "sputnuc/deepsea",
-    "internalName": "deepsea",
-    "name": "Project: Deep Sea",
-    "version": "0.4 (indev)",
-    "hidden": false,
-    "author": "[#ffd469]Sputnuc",
-    "lastUpdated": "2026-12-05T20:32:34Z",
-    "stars": 12,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "The mod is about underwater campaign and more. \n[#4b457a]You're going TOO DEEP to come back[white] \n\nSpecial thanks to: \n [#ef75ff]Cirrusisakey (c4anide) - for many things[white] \n [#ffb969]AnDashik - some help[white] \n [#ff3d61]Skifor - some sounds[white] \n [#d488db]Scp Solverion - music[white]"
   },
   {
     "repo": "m1cxzfw3q/endfield_industries",
@@ -2008,12 +2008,26 @@
     "version": "101.5",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-07T14:16:55Z",
+    "lastUpdated": "2026-12-09T07:19:48Z",
     "stars": 11,
     "minGameVersion": "160.1",
     "hasScripts": true,
     "hasJava": false,
     "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
+  },
+  {
+    "repo": "palle00/eclipse-build",
+    "internalName": "eclipse",
+    "name": "ECLIPSE",
+    "version": "1.1.1",
+    "hidden": false,
+    "author": "palle00",
+    "lastUpdated": "2026-12-09T15:01:06Z",
+    "stars": 11,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
   },
   {
     "repo": "redstonneur1256/mindustry-modlib",
@@ -2184,20 +2198,6 @@
     "description": "Mod themed around game: Corebound by Overcurve\n\nOriginally supposed to be an april fools version of Buried In Ice but i fucked up with deadlines\n\n\nWARNING: Mod is not going to explain its own mechanics directly so... READ THE DAMN DESCRIPTIONS OF BLOCKS please...\n"
   },
   {
-    "repo": "palle00/eclipse-build",
-    "internalName": "eclipse",
-    "name": "ECLIPSE",
-    "version": "1.1.0",
-    "hidden": false,
-    "author": "palle00",
-    "lastUpdated": "2026-12-07T09:09:40Z",
-    "stars": 10,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
-  },
-  {
     "repo": "agzam4/mindustry-mod",
     "internalName": "agzam4mod",
     "name": "Agzam's Mod",
@@ -2324,20 +2324,6 @@
     "description": "Color each independent power grid on minimap/full map, show live power balance, detect split outages, and suggest reconnect links. / 在小地图与全图按电网分色显示，实时展示电力盈亏，检测断网并给出快速重连建议。"
   },
   {
-    "repo": "coriummindustry/floodcompat",
-    "internalName": "floodcompat",
-    "name": "FloodCompat",
-    "version": "2.9.4",
-    "hidden": true,
-    "author": "io community",
-    "lastUpdated": "2026-11-26T20:28:19Z",
-    "stars": 9,
-    "minGameVersion": "160.4",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Improves your experience on the official Corium  Flood server."
-  },
-  {
     "repo": "alecthe2nd/tantros",
     "internalName": "tantros",
     "name": "Tantros",
@@ -2364,6 +2350,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A to be produced mod"
+  },
+  {
+    "repo": "coriummindustry/floodcompat",
+    "internalName": "floodcompat",
+    "name": "FloodCompat",
+    "version": "2.9.4",
+    "hidden": true,
+    "author": "io community",
+    "lastUpdated": "2026-12-09T10:13:02Z",
+    "stars": 9,
+    "minGameVersion": "160.4",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Improves your experience on the official Corium  Flood server."
   },
   {
     "repo": "p101q/snowdustry",
@@ -4032,18 +4032,18 @@
     "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands."
   },
   {
-    "repo": "cardillan/mlogdevtools",
-    "internalName": "mlog-assertions-8",
-    "name": "Mlog Dev Tools",
-    "version": "0.14.1",
+    "repo": "redeagle0705/shinny-dustry",
+    "internalName": "mshaders",
+    "name": "Mindustry Shaders",
+    "version": "0.2.10",
     "hidden": true,
-    "author": "cardillan",
-    "lastUpdated": "2026-12-08T06:52:16Z",
+    "author": "REDEagle0705, Claude",
+    "lastUpdated": "2026-12-08T09:33:09Z",
     "stars": 4,
-    "minGameVersion": "160.5",
+    "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
-    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting, filtering and searching variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
+    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8."
   },
   {
     "repo": "florfir/md-proxy",
@@ -4058,6 +4058,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "idk."
+  },
+  {
+    "repo": "cardillan/mlogdevtools",
+    "internalName": "mlog-assertions-8",
+    "name": "Mlog Dev Tools",
+    "version": "0.14.2",
+    "hidden": true,
+    "author": "cardillan",
+    "lastUpdated": "2026-12-09T15:29:09Z",
+    "stars": 4,
+    "minGameVersion": "160.5",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting, filtering and searching variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4830,27 +4844,13 @@
     "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
   },
   {
-    "repo": "redeagle0705/shinny-dustry",
-    "internalName": "mshaders",
-    "name": "Mindustry Shaders",
-    "version": "0.2.10",
-    "hidden": true,
-    "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-08T09:33:09Z",
-    "stars": 3,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8."
-  },
-  {
     "repo": "newxaky/neowex",
     "internalName": "newex",
     "name": "NeoWex v1.0.28 T",
     "version": "v1.0.28",
     "hidden": false,
     "author": "XakyW56",
-    "lastUpdated": "2026-12-08T11:54:15Z",
+    "lastUpdated": "2026-12-09T04:30:39Z",
     "stars": 3,
     "minGameVersion": "157",
     "hasScripts": false,
@@ -4864,7 +4864,7 @@
     "version": "0.15",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-08T20:30:45Z",
+    "lastUpdated": "2026-12-09T16:22:33Z",
     "stars": 3,
     "minGameVersion": "154",
     "hasScripts": true,
@@ -6006,20 +6006,6 @@
     "description": "No description provided."
   },
   {
-    "repo": "sonip362/endustry",
-    "internalName": "endustry",
-    "name": "Endustry",
-    "version": "0.1.0",
-    "hidden": false,
-    "author": "Endustry Team",
-    "lastUpdated": "2026-12-08T08:57:53Z",
-    "stars": 2,
-    "minGameVersion": "136",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
-  },
-  {
     "repo": "determination-wind/tripwire",
     "internalName": "tripwire-dev",
     "name": "Tripwire",
@@ -6046,6 +6032,34 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Sectors, Planets, And biomes will be added here"
+  },
+  {
+    "repo": "theking0661/mindustry-speedrun-timer",
+    "internalName": "speedrun-timer",
+    "name": "Speedrun Timer",
+    "version": "1.2",
+    "hidden": true,
+    "author": "The_King61",
+    "lastUpdated": "2026-12-08T18:52:17Z",
+    "stars": 2,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Timing-only mod for Mindustry speedruns. Shows RTA and IGT on screen and controls LiveSplit automatically. Does not change gameplay."
+  },
+  {
+    "repo": "sonip362/endustry",
+    "internalName": "endustry",
+    "name": "Endustry",
+    "version": "0.1.1",
+    "hidden": false,
+    "author": "Endustry Team",
+    "lastUpdated": "2026-12-09T10:18:47Z",
+    "stars": 2,
+    "minGameVersion": "136",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
   },
   {
     "repo": "lehanchic/factory-units",
@@ -7812,20 +7826,6 @@
     "description": "This mod adds a multitude of blocks and mechanics to Serpulo.\n  Here are all the new blocks:\n  The mod adds:\n  Waste incinerators\n  Triple Distributor\n  Explosive walls\n  Conveyors\n  Drills...\n  And all of this is in the Serpulo tech tree!"
   },
   {
-    "repo": "xpdustry/slf4md",
-    "internalName": "slf4md",
-    "name": "SLF4MD",
-    "version": "1.3.0",
-    "hidden": true,
-    "author": "xpdustry",
-    "lastUpdated": "2026-11-30T05:58:02Z",
-    "stars": 1,
-    "minGameVersion": "157",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A basic SLF4J implementation for Mindustry."
-  },
-  {
     "repo": "fat-bird-owner/gier-java-side",
     "internalName": "gier-java",
     "name": "Gier: Java Side",
@@ -7896,20 +7896,6 @@
     "description": "The weather will be only snowy!"
   },
   {
-    "repo": "deuzaoliveira759-cyber/pumps-mod",
-    "internalName": "my-pump-mod",
-    "name": "More Pumps",
-    "version": "1.0",
-    "hidden": false,
-    "author": "deuzaoliveira759-cyber",
-    "lastUpdated": "2026-12-05T21:37:12Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "mod Adds liquid pumps."
-  },
-  {
     "repo": "mullibenmolly/starshineplan",
     "internalName": "xx-mod",
     "name": "StarshinePlan",
@@ -7936,20 +7922,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "一个给单位或子弹提供随机强化的Java模组\n A Java mod that gives random buffs to units or bullets"
-  },
-  {
-    "repo": "j-n-ix/directional-unit-mindustry-",
-    "internalName": "template-dir-unit",
-    "name": "Directional Unit",
-    "version": "1.1",
-    "hidden": false,
-    "author": "jinx",
-    "lastUpdated": "2026-12-06T14:34:52Z",
-    "stars": 1,
-    "minGameVersion": "146",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "A template of a completely different sprite system used on a unit."
   },
   {
     "repo": "skyeboxuwu/erekir-092",
@@ -7994,18 +7966,46 @@
     "description": "Predict overdrive placement impact on power balance, scan and mark conflicting projectors, and provide optional chat/map warnings. / 预判超速投影放置后的电网盈亏，扫描并标记冲突投影，支持聊天与地图提示。"
   },
   {
-    "repo": "theking0661/mindustry-speedrun-timer",
-    "internalName": "speedrun-timer",
-    "name": "Speedrun Timer",
-    "version": "1.2",
-    "hidden": true,
-    "author": "The_King61",
-    "lastUpdated": "2026-12-08T18:52:17Z",
+    "repo": "j-n-ix/directional-unit-mindustry-",
+    "internalName": "template-dir-unit",
+    "name": "Directional Unit",
+    "version": "1.1",
+    "hidden": false,
+    "author": "jinx",
+    "lastUpdated": "2026-12-09T03:31:35Z",
     "stars": 1,
-    "minGameVersion": "154",
+    "minGameVersion": "146",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A template of a completely different sprite system used on a unit."
+  },
+  {
+    "repo": "deuzaoliveira759-cyber/pumps-mod",
+    "internalName": "my-pump-mod",
+    "name": "More Pumps",
+    "version": "1.1",
+    "hidden": false,
+    "author": "deuzaoliveira759-cyber",
+    "lastUpdated": "2026-12-09T11:46:45Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "mod Adds liquid pumps."
+  },
+  {
+    "repo": "xpdustry/slf4md",
+    "internalName": "slf4md",
+    "name": "SLF4MD",
+    "version": "1.3.0",
+    "hidden": true,
+    "author": "xpdustry",
+    "lastUpdated": "2026-12-09T13:51:16Z",
+    "stars": 1,
+    "minGameVersion": "157",
     "hasScripts": false,
     "hasJava": true,
-    "description": "Timing-only mod for Mindustry speedruns. Shows RTA and IGT on screen and controls LiveSplit automatically. Does not change gameplay."
+    "description": "A basic SLF4J implementation for Mindustry."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9604,17 +9604,45 @@
     "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
   },
   {
+    "repo": "stilltiger45/funmade-mod",
+    "internalName": "funmade-mod",
+    "name": "FunMade Mod",
+    "version": "1.11.1",
+    "hidden": false,
+    "author": "FunMade",
+    "lastUpdated": "2026-12-09T09:45:42Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Ванильные юниты Serpulo из Mindustry — перенесены для тестов и изучения."
+  },
+  {
+    "repo": "ffw-99/cat-ears-addition",
+    "internalName": "cat-ears-addition",
+    "name": "Cat Ears addition",
+    "version": "1.0",
+    "hidden": true,
+    "author": "Ace Of Spade and FFW",
+    "lastUpdated": "2026-12-09T15:49:41Z",
+    "stars": 0,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Makes units have cat ears :3"
+  },
+  {
     "repo": "coolvovanchik/sahed-drones",
-    "internalName": "sahed",
-    "name": "Sahed Drones",
-    "version": "0.1.0",
+    "internalName": "more-drones",
+    "name": "More Drones",
+    "version": "0.3.1",
     "hidden": false,
     "author": "pinaplast",
-    "lastUpdated": "2026-12-08T21:43:39Z",
+    "lastUpdated": "2026-12-09T17:23:39Z",
     "stars": 0,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
-    "description": "Adds plastic, batteries, and a kamikaze drone launcher for Serpulo. Fully AI-generated and unfinished: expect rough edges and unbalanced numbers."
+    "description": "Adds plastic, batteries, warheads and a rotatable kamikaze drone launcher for Serpulo. Fully AI-generated: balance pass is done, development continues."
   }
 ]
