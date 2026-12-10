@@ -336,6 +336,20 @@
     "description": "A Mindustry builds including some classic ones are added to Mindustry v7!"
   },
   {
+    "repo": "pointifix/autodrill",
+    "internalName": "auto-drill",
+    "name": "AutoDrill",
+    "version": "1.0",
+    "hidden": true,
+    "author": "Pointifix",
+    "lastUpdated": "2026-05-30T09:43:24Z",
+    "stars": 76,
+    "minGameVersion": "158",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds tools for automatically filling resource patches with drills"
+  },
+  {
     "repo": "tnmspiroct/exoprosopa",
     "internalName": "exoprosopa",
     "name": "Exoprosopa",
@@ -348,20 +362,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "  [#93E2EE]Exoprosopa[] adds a new planet, Frostnova, into the game.\n  Frostnova is a deceptively frozen planet. A volatile and hazardous tundra hides a dormant faction, Astral.\n  It has a fully playable campaign with 20 campaign and 11 optional maps. \n  \n  Polished content & linear campaign progression.\n  Contains over 320 pieces of unique content, including blocks, liquids, items, units and specialized guardian.\n  Pure modded without reuse any vanilla content.\n  \n  [accent]If you find any issues or want to gives suggestions\n  feel free to join the Exoprosopa Discord server.\n  Check it on my profile. My username is tnmspiroctmain[].\n  \n  [#93E2EE]Exoprosopa[] is available in the following languages:\n  - English\n  - Indonesian\n  - Russian\n  - Simplified Chinese\n\nEnjoy!"
-  },
-  {
-    "repo": "pointifix/autodrill",
-    "internalName": "auto-drill",
-    "name": "AutoDrill",
-    "version": "1.0",
-    "hidden": true,
-    "author": "Pointifix",
-    "lastUpdated": "2026-05-30T09:43:24Z",
-    "stars": 75,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Adds tools for automatically filling resource patches with drills"
   },
   {
     "repo": "teamoct/fos",
@@ -524,7 +524,7 @@
     "version": "7",
     "hidden": false,
     "author": "Liz Aurora",
-    "lastUpdated": "2026-12-05T23:48:24Z",
+    "lastUpdated": "2026-12-10T03:26:09Z",
     "stars": 51,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -1070,7 +1070,7 @@
     "version": "101.5",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-09T07:21:18Z",
+    "lastUpdated": "2026-12-10T05:37:16Z",
     "stars": 25,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -1714,7 +1714,7 @@
     "version": "101.5",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-09T07:19:19Z",
+    "lastUpdated": "2026-12-10T05:37:30Z",
     "stars": 13,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -4844,32 +4844,32 @@
     "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
   },
   {
-    "repo": "newxaky/neowex",
-    "internalName": "newex",
-    "name": "NeoWex v1.0.28 T",
-    "version": "v1.0.28",
-    "hidden": false,
-    "author": "XakyW56",
-    "lastUpdated": "2026-12-09T04:30:39Z",
-    "stars": 3,
-    "minGameVersion": "157",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
-  },
-  {
     "repo": "oleksiy1409liut/oleksiysstuff",
     "internalName": "oleksiyresprites",
     "name": "oleksiy's stuff",
     "version": "0.15",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-09T16:22:33Z",
+    "lastUpdated": "2026-12-09T20:46:02Z",
     "stars": 3,
     "minGameVersion": "154",
     "hasScripts": true,
     "hasJava": false,
     "description": "random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS\ndoes he know"
+  },
+  {
+    "repo": "newxaky/neowex",
+    "internalName": "newex",
+    "name": "NeoWex v1.0.35 T",
+    "version": "v1.0.35",
+    "hidden": false,
+    "author": "XakyW56",
+    "lastUpdated": "2026-12-10T04:34:20Z",
+    "stars": 3,
+    "minGameVersion": "157",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6060,6 +6060,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
+  },
+  {
+    "repo": "kjeraganderr/endless-wars",
+    "internalName": "endless wars",
+    "name": "Endless Wars",
+    "version": "0.9",
+    "hidden": false,
+    "author": "Gander",
+    "lastUpdated": "2026-12-10T02:36:36Z",
+    "stars": 2,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -7756,20 +7770,6 @@
     "description": "Client-side Alt+WASD free camera. Home returns to player."
   },
   {
-    "repo": "akilis81x/fenadi",
-    "internalName": "fenadi",
-    "name": "Fenadi",
-    "version": "0.1",
-    "hidden": false,
-    "author": "Akilis81",
-    "lastUpdated": "2026-11-24T15:29:13Z",
-    "stars": 1,
-    "minGameVersion": "154.1",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
-  },
-  {
     "repo": "nosbhghggg/new-yr2-logic-monitor",
     "internalName": "yr2-logic-monitor",
     "name": "new-yr2-logic-monitor",
@@ -7980,20 +7980,6 @@
     "description": "A template of a completely different sprite system used on a unit."
   },
   {
-    "repo": "deuzaoliveira759-cyber/pumps-mod",
-    "internalName": "my-pump-mod",
-    "name": "More Pumps",
-    "version": "1.1",
-    "hidden": false,
-    "author": "deuzaoliveira759-cyber",
-    "lastUpdated": "2026-12-09T11:46:45Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "mod Adds liquid pumps."
-  },
-  {
     "repo": "xpdustry/slf4md",
     "internalName": "slf4md",
     "name": "SLF4MD",
@@ -8006,6 +7992,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A basic SLF4J implementation for Mindustry."
+  },
+  {
+    "repo": "deuzaoliveira759-cyber/pumps-mod",
+    "internalName": "my-pump-mod",
+    "name": "More Pumps",
+    "version": "1.1",
+    "hidden": false,
+    "author": "deuzaoliveira759-cyber",
+    "lastUpdated": "2026-12-09T20:08:53Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "mod Adds liquid pumps."
+  },
+  {
+    "repo": "akilis81x/fenadi",
+    "internalName": "fenadi",
+    "name": "Fenadi",
+    "version": "0.1",
+    "hidden": false,
+    "author": "Akilis81",
+    "lastUpdated": "2026-12-10T01:11:11Z",
+    "stars": 1,
+    "minGameVersion": "154.1",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9604,20 +9618,6 @@
     "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
   },
   {
-    "repo": "stilltiger45/funmade-mod",
-    "internalName": "funmade-mod",
-    "name": "FunMade Mod",
-    "version": "1.11.1",
-    "hidden": false,
-    "author": "FunMade",
-    "lastUpdated": "2026-12-09T09:45:42Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Ванильные юниты Serpulo из Mindustry — перенесены для тестов и изучения."
-  },
-  {
     "repo": "ffw-99/cat-ears-addition",
     "internalName": "cat-ears-addition",
     "name": "Cat Ears addition",
@@ -9632,17 +9632,31 @@
     "description": "Makes units have cat ears :3"
   },
   {
+    "repo": "stilltiger45/funmade-mod",
+    "internalName": "funmade-mod",
+    "name": "FunMade Mod",
+    "version": "1.11.1",
+    "hidden": false,
+    "author": "FunMade",
+    "lastUpdated": "2026-12-09T19:17:53Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Ванильные юниты Serpulo из Mindustry — перенесены для тестов и изучения."
+  },
+  {
     "repo": "coolvovanchik/sahed-drones",
     "internalName": "more-drones",
     "name": "More Drones",
-    "version": "0.3.1",
+    "version": "0.3.3",
     "hidden": false,
     "author": "pinaplast",
-    "lastUpdated": "2026-12-09T17:23:39Z",
+    "lastUpdated": "2026-12-09T19:45:00Z",
     "stars": 0,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
-    "description": "Adds plastic, batteries, warheads and a rotatable kamikaze drone launcher for Serpulo. Fully AI-generated: balance pass is done, development continues."
+    "description": "Adds plastic, batteries, warheads and a rotatable kamikaze drone launcher for Serpulo, with an on-screen joystick for the drone on phones. Fully AI-generated: balance pass is done, development continues."
   }
 ]
