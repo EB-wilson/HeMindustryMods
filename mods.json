@@ -7,7 +7,7 @@
     "hidden": false,
     "author": "Yuria & Lao",
     "lastUpdated": "2026-12-07T16:41:54Z",
-    "stars": 657,
+    "stars": 658,
     "minGameVersion": "159.7",
     "hasScripts": false,
     "hasJava": true,
@@ -34,7 +34,7 @@
     "version": "1.7.5",
     "hidden": false,
     "author": "Catser",
-    "lastUpdated": "2026-11-25T03:18:30Z",
+    "lastUpdated": "2026-12-13T15:04:09Z",
     "stars": 282,
     "minGameVersion": "156.2",
     "hasScripts": false,
@@ -118,7 +118,7 @@
     "version": "4.0.6.3",
     "hidden": false,
     "author": "RAdea.exe",
-    "lastUpdated": "2026-12-12T19:06:56Z",
+    "lastUpdated": "2026-12-13T10:49:22Z",
     "stars": 162,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -146,7 +146,7 @@
     "version": "16.0",
     "hidden": false,
     "author": "Snake",
-    "lastUpdated": "2026-12-12T08:24:37Z",
+    "lastUpdated": "2026-12-13T06:26:56Z",
     "stars": 148,
     "minGameVersion": "136",
     "hasScripts": true,
@@ -308,6 +308,20 @@
     "description": "A collection of random ideas that come to my head.\n\nREQUIRES `MEEPofFaith/black-hole-renderer` TO RUN."
   },
   {
+    "repo": "eb-wilson/toomanyitems",
+    "internalName": "tmi",
+    "name": "Too Many Items",
+    "version": "3.3",
+    "hidden": true,
+    "author": "EBwilson",
+    "lastUpdated": "2026-09-21T17:06:22Z",
+    "stars": 80,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "An auxiliary mod that provides you with quick retrieval of production and collection guidance information for materials, units, buildings, minerals, etc., so that you are no longer overwhelmed by installing too many mods.\n\n---\n\n一个辅助mod，为您提供快速检索材料，单位，建筑和矿物等的生产与采集引导信息，让您不再因为安装了太多mod而不知所措"
+  },
+  {
     "repo": "vvseangtvv/project-restoration",
     "internalName": "restored-mind",
     "name": "Project: Restoration",
@@ -320,20 +334,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A Mindustry builds including some classic ones are added to Mindustry v7!"
-  },
-  {
-    "repo": "eb-wilson/toomanyitems",
-    "internalName": "tmi",
-    "name": "Too Many Items",
-    "version": "3.3",
-    "hidden": true,
-    "author": "EBwilson",
-    "lastUpdated": "2026-09-21T17:06:22Z",
-    "stars": 79,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "An auxiliary mod that provides you with quick retrieval of production and collection guidance information for materials, units, buildings, minerals, etc., so that you are no longer overwhelmed by installing too many mods.\n\n---\n\n一个辅助mod，为您提供快速检索材料，单位，建筑和矿物等的生产与采集引导信息，让您不再因为安装了太多mod而不知所措"
   },
   {
     "repo": "pointifix/autodrill",
@@ -454,7 +454,7 @@
     "version": "0.51",
     "hidden": false,
     "author": "DeerCarbonate",
-    "lastUpdated": "2026-12-12T07:29:49Z",
+    "lastUpdated": "2026-12-13T14:45:21Z",
     "stars": 59,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -748,7 +748,7 @@
     "version": "200000",
     "hidden": true,
     "author": "DeterMination (BEK)",
-    "lastUpdated": "2026-12-12T16:10:23Z",
+    "lastUpdated": "2026-12-13T04:20:18Z",
     "stars": 36,
     "minGameVersion": "160.1",
     "hasScripts": false,
@@ -826,6 +826,20 @@
     "description": "Not recommended for weak devices. Only supports Vanilla/Supported-Json content. This mod replaces/add some effects, and may cause issues with mods that actively check on those effects. May conflict with vanilla bloom."
   },
   {
+    "repo": "zelaux/bytelogicmod",
+    "internalName": "byte-logic-mod",
+    "name": "Byte Logic Mod",
+    "version": "v1.1.0",
+    "hidden": false,
+    "author": "Zelaux",
+    "lastUpdated": "2024-09-24T22:19:06Z",
+    "stars": 30,
+    "minGameVersion": "136",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds byte logic blocks from v5"
+  },
+  {
     "repo": "wmf-industries/expandedindustries",
     "internalName": "ei",
     "name": "Expanded Industries",
@@ -852,20 +866,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Needs the Hjson++ library\n\nMOD IN THE ALPHA!\nThis is collaboration mod.\n\nAsterion Team\n\n[#92d3ff]Sputnuc [white]— [accent]creator.\n[#ffa0a0]Bloody Ocean [white]— [accent]spriter.\n[#d13050]AnDashik [white]— [accent]coder, spriter, mapper.\n[#a3e7b8]Ace [white]— [accent]composer.\n[#5245c9]R.O.T [white]— [accent]coder, spriter.\n[#e2478f]Sundered [white]— [accent]some sprites.\n[#dbddca]Los Sasikos [white]— [accent]help with balance & sprites."
-  },
-  {
-    "repo": "zelaux/bytelogicmod",
-    "internalName": "byte-logic-mod",
-    "name": "Byte Logic Mod",
-    "version": "v1.1.0",
-    "hidden": false,
-    "author": "Zelaux",
-    "lastUpdated": "2024-09-24T22:19:06Z",
-    "stars": 29,
-    "minGameVersion": "136",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Adds byte logic blocks from v5"
   },
   {
     "repo": "dustdustry/patcheditor",
@@ -1070,7 +1070,7 @@
     "version": "101.5",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-11T07:57:30Z",
+    "lastUpdated": "2026-12-13T11:59:01Z",
     "stars": 25,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -1137,10 +1137,10 @@
     "repo": "determination-wind/logicsugar",
     "internalName": "logicsugar",
     "name": "Logic Sugar",
-    "version": "6.4.1",
+    "version": "6.4.2",
     "hidden": true,
     "author": "DeterMination-Wind",
-    "lastUpdated": "2026-12-12T16:09:51Z",
+    "lastUpdated": "2026-12-13T01:51:56Z",
     "stars": 23,
     "minGameVersion": "160.1",
     "hasScripts": false,
@@ -1714,7 +1714,7 @@
     "version": "101.5",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-11T07:55:34Z",
+    "lastUpdated": "2026-12-13T11:58:04Z",
     "stars": 13,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -2016,20 +2016,6 @@
     "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
   },
   {
-    "repo": "huanxefh/lovecraftian-laboratory",
-    "internalName": "loveclab",
-    "name": "Lovecraftian Laboratory",
-    "version": "101.5",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-11T07:56:43Z",
-    "stars": 11,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
-  },
-  {
     "repo": "qsbich/stell-product",
     "internalName": "原版拓展",
     "name": "钢铁工业",
@@ -2042,6 +2028,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "当你在在行星发射终端击退最后敌人时，他们小部分部队逃逸到了更遥远的星系，他们用极快的时间打败了原住民，当你发现他们的时候他们早已占领整个星球以及他旁边的卫星\n为维护 赛普勒斯的和平 我们决定出征 科沃德星系 铲除敌人的残党"
+  },
+  {
+    "repo": "huanxefh/lovecraftian-laboratory",
+    "internalName": "loveclab",
+    "name": "Lovecraftian Laboratory",
+    "version": "101.5",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-13T11:58:42Z",
+    "stars": 11,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
   },
   {
     "repo": "redstonneur1256/mindustry-modlib",
@@ -2324,20 +2324,6 @@
     "description": "Color each independent power grid on minimap/full map, show live power balance, detect split outages, and suggest reconnect links. / 在小地图与全图按电网分色显示，实时展示电力盈亏，检测断网并给出快速重连建议。"
   },
   {
-    "repo": "undefined-1026/mindustry_multidimensionalmod",
-    "internalName": "mdimension",
-    "name": "Multi Dimensional",
-    "version": "0.2.1",
-    "hidden": false,
-    "author": "Bilibili:arknights player / Github:undefined-1026",
-    "lastUpdated": "2026-12-08T13:53:06Z",
-    "stars": 9,
-    "minGameVersion": "160.3",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A to be produced mod"
-  },
-  {
     "repo": "coriummindustry/floodcompat",
     "internalName": "floodcompat",
     "name": "FloodCompat",
@@ -2352,13 +2338,27 @@
     "description": "Improves your experience on the official Corium  Flood server."
   },
   {
+    "repo": "undefined-1026/mindustry_multidimensionalmod",
+    "internalName": "mdimension",
+    "name": "Multi Dimensional",
+    "version": "0.2.1",
+    "hidden": false,
+    "author": "Bilibili:arknights player / Github:undefined-1026",
+    "lastUpdated": "2026-12-13T05:31:42Z",
+    "stars": 9,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A to be produced mod"
+  },
+  {
     "repo": "alecthe2nd/tantros",
     "internalName": "tantros",
     "name": "Tantros",
     "version": "1.2.2",
     "hidden": false,
     "author": "Alecthe2nd, bob26786",
-    "lastUpdated": "2026-12-12T22:41:23Z",
+    "lastUpdated": "2026-12-13T06:49:17Z",
     "stars": 9,
     "minGameVersion": "160.8",
     "hasScripts": false,
@@ -3110,11 +3110,11 @@
   {
     "repo": "newxaky/neowex",
     "internalName": "newex",
-    "name": "NeoWex v1.0.28 T",
-    "version": "v1.0.28",
+    "name": "NeoWex v1.0.39 T",
+    "version": "v1.0.39",
     "hidden": false,
     "author": "XakyW56",
-    "lastUpdated": "2026-12-12T11:05:51Z",
+    "lastUpdated": "2026-12-13T11:32:53Z",
     "stars": 6,
     "minGameVersion": "157",
     "hasScripts": false,
@@ -4060,20 +4060,6 @@
     "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
   },
   {
-    "repo": "oleksiy1409liut/oleksiysstuff",
-    "internalName": "oleksiyresprites",
-    "name": "oleksiy's stuff",
-    "version": "0.15",
-    "hidden": false,
-    "author": "oleskiy",
-    "lastUpdated": "2026-12-12T21:40:13Z",
-    "stars": 4,
-    "minGameVersion": "154",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "random additional stuff in the game, beta versions only, credit to photon_gravity for the galvanized subunit sprite that i used for GSS\ndoes he know"
-  },
-  {
     "repo": "bowen-h0/mindustry-mod-cryon",
     "internalName": "cryon",
     "name": "Project Farstar (Cryon)",
@@ -4086,6 +4072,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\nDark V（贴图）\n"
+  },
+  {
+    "repo": "oleksiy1409liut/oleksiysstuff",
+    "internalName": "oleksiyresprites",
+    "name": "oleksiy's stuff",
+    "version": "0.21",
+    "hidden": false,
+    "author": "oleskiy",
+    "lastUpdated": "2026-12-13T15:36:21Z",
+    "stars": 4,
+    "minGameVersion": "154",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\ndoes he know\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4564,20 +4564,6 @@
     "description": "A mod that extends logical statements\n 一个扩展了逻辑语句的模组"
   },
   {
-    "repo": "shenqixingqioule/dawn",
-    "internalName": "破晓",
-    "name": "DAWN",
-    "version": "alpha-0-2-2",
-    "hidden": false,
-    "author": "神奇星球了",
-    "lastUpdated": "2026-10-17T03:45:42Z",
-    "stars": 3,
-    "minGameVersion": "160.7",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "\n\n[gray]支持语言\n\n - [red]简体中文\n\n[gray] - [red]English\n\n\n[white]致谢\n某个t3小飞机 - 核心蓝图\n白义F-061 - 战役地图 & 部分简介\n\n为了您游玩此MOD拥有更佳的体验，请使用原版Mindustry游玩(不包含MdtX、学术等辅助版本)\n\n\n[red]请在游玩此MOD前开启双击采矿！\n\n[red]Please enable Double-Tap to Mine before playing this MOD!\n\n\n[gray]GitHub开源链接: https://github.com/shenqixingqioule/DAWN"
-  },
-  {
     "repo": "momiji142857/ve-addon-momijiadd",
     "internalName": "ve-addon-momiji",
     "name": "VE Addon: MomijiAdd",
@@ -4856,6 +4842,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
+  },
+  {
+    "repo": "shenqixingqioule/dawn",
+    "internalName": "破晓",
+    "name": "DAWN",
+    "version": "alpha-0-2-2",
+    "hidden": false,
+    "author": "神奇星球了",
+    "lastUpdated": "2026-12-13T13:19:40Z",
+    "stars": 3,
+    "minGameVersion": "160.7",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "\n\n[gray]支持语言\n\n - [red]简体中文\n\n[gray] - [red]English\n\n\n[white]致谢\n某个t3小飞机 - 核心蓝图\n白义F-061 - 战役地图 & 部分简介\n\n为了您游玩此MOD拥有更佳的体验，请使用原版Mindustry游玩(不包含MdtX、学术等辅助版本)\n\n\n[red]请在游玩此MOD前开启双击采矿！\n\n[red]Please enable Double-Tap to Mine before playing this MOD!\n\n\n[gray]GitHub开源链接: https://github.com/shenqixingqioule/DAWN"
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6034,20 +6034,6 @@
     "description": "Timing-only mod for Mindustry speedruns. Shows RTA and IGT on screen and controls LiveSplit automatically. Does not change gameplay."
   },
   {
-    "repo": "sonip362/endustry",
-    "internalName": "endustry",
-    "name": "Endustry",
-    "version": "0.1.1",
-    "hidden": false,
-    "author": "Endustry Team",
-    "lastUpdated": "2026-12-12T05:31:59Z",
-    "stars": 2,
-    "minGameVersion": "136",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
-  },
-  {
     "repo": "pancreaticcancer731/tuff-mod",
     "internalName": "tuff-mod",
     "name": "Tuff Mod",
@@ -6062,32 +6048,32 @@
     "description": "In dev: some things are prone to change, this isn't finished yet.\n\nThis mod adds a variety of tuff blocks, units, even a tuff faction and tuff planet with a dedicated campaign.\nAll credits go to the Tuff Lord."
   },
   {
-    "repo": "hamsterhat/oct-lib",
-    "internalName": "octlib",
-    "name": "Octopus Defence Library",
-    "version": "1.9",
-    "hidden": false,
-    "author": "HamsterHat",
-    "lastUpdated": "2026-12-12T14:24:38Z",
-    "stars": 2,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "No description provided."
-  },
-  {
     "repo": "anstar263/galaxy",
     "internalName": "galaxy",
     "name": "星系Galaxy",
-    "version": "2.1.10",
+    "version": "2.1.11",
     "hidden": false,
     "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "lastUpdated": "2026-12-12T16:48:02Z",
+    "lastUpdated": "2026-12-13T10:20:56Z",
     "stars": 2,
     "minGameVersion": "160.8",
     "hasScripts": false,
     "hasJava": true,
     "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
+  },
+  {
+    "repo": "sonip362/endustry",
+    "internalName": "endustry",
+    "name": "Endustry",
+    "version": "0.1.1",
+    "hidden": false,
+    "author": "Endustry Team",
+    "lastUpdated": "2026-12-13T11:14:54Z",
+    "stars": 2,
+    "minGameVersion": "136",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
   },
   {
     "repo": "kjeraganderr/endless-wars",
@@ -6096,12 +6082,40 @@
     "version": "0.9.05",
     "hidden": false,
     "author": "Gander",
-    "lastUpdated": "2026-12-13T01:11:48Z",
+    "lastUpdated": "2026-12-13T12:51:37Z",
     "stars": 2,
     "minGameVersion": "159",
     "hasScripts": true,
     "hasJava": false,
     "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
+  },
+  {
+    "repo": "oleksiy1409liut/pollution",
+    "internalName": "pollution",
+    "name": "Pollution",
+    "version": "1.9",
+    "hidden": false,
+    "author": "olek",
+    "lastUpdated": "2026-12-13T13:37:59Z",
+    "stars": 2,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Drills, factories and generators pollute the world. Pollution spreads and kills grass. This mod is also a library that adds certain variables to json/java, only downlaod from releases or the releases folder in github."
+  },
+  {
+    "repo": "hamsterhat/oct-lib",
+    "internalName": "octlib",
+    "name": "Octopus Defence Library",
+    "version": "1.9",
+    "hidden": false,
+    "author": "HamsterHat",
+    "lastUpdated": "2026-12-13T15:28:12Z",
+    "stars": 2,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "No description provided."
   },
   {
     "repo": "lehanchic/factory-units",
@@ -7882,20 +7896,6 @@
     "description": "The weather will be only snowy!"
   },
   {
-    "repo": "mullibenmolly/starshineplan",
-    "internalName": "xx-mod",
-    "name": "StarshinePlan",
-    "version": "0.0.3_v160.5",
-    "hidden": false,
-    "author": "molo\nmullibenMolly",
-    "lastUpdated": "2026-12-06T09:39:06Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "基本独立于原版内容，请勿与原版混用。\n没做兼容哦，崩了就别怪我啦。\n若是mod本身存在问题，请及时反馈给我，我会非常感谢你的！虽然没什么奖励就是了。\n没有华丽的制作团队，只有作者一人的挣扎..."
-  },
-  {
     "repo": "determination-wind/betterminimap",
     "internalName": "betterminimap",
     "name": "betterMiniMap",
@@ -8078,18 +8078,18 @@
     "description": "Machines close to each other work together as one; drills, pumps, factories, generators, reactors. A single input or output serves the whole line\n\nv1.12.0\nRemoved belt pass-through for drills: belts can't end pointing to a drill anymore, since it caused clogging and compatibility problems. Belts running alongside drills work as before. Drills holding several item types now take turns, so nothing gets stuck behind another item type\n\nv1.11.1\nTurrets: chaining turrets of the same type share coolant, so one conduit cools a whole arsenal of turrets, except ammo. They still need seperate ammo inputs tho\n\nv1.10.0 - Balance update\nDrill and pump capacities lowered from 150 to their vanilla values (e.g. pneumatic drill = 10 item capacity) to keep them balanced\n\nv1.9.1 - Hotfix\nFixed long chains of factories (more than 5) not fully emptying through a single output. Products now drain toward the factory touching an output, so the far end empties too. If the output is removed or blocked for a while, the chain spreads evenly again and recovers when another output line is connected. One output line can only carry so much, so use a faster or higher storage belt if a chain holds up\n\nv1.9\nReactors: touching reactors balance their coolant, so one conduit feeds the whole row. However, fuel is never moved\nFactories: touching factories of the same type share inputs and outputs, so one pipe, conveyor and output line serve a whole row (except unit factories)\nDrills: boost liquids like water is now shared along the chain"
   },
   {
-    "repo": "oleksiy1409liut/pollution",
-    "internalName": "pollution",
-    "name": "Pollution",
-    "version": "1.8",
+    "repo": "mullibenmolly/starshineplan",
+    "internalName": "xx-mod",
+    "name": "StarshinePlan",
+    "version": "0.0.3_v160.5",
     "hidden": false,
-    "author": "olek",
-    "lastUpdated": "2026-12-12T14:55:34Z",
+    "author": "molo\nmullibenMolly",
+    "lastUpdated": "2026-12-13T09:20:19Z",
     "stars": 1,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
-    "description": "Drills, factories and generators pollute the world. Pollution spreads and kills grass. This mod is also a library that adds certain variables to json/java."
+    "description": "基本独立于原版内容，请勿与原版混用。\n没做兼容哦，崩了就别怪我啦。\n若是mod本身存在问题，请及时反馈给我，我会非常感谢你的！虽然没什么奖励就是了。\n没有华丽的制作团队，只有作者一人的挣扎..."
   },
   {
     "repo": "akilis81x/fenadi",
@@ -8098,7 +8098,7 @@
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2026-12-13T00:40:55Z",
+    "lastUpdated": "2026-12-13T15:09:31Z",
     "stars": 1,
     "minGameVersion": "154.1",
     "hasScripts": false,
@@ -9702,20 +9702,6 @@
     "description": "Makes units have cat ears :3"
   },
   {
-    "repo": "coolvovanchik/sahed-drones",
-    "internalName": "more-drones",
-    "name": "More Drones",
-    "version": "0.4.1",
-    "hidden": false,
-    "author": "pinaplast",
-    "lastUpdated": "2026-12-11T18:11:19Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Adds plastic, batteries, warheads, a rotatable kamikaze drone launcher and an automatic cargo drone line for Serpulo, with an on-screen joystick for the drone on phones. Fully AI-generated: balance pass is done, development continues."
-  },
-  {
     "repo": "stilltiger45/funmade-mod",
     "internalName": "funmade-mod",
     "name": "FunMade Mod",
@@ -9728,20 +9714,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Ванильные юниты Serpulo из Mindustry — перенесены для тестов и изучения."
-  },
-  {
-    "repo": "nightmarishwolf/wulfs-client",
-    "internalName": "wulfs-client-installer",
-    "name": "Wülfs Client Installer",
-    "version": "0.6.0",
-    "hidden": true,
-    "author": "NightmarishWolf",
-    "lastUpdated": "2026-12-12T01:48:39Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Installs Wülfs Client, a modified Mindustry build with player and modder tools, into your game. PC only. It backs up your game first and can put vanilla back at any time."
   },
   {
     "repo": "nightmarishwolf/wulfs-proving-grounds",
@@ -9784,5 +9756,47 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Пост-обработка мира: свой bloom, цветокоррекция и виньетка; тени от построек, рельефа и юнитов; свет вспышек и ламп с тенями от стен; юниты и постройки разлетаются на осколки; отражения юнитов, пуль и света в воде, нефти, криожидкости и шлаке. Следы и свечение двигателей авиации, ресурсы из разрушенных построек (при взрыве разлетаются раскалёнными), гильзы всем турелям, частицы стройки по типу поверхности, дым повреждённых юнитов. Светящийся торий и кинетический сплав, особые смерти юнитов по типу добившего снаряда, стекание жидкостей с облитых юнитов, атмосферная погода (лужи, молнии, снежный покров, мгла). Волны на воде от кораблей, шагов юнитов и упавших в воду снарядов; отражения летящих капсул и снарядов «навесом» по их высоте. Пресеты качества (от «Низкого» для телефона до «Ультра») и стиля. Чисто клиентский: на сервере и в мультиплеере ничего не меняет. Вкл/выкл для сравнения — F2 (переназначается в «Управлении»).\n\nWorld post-processing: custom bloom, color grading and vignette; building, terrain and unit shadows; flash and lamp light blocked by walls; units and buildings shatter into shards; reflections of units, bullets and light in liquids. Engine trails & glow, items spilling from destroyed buildings, casings for every turret, floor-dependent placement particles, smoke from damaged units. Glowing thorium and surge alloy, special unit deaths by killing shot, liquids dripping off units, atmospheric weather (puddles, lightning, snow cover, haze). Water waves from ships, unit steps and shells hitting water; height-correct reflections of flying pods and artillery shells. Quality presets (Low for phones … Ultra) and style presets. Client-only. Toggle: F2."
+  },
+  {
+    "repo": "nightmarishwolf/wulfs-client",
+    "internalName": "wulfs-client-installer",
+    "name": "Wülfs Client Installer",
+    "version": "0.6.1",
+    "hidden": true,
+    "author": "NightmarishWolf",
+    "lastUpdated": "2026-12-13T04:20:03Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Installs Wülfs Client, a modified Mindustry build with player and modder tools, into your game. PC only. It backs up your game first and can put vanilla back at any time."
+  },
+  {
+    "repo": "makotakoshi/mindustry-first-person",
+    "internalName": "first-person",
+    "name": "First Person",
+    "version": "0.5.0",
+    "hidden": true,
+    "author": "makotakoshi",
+    "lastUpdated": "2026-12-13T04:38:03Z",
+    "stars": 0,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Play Mindustry in first person. Press F6 in a game to switch between the normal view and a 3D view from your unit's eyes.\n\nWASD moves where you look, the mouse turns your view, left click shoots. Hold Left Alt to free the mouse for menus and to pick a block from the build menu; release it and left click places the block in 3D, R rotates, right click deconstructs, middle click copies a block.\n\nThe world is built from the game's own sprites, so every block and unit from every mod works: live animated block tops, 3D turret heads and units, bullets, lasers and explosions in 3D, and a combat HUD. Client-side only: works in multiplayer without others needing it. Mouse capture is Windows-only (elsewhere, drag with the right mouse button).\n\nMade for fun with Claude (Anthropic's AI). A rough base: fork it and add your own 3D models and ideas."
+  },
+  {
+    "repo": "coolvovanchik/sahed-drones",
+    "internalName": "more-drones",
+    "name": "More Drones",
+    "version": "0.5.0",
+    "hidden": false,
+    "author": "pinaplast",
+    "lastUpdated": "2026-12-13T13:58:51Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds plastic, batteries, warheads, a rotatable kamikaze drone launcher and an automatic cargo drone line for Serpulo, with an on-screen joystick for the drone on phones. Fully AI-generated: balance pass is done, development continues."
   }
 ]
