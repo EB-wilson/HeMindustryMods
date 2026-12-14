@@ -118,7 +118,7 @@
     "version": "4.0.6.3",
     "hidden": false,
     "author": "RAdea.exe",
-    "lastUpdated": "2026-12-13T10:49:22Z",
+    "lastUpdated": "2026-12-13T16:23:52Z",
     "stars": 162,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -454,7 +454,7 @@
     "version": "0.51",
     "hidden": false,
     "author": "DeerCarbonate",
-    "lastUpdated": "2026-12-13T14:45:21Z",
+    "lastUpdated": "2026-12-13T16:14:00Z",
     "stars": 59,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -524,7 +524,7 @@
     "version": "7",
     "hidden": false,
     "author": "Liz Aurora",
-    "lastUpdated": "2026-12-11T00:35:22Z",
+    "lastUpdated": "2026-12-14T03:51:52Z",
     "stars": 51,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -1036,6 +1036,20 @@
     "description": "[00ffbf]Project viscott is a mindustry mod that adds a \nnew Planet to the campaign, [f8ff78]Vercilus, and gives the player a new and unique gameplay experience \n\nThis mod is still in development. \n Expect it to have some slight balancing issues"
   },
   {
+    "repo": "huanxefh/project-reindustrialization",
+    "internalName": "projreind",
+    "name": "Project Reindustrialization",
+    "version": "101.5",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-13T11:59:01Z",
+    "stars": 26,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "OBJECTIVE: Retrieve the forgotten technology.\n\n\nA mod inspired by Greg's Tech and Factorio that makes manufacturing realistic and even harder.\nRemade and improved version of Reindustrialization.\n\nMod features:\n- Distinct style of gameplay with realistic and hardcore production.\n- Peaceful sectors focused on mass production.\n- A separate and complex tech tree.\n- Tons of multi-crafters and intermediates.\n- Pipe corrosion and more mechanics stolen from Greg's Tech.\n\n\nRequired mods:\n- Lovecraftian Library\n- Lovecraftian Laboratory\n- Fluid Cells\n\n\nOptional mods:\n- TooManyItems\n\n\nWARNING: RECIPE HELL AHEAD!\n\n\nDo not directly download ProjReind and its dependencies in mod browser. The game chooses latest version differently for Java mods and JS/JSON mods, which can lead to unmatched version or even crash.\n\nDownload every single mod from \"View Releases\" manually. Do not rely on any means of auto-download or auto-update.\n\nVersion number including a date number (xxx.x.xxxxxxxx) is for unstable test versions. Normally you shouldn't download them, do not try test versions unless you're ready."
+  },
+  {
     "repo": "arktcode/dynamic-shadows",
     "internalName": "dynamic-shadows",
     "name": "Dynamic Shadows",
@@ -1062,20 +1076,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A library for mods that allows you to create factories with [yellow]multiple recipes[] in a single block.\n\n[lightgray]Official port and rewrite of the original library [gray]MutliCrafterLib[].[]\n\n[red]⚠[] Does [red]NOT[] add any content on its own, but is [gold]required[] for mods that want to use the library."
-  },
-  {
-    "repo": "huanxefh/project-reindustrialization",
-    "internalName": "projreind",
-    "name": "Project Reindustrialization",
-    "version": "101.5",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-13T11:59:01Z",
-    "stars": 25,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "OBJECTIVE: Retrieve the forgotten technology.\n\n\nA mod inspired by Greg's Tech and Factorio that makes manufacturing realistic and even harder.\nRemade and improved version of Reindustrialization.\n\nMod features:\n- Distinct style of gameplay with realistic and hardcore production.\n- Peaceful sectors focused on mass production.\n- A separate and complex tech tree.\n- Tons of multi-crafters and intermediates.\n- Pipe corrosion and more mechanics stolen from Greg's Tech.\n\n\nRequired mods:\n- Lovecraftian Library\n- Lovecraftian Laboratory\n- Fluid Cells\n\n\nOptional mods:\n- TooManyItems\n\n\nWARNING: RECIPE HELL AHEAD!\n\n\nDo not directly download ProjReind and its dependencies in mod browser. The game chooses latest version differently for Java mods and JS/JSON mods, which can lead to unmatched version or even crash.\n\nDownload every single mod from \"View Releases\" manually. Do not rely on any means of auto-download or auto-update.\n\nVersion number including a date number (xxx.x.xxxxxxxx) is for unstable test versions. Normally you shouldn't download them, do not try test versions unless you're ready."
   },
   {
     "repo": "sunkenmelody/rospule",
@@ -2610,7 +2610,7 @@
     "version": "1.0-beta",
     "hidden": false,
     "author": "stabu",
-    "lastUpdated": "2026-11-29T12:53:21Z",
+    "lastUpdated": "2026-12-14T01:39:17Z",
     "stars": 8,
     "minGameVersion": "160.8",
     "hasScripts": false,
@@ -4018,20 +4018,6 @@
     "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands."
   },
   {
-    "repo": "cardillan/mlogdevtools",
-    "internalName": "mlog-assertions-8",
-    "name": "Mlog Dev Tools",
-    "version": "0.14.4",
-    "hidden": true,
-    "author": "cardillan",
-    "lastUpdated": "2026-12-12T08:59:15Z",
-    "stars": 4,
-    "minGameVersion": "160.5",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting, filtering and searching variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch Window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
-  },
-  {
     "repo": "useroreo/sb-technology",
     "internalName": "sb科技",
     "name": "SB科技",
@@ -4044,20 +4030,6 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "这条科技树来自某个极度贫瘠的地方,\n那里只有铜和铅,还有极少量的液体和钛,\n然而那颗星球上面的文明是如此的强大,\n用着最烂的资源,造出最强的科技"
-  },
-  {
-    "repo": "oleksiy1409liut/periodic-overhaul",
-    "internalName": "periodic",
-    "name": "[P]eri[O]di[C] [O]verh[Au]l",
-    "version": "0.14",
-    "hidden": false,
-    "author": "oleksiy, credits to polish subfarm for some sprites",
-    "lastUpdated": "2026-12-12T16:49:13Z",
-    "stars": 4,
-    "minGameVersion": "150",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
   },
   {
     "repo": "bowen-h0/mindustry-mod-cryon",
@@ -4074,18 +4046,46 @@
     "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\nDark V（贴图）\n"
   },
   {
+    "repo": "oleksiy1409liut/periodic-overhaul",
+    "internalName": "periodic",
+    "name": "[P]eri[O]di[C] [O]verh[Au]l",
+    "version": "0.14",
+    "hidden": false,
+    "author": "oleksiy, credits to polish subfarm for some sprites",
+    "lastUpdated": "2026-12-13T17:14:05Z",
+    "stars": 4,
+    "minGameVersion": "150",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
+  },
+  {
     "repo": "oleksiy1409liut/oleksiysstuff",
     "internalName": "oleksiyresprites",
     "name": "oleksiy's stuff",
     "version": "0.21",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-13T15:36:21Z",
+    "lastUpdated": "2026-12-13T20:45:30Z",
     "stars": 4,
     "minGameVersion": "154",
     "hasScripts": true,
     "hasJava": false,
     "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\ndoes he know\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible."
+  },
+  {
+    "repo": "cardillan/mlogdevtools",
+    "internalName": "mlog-assertions-8",
+    "name": "Mlog Dev Tools",
+    "version": "0.14.5",
+    "hidden": true,
+    "author": "cardillan",
+    "lastUpdated": "2026-12-13T21:17:53Z",
+    "stars": 4,
+    "minGameVersion": "160.5",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting, filtering and searching variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch Window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -5348,20 +5348,6 @@
     "description": "Mindustry modding utilities to make mod development easier. NOT AN OFFICIAL VERSION"
   },
   {
-    "repo": "vkazee/force-landscape",
-    "internalName": "force-landscape-toggle",
-    "name": "Force Landscape Toggle",
-    "version": "1.0",
-    "hidden": true,
-    "author": "Vkazee",
-    "lastUpdated": "2026-07-04T15:19:29Z",
-    "stars": 2,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Added a manual option in Settings to force landscape mode on Android/iOS, without having to change the phone's rotation settings."
-  },
-  {
     "repo": "xenonixq/kazakh-translation",
     "internalName": "kazakh-translation",
     "name": "Kazakh Translation",
@@ -6048,20 +6034,6 @@
     "description": "In dev: some things are prone to change, this isn't finished yet.\n\nThis mod adds a variety of tuff blocks, units, even a tuff faction and tuff planet with a dedicated campaign.\nAll credits go to the Tuff Lord."
   },
   {
-    "repo": "anstar263/galaxy",
-    "internalName": "galaxy",
-    "name": "星系Galaxy",
-    "version": "2.1.11",
-    "hidden": false,
-    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "lastUpdated": "2026-12-13T10:20:56Z",
-    "stars": 2,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
-  },
-  {
     "repo": "sonip362/endustry",
     "internalName": "endustry",
     "name": "Endustry",
@@ -6090,20 +6062,6 @@
     "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
   },
   {
-    "repo": "oleksiy1409liut/pollution",
-    "internalName": "pollution",
-    "name": "Pollution",
-    "version": "1.9",
-    "hidden": false,
-    "author": "olek",
-    "lastUpdated": "2026-12-13T13:37:59Z",
-    "stars": 2,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Drills, factories and generators pollute the world. Pollution spreads and kills grass. This mod is also a library that adds certain variables to json/java, only downlaod from releases or the releases folder in github."
-  },
-  {
     "repo": "hamsterhat/oct-lib",
     "internalName": "octlib",
     "name": "Octopus Defence Library",
@@ -6116,6 +6074,48 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "No description provided."
+  },
+  {
+    "repo": "oleksiy1409liut/pollution",
+    "internalName": "pollution",
+    "name": "Pollution",
+    "version": "1.9",
+    "hidden": false,
+    "author": "olek",
+    "lastUpdated": "2026-12-13T20:29:46Z",
+    "stars": 2,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Drills, factories and generators pollute the world. Pollution spreads and kills grass. This mod is also a library that adds certain variables to json/java, only downlaod from releases or the releases folder in github."
+  },
+  {
+    "repo": "vkazee/force-landscape",
+    "internalName": "force-landscape-toggle",
+    "name": "Force Landscape Toggle",
+    "version": "1.1",
+    "hidden": true,
+    "author": "Vkazee",
+    "lastUpdated": "2026-12-14T03:51:17Z",
+    "stars": 2,
+    "minGameVersion": "158",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Added a manual option in Settings to force landscape mode on Android/iOS, without having to change the phone's rotation settings."
+  },
+  {
+    "repo": "anstar263/galaxy",
+    "internalName": "galaxy",
+    "name": "星系Galaxy",
+    "version": "2.1.11",
+    "hidden": false,
+    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
+    "lastUpdated": "2026-12-14T06:02:50Z",
+    "stars": 2,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -7588,20 +7588,6 @@
     "description": "Allows clients to pause during a campaign hosting session. More features are planned."
   },
   {
-    "repo": "m-e-l-i-s/silviriumjava",
-    "internalName": "sli",
-    "name": "Silvirium",
-    "version": "1.7",
-    "hidden": false,
-    "author": "Melis",
-    "lastUpdated": "2026-10-20T19:49:02Z",
-    "stars": 1,
-    "minGameVersion": "158.1",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A java remake of my json unfinished mod."
-  },
-  {
     "repo": "kavun-sama/auto-drill-v2",
     "internalName": "auto-drill",
     "name": "AutoDrill V2",
@@ -7952,20 +7938,6 @@
     "description": "Provides Music for the Nyfalis planet mod! can be used without nyfalis also!"
   },
   {
-    "repo": "use-lessdev/the-aglomeration",
-    "internalName": "the-aglomeration",
-    "name": "The Aglomeration",
-    "version": "1.0.0",
-    "hidden": false,
-    "author": "gubby",
-    "lastUpdated": "2026-12-10T19:55:29Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Blocos de Zona que se fundem em quadrados de 1x1 até 8x8. Clique para abrir o menu de construções com custo e tempo real. Desmontagem devolve 75% dos recursos."
-  },
-  {
     "repo": "wang-0-1/random-enhancement",
     "internalName": "raen",
     "name": " 随机强化  Random Enhancement",
@@ -7980,20 +7952,6 @@
     "description": "一个给单位或子弹提供随机强化的Java模组\n A Java mod that gives random buffs to units or bullets"
   },
   {
-    "repo": "october-maker/tri-mod",
-    "internalName": "triangle",
-    "name": "triangle-mod",
-    "version": "0.2.2.1",
-    "hidden": false,
-    "author": "October",
-    "lastUpdated": "2026-12-11T15:08:51Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
-  },
-  {
     "repo": "xenonixq/picture-sorter",
     "internalName": "ps-mod",
     "name": "Picture Sorter",
@@ -8006,20 +7964,6 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "version: \"1.0\""
-  },
-  {
-    "repo": "skyeboxuwu/erekir-092",
-    "internalName": "erekir092",
-    "name": "Erekir-092",
-    "version": "0.1",
-    "hidden": true,
-    "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
-    "lastUpdated": "2026-12-11T18:47:57Z",
-    "stars": 1,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n20/92 (3/75 maps complete)[]"
   },
   {
     "repo": "xpdustry/slf4md",
@@ -8078,6 +8022,20 @@
     "description": "Machines close to each other work together as one; drills, pumps, factories, generators, reactors. A single input or output serves the whole line\n\nv1.12.0\nRemoved belt pass-through for drills: belts can't end pointing to a drill anymore, since it caused clogging and compatibility problems. Belts running alongside drills work as before. Drills holding several item types now take turns, so nothing gets stuck behind another item type\n\nv1.11.1\nTurrets: chaining turrets of the same type share coolant, so one conduit cools a whole arsenal of turrets, except ammo. They still need seperate ammo inputs tho\n\nv1.10.0 - Balance update\nDrill and pump capacities lowered from 150 to their vanilla values (e.g. pneumatic drill = 10 item capacity) to keep them balanced\n\nv1.9.1 - Hotfix\nFixed long chains of factories (more than 5) not fully emptying through a single output. Products now drain toward the factory touching an output, so the far end empties too. If the output is removed or blocked for a while, the chain spreads evenly again and recovers when another output line is connected. One output line can only carry so much, so use a faster or higher storage belt if a chain holds up\n\nv1.9\nReactors: touching reactors balance their coolant, so one conduit feeds the whole row. However, fuel is never moved\nFactories: touching factories of the same type share inputs and outputs, so one pipe, conveyor and output line serve a whole row (except unit factories)\nDrills: boost liquids like water is now shared along the chain"
   },
   {
+    "repo": "arcyde0078/vfx_plus",
+    "internalName": "vfx_plus",
+    "name": "VFX+",
+    "version": "0.9.0",
+    "hidden": true,
+    "author": "ARCYDE",
+    "lastUpdated": "2026-12-12T18:03:53Z",
+    "stars": 1,
+    "minGameVersion": "158",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Пост-обработка мира: свой bloom, цветокоррекция и виньетка; тени от построек, рельефа и юнитов; свет вспышек и ламп с тенями от стен; юниты и постройки разлетаются на осколки; отражения юнитов, пуль и света в воде, нефти, криожидкости и шлаке. Следы и свечение двигателей авиации, ресурсы из разрушенных построек (при взрыве разлетаются раскалёнными), гильзы всем турелям, частицы стройки по типу поверхности, дым повреждённых юнитов. Светящийся торий и кинетический сплав, особые смерти юнитов по типу добившего снаряда, стекание жидкостей с облитых юнитов, атмосферная погода (лужи, молнии, снежный покров, мгла). Волны на воде от кораблей, шагов юнитов и упавших в воду снарядов; отражения летящих капсул и снарядов «навесом» по их высоте. Пресеты качества (от «Низкого» для телефона до «Ультра») и стиля. Чисто клиентский: на сервере и в мультиплеере ничего не меняет. Вкл/выкл для сравнения — F2 (переназначается в «Управлении»).\n\nWorld post-processing: custom bloom, color grading and vignette; building, terrain and unit shadows; flash and lamp light blocked by walls; units and buildings shatter into shards; reflections of units, bullets and light in liquids. Engine trails & glow, items spilling from destroyed buildings, casings for every turret, floor-dependent placement particles, smoke from damaged units. Glowing thorium and surge alloy, special unit deaths by killing shot, liquids dripping off units, atmospheric weather (puddles, lightning, snow cover, haze). Water waves from ships, unit steps and shells hitting water; height-correct reflections of flying pods and artillery shells. Quality presets (Low for phones … Ultra) and style presets. Client-only. Toggle: F2."
+  },
+  {
     "repo": "mullibenmolly/starshineplan",
     "internalName": "xx-mod",
     "name": "StarshinePlan",
@@ -8092,18 +8050,74 @@
     "description": "基本独立于原版内容，请勿与原版混用。\n没做兼容哦，崩了就别怪我啦。\n若是mod本身存在问题，请及时反馈给我，我会非常感谢你的！虽然没什么奖励就是了。\n没有华丽的制作团队，只有作者一人的挣扎..."
   },
   {
+    "repo": "m-e-l-i-s/silviriumjava",
+    "internalName": "sli",
+    "name": "Silvirium",
+    "version": "1.7",
+    "hidden": false,
+    "author": "Melis",
+    "lastUpdated": "2026-12-13T16:46:02Z",
+    "stars": 1,
+    "minGameVersion": "158.1",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A java remake of my json unfinished mod."
+  },
+  {
+    "repo": "skyeboxuwu/erekir-092",
+    "internalName": "erekir092",
+    "name": "Erekir-092",
+    "version": "0.2",
+    "hidden": true,
+    "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
+    "lastUpdated": "2026-12-13T21:25:25Z",
+    "stars": 1,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n27/92 (10/75 maps complete)[]\n\n[#808080]Map credits:\nolek - Rampart\nComi - Scarps"
+  },
+  {
+    "repo": "use-lessdev/the-aglomeration",
+    "internalName": "the-aglomeration",
+    "name": "The Aglomeration",
+    "version": "1.0.0",
+    "hidden": false,
+    "author": "gubby",
+    "lastUpdated": "2026-12-14T00:26:34Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Blocos de Zona que se fundem em quadrados de 1x1 até 8x8. Clique para abrir o menu de construções com custo e tempo real. Desmontagem devolve 75% dos recursos."
+  },
+  {
     "repo": "akilis81x/fenadi",
     "internalName": "fenadi",
     "name": "Fenadi",
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2026-12-13T15:09:31Z",
+    "lastUpdated": "2026-12-14T01:14:02Z",
     "stars": 1,
     "minGameVersion": "154.1",
     "hasScripts": false,
     "hasJava": false,
     "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
+  },
+  {
+    "repo": "october-maker/tri-mod",
+    "internalName": "triangle",
+    "name": "triangle-mod",
+    "version": "0.2.2.1",
+    "hidden": false,
+    "author": "October",
+    "lastUpdated": "2026-12-14T05:41:51Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9688,20 +9702,6 @@
     "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
   },
   {
-    "repo": "ffw-99/cat-ears-addition",
-    "internalName": "cat-ears-addition",
-    "name": "Cat Ears addition",
-    "version": "1.0",
-    "hidden": true,
-    "author": "Ace Of Spade and FFW",
-    "lastUpdated": "2026-12-10T23:09:38Z",
-    "stars": 0,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "Makes units have cat ears :3"
-  },
-  {
     "repo": "stilltiger45/funmade-mod",
     "internalName": "funmade-mod",
     "name": "FunMade Mod",
@@ -9744,34 +9744,6 @@
     "description": "Привет! Это мод про экзотическую физику: 41 постройка и 7 юнитов — сингулярные реакторы, генераторы антиматерии и тёмной материи, квантовые линии и межвселенские корабли. Мод очень глобальный и интересный. Автор: MultiTool. Идея и концепция: ultra Dustry — создатель идеи."
   },
   {
-    "repo": "arcyde0078/vfx_plus",
-    "internalName": "vfx_plus",
-    "name": "VFX+",
-    "version": "0.9.0",
-    "hidden": true,
-    "author": "ARCYDE",
-    "lastUpdated": "2026-12-12T18:03:53Z",
-    "stars": 0,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Пост-обработка мира: свой bloom, цветокоррекция и виньетка; тени от построек, рельефа и юнитов; свет вспышек и ламп с тенями от стен; юниты и постройки разлетаются на осколки; отражения юнитов, пуль и света в воде, нефти, криожидкости и шлаке. Следы и свечение двигателей авиации, ресурсы из разрушенных построек (при взрыве разлетаются раскалёнными), гильзы всем турелям, частицы стройки по типу поверхности, дым повреждённых юнитов. Светящийся торий и кинетический сплав, особые смерти юнитов по типу добившего снаряда, стекание жидкостей с облитых юнитов, атмосферная погода (лужи, молнии, снежный покров, мгла). Волны на воде от кораблей, шагов юнитов и упавших в воду снарядов; отражения летящих капсул и снарядов «навесом» по их высоте. Пресеты качества (от «Низкого» для телефона до «Ультра») и стиля. Чисто клиентский: на сервере и в мультиплеере ничего не меняет. Вкл/выкл для сравнения — F2 (переназначается в «Управлении»).\n\nWorld post-processing: custom bloom, color grading and vignette; building, terrain and unit shadows; flash and lamp light blocked by walls; units and buildings shatter into shards; reflections of units, bullets and light in liquids. Engine trails & glow, items spilling from destroyed buildings, casings for every turret, floor-dependent placement particles, smoke from damaged units. Glowing thorium and surge alloy, special unit deaths by killing shot, liquids dripping off units, atmospheric weather (puddles, lightning, snow cover, haze). Water waves from ships, unit steps and shells hitting water; height-correct reflections of flying pods and artillery shells. Quality presets (Low for phones … Ultra) and style presets. Client-only. Toggle: F2."
-  },
-  {
-    "repo": "nightmarishwolf/wulfs-client",
-    "internalName": "wulfs-client-installer",
-    "name": "Wülfs Client Installer",
-    "version": "0.6.1",
-    "hidden": true,
-    "author": "NightmarishWolf",
-    "lastUpdated": "2026-12-13T04:20:03Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Installs Wülfs Client, a modified Mindustry build with player and modder tools, into your game. PC only. It backs up your game first and can put vanilla back at any time."
-  },
-  {
     "repo": "makotakoshi/mindustry-first-person",
     "internalName": "first-person",
     "name": "First Person",
@@ -9798,5 +9770,33 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds plastic, batteries, warheads, a rotatable kamikaze drone launcher and an automatic cargo drone line for Serpulo, with an on-screen joystick for the drone on phones. Fully AI-generated: balance pass is done, development continues."
+  },
+  {
+    "repo": "ffw-99/cat-ears-addition",
+    "internalName": "cat-ears-addition",
+    "name": "Cat Ears addition",
+    "version": "1.0",
+    "hidden": true,
+    "author": "Ace Of Spade and FFW",
+    "lastUpdated": "2026-12-13T16:07:01Z",
+    "stars": 0,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Makes units have cat ears :3"
+  },
+  {
+    "repo": "nightmarishwolf/wulfs-client",
+    "internalName": "wulfs-client-installer",
+    "name": "Wülfs Client Installer",
+    "version": "0.6.2",
+    "hidden": true,
+    "author": "NightmarishWolf",
+    "lastUpdated": "2026-12-14T04:21:56Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Installs Wülfs Client, a modified Mindustry build with player and modder tools, into your game. PC only. It backs up your game first and can put vanilla back at any time."
   }
 ]
