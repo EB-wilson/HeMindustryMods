@@ -63,7 +63,7 @@
     "hidden": true,
     "author": "[#FFC2D1]S[#FFADC2]h[#FF97B3]a[#FF81A3]r[#FF6C94]l[#F45885]o[#E84375]t[#DD2F67]t[#D11A58]e[]",
     "lastUpdated": "2026-11-15T20:09:54Z",
-    "stars": 265,
+    "stars": 266,
     "minGameVersion": "160.7",
     "hasScripts": false,
     "hasJava": true,
@@ -118,7 +118,7 @@
     "version": "4.0.6.3",
     "hidden": false,
     "author": "RAdea.exe",
-    "lastUpdated": "2026-12-13T16:23:52Z",
+    "lastUpdated": "2026-12-15T11:12:59Z",
     "stars": 162,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -202,7 +202,7 @@
     "version": "4.5.1",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2026-12-14T17:25:41Z",
+    "lastUpdated": "2026-12-15T14:13:48Z",
     "stars": 135,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -245,7 +245,7 @@
     "hidden": false,
     "author": "Alon",
     "lastUpdated": "2026-09-15T10:10:25Z",
-    "stars": 104,
+    "stars": 105,
     "minGameVersion": "158.1",
     "hasScripts": false,
     "hasJava": true,
@@ -742,20 +742,6 @@
     "description": "\nRU\nМод добавляет огромное количество схем для разных направлений и времени игры.\n\nENG\nMod adds a lot of schemes for different directions and time.\n\nUA\nМод додає велику кількість схем для різноманітних напрямків та часу гри.\n"
   },
   {
-    "repo": "determination-wind/neon",
-    "internalName": "neon",
-    "name": "Neon / 氖",
-    "version": "200000",
-    "hidden": true,
-    "author": "DeterMination (BEK)",
-    "lastUpdated": "2026-12-15T01:24:39Z",
-    "stars": 36,
-    "minGameVersion": "160.1",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "All-in-one QoL toolkit: map editing, minimap, radial build, RTS formation, pinyin search, stealth path, terrain generation, auto pruning, duct coloring, logic sugar, tripwire alert, screenshot, projector overlay, logistics monitor, hotkeys, player database, patch viewer, marker, server translator, poly AI, advanced replace, mod updater, Random, and lock-on focus fire. / 全能辅助模组集：地图编辑、小地图、圆盘菜单、RTS 编队、拼音搜索、偷袭小道、地形生成、智能拆除、导管染色、LogicSugar、地理围栏、截图、投影覆盖、物流监控、快捷键、玩家数据库、补丁查看器、自定义标记、服务器翻译、Poly AI、高级替换、模组更新、随机化和锁定攻击。"
-  },
-  {
     "repo": "typicaldeveloper123/biotic-zlo",
     "internalName": "corpuscles",
     "name": "Corpuscles",
@@ -763,11 +749,39 @@
     "hidden": false,
     "author": "SezoVK",
     "lastUpdated": "2026-09-06T03:16:06Z",
-    "stars": 35,
+    "stars": 36,
     "minGameVersion": "154.3",
     "hasScripts": true,
     "hasJava": false,
     "description": "A mod that features life.\nSPOILER:\n- MIGHT CONTAIN DISTURBING GORE\n- HAS TRYPOPHOBIA WHICH IS THE FEAR OF ALOT OF HOLES\n- SOME UNITS MIGHT BE UNCOMFORTABLE TO SOME PEOPLE\n\nIf you wanna see whats the latest news with the mod, since modding kinda takes really long.\nJoin our Discord Server!\ndiscord server for Corpuscles: https://discord.gg/SkvZaCwvXR\n\nThanks to HunNimbus, and VdobleMSG for some of the sprites!\nAvailable in these languages:\n- English\n- Indonesia\n\nWIP\n  "
+  },
+  {
+    "repo": "determination-wind/neon",
+    "internalName": "neon",
+    "name": "Neon / 氖",
+    "version": "200000",
+    "hidden": true,
+    "author": "DeterMination (BEK)",
+    "lastUpdated": "2026-12-15T14:16:33Z",
+    "stars": 36,
+    "minGameVersion": "160.1",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "All-in-one QoL toolkit: map editing, minimap, radial build, RTS formation, pinyin search, stealth path, terrain generation, auto pruning, duct coloring, logic sugar, tripwire alert, screenshot, projector overlay, logistics monitor, hotkeys, player database, patch viewer, marker, server translator, poly AI, advanced replace, mod updater, Random, and lock-on focus fire. / 全能辅助模组集：地图编辑、小地图、圆盘菜单、RTS 编队、拼音搜索、偷袭小道、地形生成、智能拆除、导管染色、LogicSugar、地理围栏、截图、投影覆盖、物流监控、快捷键、玩家数据库、补丁查看器、自定义标记、服务器翻译、Poly AI、高级替换、模组更新、随机化和锁定攻击。"
+  },
+  {
+    "repo": "haznobrain/erekir-liquefied",
+    "internalName": "erekirliquefied",
+    "name": "Erekir Liquefied",
+    "version": "0.2",
+    "hidden": false,
+    "author": "Haznobrain",
+    "lastUpdated": "2026-02-22T00:24:29Z",
+    "stars": 35,
+    "minGameVersion": "146",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A mod that was originally meant to add liquid related stuff to erekir but i ended up having too many ideas.\n  helpers: GameStuffOfficial, @mr_shapka228, @smolkeys_\n  special thanks to u/WishboneOk8660 on reddit, who made amazing fanart of the mod and the og idea for the support boat line."
   },
   {
     "repo": "way-zer/contentstweaker",
@@ -782,20 +796,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Dynamic load custom contents patch account to server"
-  },
-  {
-    "repo": "haznobrain/erekir-liquefied",
-    "internalName": "erekirliquefied",
-    "name": "Erekir Liquefied",
-    "version": "0.2",
-    "hidden": false,
-    "author": "Haznobrain",
-    "lastUpdated": "2026-02-22T00:24:29Z",
-    "stars": 34,
-    "minGameVersion": "146",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "A mod that was originally meant to add liquid related stuff to erekir but i ended up having too many ideas.\n  helpers: GameStuffOfficial, @mr_shapka228, @smolkeys_\n  special thanks to u/WishboneOk8660 on reddit, who made amazing fanart of the mod and the og idea for the support boat line."
   },
   {
     "repo": "dong-wo-long/betterdustrymod",
@@ -1092,6 +1092,20 @@
     "description": "\r\n[unlaunched]A personal[white] Serpulo campaign rework. Designed to be [#6d72af]a love letter[white] for those new to this game. \r\nHas [sky]minor buffs[white] on few vanilla weak blocks.\r\nThis mod is fixed at [sky]NORMAL[white] difficulty and cannot be changed.\r\n[sky]Contains 55+[white] sectors!\r\nAll maps are Serpulo environment compatible.\r\n\r\n[#c5cbff]Have fun[white].\r\n\r\n\r\nUpdate log: V0.7 -- Stage 6-1 to 6-5 added. Multiple bugfixes, added more text hints in previous sectors.\r\n\r\n--Credits--\r\n[#cccccc]Coding:Everdusk22\r\nSector icon:Seabed\r\nMusic selection:しかみど☆\r\nBundle Polish:Plooey\r\n"
   },
   {
+    "repo": "determination-wind/logicsugar",
+    "internalName": "logicsugar",
+    "name": "Logic Sugar",
+    "version": "6.4.5",
+    "hidden": true,
+    "author": "DeterMination-Wind",
+    "lastUpdated": "2026-12-15T14:16:14Z",
+    "stars": 24,
+    "minGameVersion": "160.1",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog."
+  },
+  {
     "repo": "lehanchic25/testplanetmindustry",
     "internalName": "test",
     "name": "Test",
@@ -1132,20 +1146,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "(⚠Work in progress⚠)\n Yet another planet mod \nThat does it's best to give the player(s) a bit of something new,\n with a minor hint of what the base game has to offer, focus on RTS controls, complexity and pain\nStable Releases is v7, Alpha versions is on V8!"
-  },
-  {
-    "repo": "determination-wind/logicsugar",
-    "internalName": "logicsugar",
-    "name": "Logic Sugar",
-    "version": "6.4.4",
-    "hidden": true,
-    "author": "DeterMination-Wind",
-    "lastUpdated": "2026-12-15T01:27:01Z",
-    "stars": 23,
-    "minGameVersion": "160.1",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog."
   },
   {
     "repo": "dong-wo-long/enhancementunits",
@@ -1680,20 +1680,6 @@
     "description": "The officially acknowledged port of New Console for v147-above.\n\nAdds a console UI superior to the built-in one and the ones provided by any other mods.\nUser-friendly interface, an actual code editor with syntax highlighting and indentation guides, assistance and more:\nA good log panel, execution history - all of that is included in this mod.\n\nIn addition to the console, this mod offers:\n- An ability to save as many scripts as you want and to either execute them or copy to the console\n- An ability to execute scripts when certain events get fired\n- A full-blown file browser (be careful, you can cause real harm with that!)\n\nSee README.md for more info."
   },
   {
-    "repo": "sputnuc/deepsea",
-    "internalName": "deepsea",
-    "name": "Project: Deep Sea",
-    "version": "0.4 (indev)",
-    "hidden": false,
-    "author": "[#ffd469]Sputnuc",
-    "lastUpdated": "2026-12-05T20:32:34Z",
-    "stars": 13,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "The mod is about underwater campaign and more. \n[#4b457a]You're going TOO DEEP to come back[white] \n\nSpecial thanks to: \n [#ef75ff]Cirrusisakey (c4anide) - for many things[white] \n [#ffb969]AnDashik - some help[white] \n [#ff3d61]Skifor - some sounds[white] \n [#d488db]Scp Solverion - music[white]"
-  },
-  {
     "repo": "laohuajiofficial/unitarsenal",
     "internalName": "unit-arsenal",
     "name": "Unit Arsenal",
@@ -1720,6 +1706,20 @@
     "hasScripts": true,
     "hasJava": true,
     "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
+  },
+  {
+    "repo": "sputnuc/deepsea",
+    "internalName": "deepsea",
+    "name": "Project: Deep Sea",
+    "version": "0.4 (indev)",
+    "hidden": false,
+    "author": "[#ffd469]Sputnuc",
+    "lastUpdated": "2026-12-15T21:52:14Z",
+    "stars": 13,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "The mod is about underwater campaign and more. \n[#4b457a]You're going TOO DEEP to come back[white] \n\nSpecial thanks to: \n [#ef75ff]Cirrusisakey (c4anide) - for many things[white] \n [#ffb969]AnDashik - some help[white] \n [#ff3d61]Skifor - some sounds[white] \n [#d488db]Scp Solverion - music[white]"
   },
   {
     "repo": "bloody-ocean/bloodyvisual",
@@ -2210,6 +2210,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Library mod for running multiple independent worlds in Mindustry."
+  },
+  {
+    "repo": "plsubfarm61/project_b",
+    "internalName": "project-b",
+    "name": "Project B [Alpha]",
+    "version": "0",
+    "hidden": false,
+    "author": " [white]pol[red]ish [lime]subfarm61 ",
+    "lastUpdated": "2026-12-15T12:55:56Z",
+    "stars": 10,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "[green]=============|DESCRIPTION|============\n[lightgray]I'm making the biggest mod for mindustry. If you like mod, please leave a [yellow]star [lightgray]on [purple]github.\n[green]=================|INFO|=================\n[white]Mod needs \"[#42a5f5]MultiCrafter[white]\" (by JojoFR1) and Mindustry v8 build 160+ to work.\n[green]===============|DISCORD|===============\n  [navy]Discord [white]link - \n [blue]https://discord.gg/7SSAupjxeD\n[forest]-------------------------------------\n[lime]Me [white]polish_subfarm61\n[green]==============|PROBLEMS|==============\n[white]If you have [lime]suggestion[white] or you find a \n[purple]bug[white], describe it on our discord server. \n[green]========================================"
   },
   {
     "repo": "agzam4/mindustry-mod",
@@ -3114,7 +3128,7 @@
     "version": "v1.0.39",
     "hidden": false,
     "author": "XakyW56",
-    "lastUpdated": "2026-12-13T11:32:53Z",
+    "lastUpdated": "2026-12-15T10:55:19Z",
     "stars": 6,
     "minGameVersion": "157",
     "hasScripts": false,
@@ -3388,6 +3402,20 @@
     "description": "Logic editor enhancements: jump-line coloring, box select and batch editing, colored scrollbar navigation, JUMP navigation, label copy, and a responsive variable panel with ellipsis and click-to-copy. 逻辑编辑器增强：按目标为跳转线着色、框选与批量编辑、彩色滚动条导航、JUMP 快速定位、标签复制，以及支持省略显示和点击复制的自适应变量面板。"
   },
   {
+    "repo": "cardillan/mlogdevtools",
+    "internalName": "mlog-assertions-8",
+    "name": "Mlog Dev Tools",
+    "version": "0.14.5",
+    "hidden": true,
+    "author": "cardillan",
+    "lastUpdated": "2026-12-13T21:17:53Z",
+    "stars": 5,
+    "minGameVersion": "160.5",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting, filtering and searching variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch Window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
+  },
+  {
     "repo": "pil1234567890987654321-prog/erekir-unknown-signal",
     "internalName": "erekir-lost-sectors",
     "name": "Erekir: Unknown Signal",
@@ -3408,7 +3436,7 @@
     "version": "0.2.10",
     "hidden": true,
     "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-15T00:55:44Z",
+    "lastUpdated": "2026-12-15T07:39:49Z",
     "stars": 5,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -3990,20 +4018,6 @@
     "description": "[#ffffff] Sta[][#e6e6e6]rlight[] [#b3b3b3]Hybrid Mapmaking Toolkit[] []\n\n[#cccccc]A hybrid editor combining advanced map generators, terrain editing utilities, visual tools, and workflow features inspired by Map Filter Ext, Testing Utilities, and Better Terrain Gen v2.[]\n\n[#ffffff]Maps made with Starlight remain[] [#b3b3b3]compatible with the original game.[]\n\n[#ffffff] Fea[][#cccccc]tures[]:[]\n\n[#ffffff]- Adv[][#e6e6e6]anced[] [#808080]Generators[] [#666666] -[]\n\n[#b3b3b3]Procedural terrain tools with noise, octaves, falloff, tilt, and distortion controls; water generation with shallow-water, shoal, and depth-warp options; ruin scatter and structured ruins with rooms, corridors, and step controls; and block rotation tools.[]\n\n[#ffffff]- Ter[][#e6e6e6]rain[] [#808080]Editing and Clipboard[] [#666666] -[]\n\n[#b3b3b3]Select, copy, cut, paste, rotate, and flip terrain regions. Save and reuse terrain schemes, use rectangular or shaped brushes, edit cliffs, draw strict 45-degree lines, and work with terrain-focused erase and editing tools.[]\n\n[#ffffff]- Map[][#e6e6e6]Art[], [#808080]Stencils and Image Tools[] [#666666] -[]\n\n[#b3b3b3]Convert images into map terrain or colored-block structures. Place translucent reference stencils over the map to trace or recreate artwork with precision.[]\n\n[#ffffff]- Map[][#e6e6e6]Utilities[] and Editor Workflow[] [#666666] -[]\n\n[#b3b3b3]Additional map-editor utilities and workflow enhancements, including extended editing controls and tools adapted from the UpperUi and Testing Utilities concepts.[]\n\n[#ffffff]- Map[][#e6e6e6]Filter Tools[] [#666666] -[]\n\n[#b3b3b3]Filter and map inspection features based on the Map Filter Ext concept, integrated into the hybrid toolkit.[]\n\n[#ffffff]- Rem[][#e6e6e6]oved Size Limits[] [#666666] -[]\n\n[#b3b3b3]The built-in map-size unlocker removes standard minimum and maximum size restrictions when creating maps.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] Гиб[][#e6e6e6]ридный[] [#b3b3b3]Инструментарий Карт[] []\n\n[#cccccc]Starlight объединяет генераторы карт, инструменты редактирования рельефа, визуальные утилиты и функции рабочего процесса. Вдохновлён и объединяет идеи Map Filter Ext, Testing Utilities и Better Terrain Gen v2.[]\n\n[#ffffff]Карты Starlight[] [#b3b3b3]совместимы с оригинальной игрой.[]\n\n[#ffffff] Возможности:[]\n\n[#ffffff]- Про[][#e6e6e6]двинутые генераторы[] [#808080] -[]\n\n[#b3b3b3]Процедурная генерация рельефа с настройками шума, октав, спада, наклона и искажения; генерация воды с мелководьем, отмелями и искривлением глубины; разброс руин и создание структур с комнатами, коридорами и настройкой шагов; инструменты вращения блоков.[]\n\n[#ffffff]- Ред[][#e6e6e6]актирование рельефа и буфер[] [#808080] -[]\n\n[#b3b3b3]Выделение, копирование, вырезание, вставка, поворот и отражение участков рельефа. Сохранение и повторное использование схем рельефа, прямоугольные и фигурные кисти, редактор скал, линии строго под 45 градусов и инструменты работы с рельефом.[]\n\n[#ffffff]- Мап[][#e6e6e6] арты, трафареты и изображения[] [#808080] -[]\n\n[#b3b3b3]Преобразование изображений в рельеф карты или структуры из цветных блоков. Полупрозрачные трафареты поверх карты помогают точно переносить и обводить изображения.[]\n\n[#ffffff]- Ут[][#e6e6e6]илиты и улучшения редактора[] [#808080] -[]\n\n[#b3b3b3]Дополнительные инструменты и улучшения рабочего процесса редактора карт, включая функции на основе идей UpperUi и Testing Utilities.[]\n\n[#ffffff]- Фи[][#e6e6e6]льтры карты[] [#808080] -[]\n\n[#b3b3b3]Инструменты фильтрации и анализа карты на основе концепции Map Filter Ext, интегрированные в общий гибридный набор инструментов.[]\n\n[#ffffff]- Сня[][#e6e6e6]тие ограничений размера[] [#808080] -[]\n\n[#b3b3b3]Встроенный модуль разблокировки снимает стандартные ограничения минимального и максимального размера создаваемых карт.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] 高级[][#e6e6e6]地图编辑器[] [#b3b3b3]混合工具集[] []\n\n[#cccccc]Starlight 是一款混合地图编辑工具，整合高级地图生成器、地形编辑、视觉工具与编辑流程功能。灵感及部分功能概念来自 Map Filter Ext、Testing Utilities 和 Better Terrain Gen v2。[]\n\n[#ffffff]使用 Starlight 创建的地图[] [#b3b3b3]与原版游戏兼容。[]\n\n[#ffffff] 功能介绍：[]\n\n[#ffffff]- 高级生成器[] [#808080] -[]\n\n[#b3b3b3]程序化地形生成，提供噪声、八度、衰减、倾斜和扭曲参数；水域生成支持浅水、浅滩和深度扭曲；废墟散布与带房间、走廊及步进参数的结构生成；方块旋转工具。[]\n\n[#ffffff]- 地形编辑与剪贴板[] [#808080] -[]\n\n[#b3b3b3]支持地形区域选择、复制、剪切、粘贴、旋转和翻转。可保存并复用地形方案，使用矩形及形状画笔、悬崖编辑器、严格45度直线和专用地形编辑工具。[]\n\n[#ffffff]- 地图绘图、模板与图像工具[] [#808080] -[]\n\n[#b3b3b3]将图像转换为地图地形或彩色方块结构，并通过半透明参考模板辅助精准绘制。[]\n\n[#ffffff]- 编辑器扩展工具[] [#808080] -[]\n\n[#b3b3b3]整合额外地图编辑工具与流程优化功能，包含基于 UpperUi 和 Testing Utilities 概念的扩展能力。[]\n\n[#ffffff]- 地图过滤工具[] [#808080] -[]\n\n[#b3b3b3]整合基于 Map Filter Ext 概念的地图过滤及检查功能，融入统一的混合工具集。[]\n\n[#ffffff]- 解除地图尺寸限制[] [#808080] -[]\n\n[#b3b3b3]内置解锁功能移除创建地图时的标准最小与最大尺寸限制。[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff]⚠ Glory to VI — Brothers and Sisters! []"
   },
   {
-    "repo": "florfir/md-proxy",
-    "internalName": "md-proxy",
-    "name": "Proxy Mod",
-    "version": "1.0",
-    "hidden": true,
-    "author": "kuko",
-    "lastUpdated": "2026-12-08T14:07:37Z",
-    "stars": 4,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "idk."
-  },
-  {
     "repo": "colorgarden/campaignserverside",
     "internalName": "campaign server side",
     "name": "Campaign Server Side",
@@ -4032,20 +4046,6 @@
     "description": "这条科技树来自某个极度贫瘠的地方,\n那里只有铜和铅,还有极少量的液体和钛,\n然而那颗星球上面的文明是如此的强大,\n用着最烂的资源,造出最强的科技"
   },
   {
-    "repo": "bowen-h0/mindustry-mod-cryon",
-    "internalName": "cryon",
-    "name": "Project Farstar (Cryon)",
-    "version": "28.0.0",
-    "hidden": false,
-    "author": "Bowen-H0",
-    "lastUpdated": "2026-12-12T22:34:20Z",
-    "stars": 4,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\nDark V（贴图）\n"
-  },
-  {
     "repo": "oleksiy1409liut/periodic-overhaul",
     "internalName": "periodic",
     "name": "[P]eri[O]di[C] [O]verh[Au]l",
@@ -4060,18 +4060,18 @@
     "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
   },
   {
-    "repo": "cardillan/mlogdevtools",
-    "internalName": "mlog-assertions-8",
-    "name": "Mlog Dev Tools",
-    "version": "0.14.5",
+    "repo": "florfir/md-proxy",
+    "internalName": "md-proxy",
+    "name": "Proxy Mod",
+    "version": "1.0",
     "hidden": true,
-    "author": "cardillan",
-    "lastUpdated": "2026-12-13T21:17:53Z",
+    "author": "kuko",
+    "lastUpdated": "2026-12-15T14:04:23Z",
     "stars": 4,
-    "minGameVersion": "160.5",
+    "minGameVersion": "154",
     "hasScripts": false,
     "hasJava": true,
-    "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting, filtering and searching variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch Window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
+    "description": "idk."
   },
   {
     "repo": "oleksiy1409liut/oleksiysstuff",
@@ -4080,12 +4080,26 @@
     "version": "0.21",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-14T09:15:58Z",
+    "lastUpdated": "2026-12-15T19:06:16Z",
     "stars": 4,
     "minGameVersion": "154",
     "hasScripts": true,
     "hasJava": false,
     "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\ndoes he know\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible."
+  },
+  {
+    "repo": "bowen-h0/mindustry-mod-cryon",
+    "internalName": "cryon",
+    "name": "Project Farstar (Cryon)",
+    "version": "28.0.0",
+    "hidden": false,
+    "author": "Bowen-H0",
+    "lastUpdated": "2026-12-15T21:43:33Z",
+    "stars": 4,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\nDark V（贴图）\n"
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4858,6 +4872,20 @@
     "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
   },
   {
+    "repo": "pancreaticcancer731/tuff-mod",
+    "internalName": "tuff-mod",
+    "name": "Tuff Mod",
+    "version": "beta0.1",
+    "hidden": false,
+    "author": "ElectronicCancer",
+    "lastUpdated": "2026-12-12T11:58:34Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "In dev: some things are prone to change, this isn't finished yet.\n\nThis mod adds a variety of tuff blocks, units, even a tuff faction and tuff planet with a dedicated campaign.\nAll credits go to the Tuff Lord."
+  },
+  {
     "repo": "vkazee/force-landscape",
     "internalName": "force-landscape-toggle",
     "name": "Force Landscape Toggle",
@@ -4884,6 +4912,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "\n\n[gray]支持语言\n\n - [red]简体中文\n\n[gray] - [red]English\n\n\n[white]致谢\n某个t3小飞机 - 核心蓝图\n白义F-061 - 战役地图 & 部分简介\n\n为了您游玩此MOD拥有更佳的体验，请使用原版Mindustry游玩(不包含MdtX、学术等辅助版本)\n\n\n[red]请在游玩此MOD前开启双击采矿！\n\n[red]Please enable Double-Tap to Mine before playing this MOD!\n\n\n[gray]GitHub开源链接: https://github.com/shenqixingqioule/DAWN"
+  },
+  {
+    "repo": "oleksiy1409liut/pollution",
+    "internalName": "pollution",
+    "name": "Pollution",
+    "version": "1.9",
+    "hidden": false,
+    "author": "olek",
+    "lastUpdated": "2026-12-15T06:48:39Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Drills, factories and generators pollute the world. Pollution spreads and kills grass. This mod is also a library that adds certain variables to json/java, only downlaod from releases or the releases folder in github."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6034,34 +6076,6 @@
     "description": "Timing-only mod for Mindustry speedruns. Shows RTA and IGT on screen and controls LiveSplit automatically. Does not change gameplay."
   },
   {
-    "repo": "pancreaticcancer731/tuff-mod",
-    "internalName": "tuff-mod",
-    "name": "Tuff Mod",
-    "version": "beta0.1",
-    "hidden": false,
-    "author": "ElectronicCancer",
-    "lastUpdated": "2026-12-12T11:58:34Z",
-    "stars": 2,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "In dev: some things are prone to change, this isn't finished yet.\n\nThis mod adds a variety of tuff blocks, units, even a tuff faction and tuff planet with a dedicated campaign.\nAll credits go to the Tuff Lord."
-  },
-  {
-    "repo": "oleksiy1409liut/pollution",
-    "internalName": "pollution",
-    "name": "Pollution",
-    "version": "1.9",
-    "hidden": false,
-    "author": "olek",
-    "lastUpdated": "2026-12-14T09:03:38Z",
-    "stars": 2,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Drills, factories and generators pollute the world. Pollution spreads and kills grass. This mod is also a library that adds certain variables to json/java, only downlaod from releases or the releases folder in github."
-  },
-  {
     "repo": "sonip362/endustry",
     "internalName": "endustry",
     "name": "Endustry",
@@ -6090,32 +6104,32 @@
     "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
   },
   {
+    "repo": "hamsterhat/oct-lib",
+    "internalName": "octlib",
+    "name": "Octopus Defence Library",
+    "version": "2.0",
+    "hidden": false,
+    "author": "HamsterHat",
+    "lastUpdated": "2026-12-15T04:44:30Z",
+    "stars": 2,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "No description provided."
+  },
+  {
     "repo": "anstar263/galaxy",
     "internalName": "galaxy",
     "name": "星系Galaxy",
     "version": "2.1.13",
     "hidden": false,
     "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "lastUpdated": "2026-12-15T03:52:50Z",
+    "lastUpdated": "2026-12-15T14:50:47Z",
     "stars": 2,
     "minGameVersion": "160.8",
     "hasScripts": false,
     "hasJava": true,
     "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
-  },
-  {
-    "repo": "hamsterhat/oct-lib",
-    "internalName": "octlib",
-    "name": "Octopus Defence Library",
-    "version": "1.9",
-    "hidden": false,
-    "author": "HamsterHat",
-    "lastUpdated": "2026-12-15T04:32:40Z",
-    "stars": 2,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "No description provided."
   },
   {
     "repo": "lehanchic/factory-units",
@@ -8050,34 +8064,6 @@
     "description": "Blocos de Zona que se fundem em quadrados de 1x1 até 8x8. Clique para abrir o menu de construções com custo e tempo real. Desmontagem devolve 75% dos recursos."
   },
   {
-    "repo": "october-maker/tri-mod",
-    "internalName": "triangle",
-    "name": "triangle-mod",
-    "version": "0.2.2.1",
-    "hidden": false,
-    "author": "October",
-    "lastUpdated": "2026-12-14T16:37:41Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
-  },
-  {
-    "repo": "arcyde0078/vfx_plus",
-    "internalName": "vfx_plus",
-    "name": "VFX+",
-    "version": "0.13.1",
-    "hidden": true,
-    "author": "ARCYDE",
-    "lastUpdated": "2026-12-14T18:44:28Z",
-    "stars": 1,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Пост-обработка мира: свой bloom, цветокоррекция и виньетка; тени от построек, рельефа и юнитов; свет вспышек и ламп с тенями от стен; юниты и постройки разлетаются на осколки; отражения юнитов, пуль и света в воде, нефти, криожидкости и шлаке. Следы и свечение двигателей авиации, ресурсы из разрушенных построек (при взрыве разлетаются раскалёнными), гильзы всем турелям, частицы стройки по типу поверхности, дым повреждённых юнитов. Светящийся торий и кинетический сплав, особые смерти юнитов по типу добившего снаряда, стекание жидкостей с облитых юнитов, атмосферная погода (лужи, молнии, снежный покров, мгла). Дым пожаров по тому, что горит; свои эффекты плавилен, буров, заводов и генераторов; лужи у нефтяной вышки и гидронасоса. Волны на воде от кораблей, шагов юнитов и упавших в воду снарядов; отражения летящих капсул и снарядов «навесом» по их высоте. Пресеты качества (от «Низкого» для телефона до «Ультра») и стиля. Чисто клиентский: на сервере и в мультиплеере ничего не меняет. Вкл/выкл для сравнения — F2 (переназначается в «Управлении»).\n\nWorld post-processing: custom bloom, color grading and vignette; building, terrain and unit shadows; flash and lamp light blocked by walls; units and buildings shatter into shards; reflections of units, bullets and light in liquids. Engine trails & glow, items spilling from destroyed buildings, casings for every turret, floor-dependent placement particles, smoke from damaged units. Glowing thorium and surge alloy, special unit deaths by killing shot, liquids dripping off units, atmospheric weather (puddles, lightning, snow cover, haze). Fire smoke by what burns; custom effects for smelters, drills, factories, generators and extractors. Water waves from ships, unit steps and shells hitting water; height-correct reflections of flying pods and artillery shells. Quality presets (Low for phones … Ultra) and style presets. Client-only. Toggle: F2."
-  },
-  {
     "repo": "xpdustry/slf4md",
     "internalName": "slf4md",
     "name": "SLF4MD",
@@ -8126,12 +8112,40 @@
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2026-12-15T03:51:32Z",
+    "lastUpdated": "2026-12-15T15:48:40Z",
     "stars": 1,
     "minGameVersion": "154.1",
     "hasScripts": false,
     "hasJava": false,
     "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
+  },
+  {
+    "repo": "october-maker/tri-mod",
+    "internalName": "triangle",
+    "name": "triangle-mod",
+    "version": "0.2.2.1",
+    "hidden": false,
+    "author": "October",
+    "lastUpdated": "2026-12-15T16:05:36Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
+  },
+  {
+    "repo": "arcyde0078/vfx_plus",
+    "internalName": "vfx_plus",
+    "name": "VFX+",
+    "version": "0.15.0",
+    "hidden": true,
+    "author": "ARCYDE",
+    "lastUpdated": "2026-12-15T22:18:28Z",
+    "stars": 1,
+    "minGameVersion": "158",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Пост-обработка мира: свой bloom, цветокоррекция и виньетка; тени от построек, рельефа и юнитов; свет вспышек и ламп с тенями от стен; юниты и постройки разлетаются на осколки; отражения юнитов, пуль и света в воде, нефти, криожидкости и шлаке. Следы и свечение двигателей авиации, ресурсы из разрушенных построек (при взрыве разлетаются раскалёнными), гильзы всем турелям, частицы стройки по типу поверхности, дым повреждённых юнитов. Светящийся торий и кинетический сплав, особые смерти юнитов по типу добившего снаряда, стекание жидкостей с облитых юнитов, атмосферная погода (лужи, молнии, снежный покров, мгла). Дым пожаров по тому, что горит; свои эффекты плавилен, буров, заводов и генераторов; лужи у нефтяной вышки и гидронасоса. Сборка юнитов по частям, пульсация силовых узлов, следы гусениц у танков. Волны на воде от кораблей, шагов юнитов и упавших в воду снарядов; отражения летящих капсул и снарядов «навесом» по их высоте. Пресеты качества (от «Низкого» для телефона до «Ультра») и стиля. Чисто клиентский: на сервере и в мультиплеере ничего не меняет. Вкл/выкл для сравнения — F2 (переназначается в «Управлении»).\n\nWorld post-processing: custom bloom, color grading and vignette; building, terrain and unit shadows; flash and lamp light blocked by walls; units and buildings shatter into shards; reflections of units, bullets and light in liquids. Engine trails & glow, items spilling from destroyed buildings, casings for every turret, floor-dependent placement particles, smoke from damaged units. Glowing thorium and surge alloy, special unit deaths by killing shot, liquids dripping off units, atmospheric weather (puddles, lightning, snow cover, haze). Fire smoke by what burns; custom effects for smelters, drills, factories, generators and extractors; unit assembly in printed parts, power node pulsing, tank track marks. Water waves from ships, unit steps and shells hitting water; height-correct reflections of flying pods and artillery shells. Quality presets (Low for phones … Ultra) and style presets. Client-only. Toggle: F2."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
