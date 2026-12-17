@@ -882,6 +882,20 @@
     "description": "Provide an in-game GUI for DataPatcher."
   },
   {
+    "repo": "mindustrydesignit/schematic-browser-mod",
+    "internalName": "schematic-browser",
+    "name": "Schematic Browser",
+    "version": "1.2",
+    "hidden": true,
+    "author": "SByte, Eeve-lyn, zxtej",
+    "lastUpdated": "2025-12-18T12:25:30Z",
+    "stars": 28,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A mod for browsing schematic repositories."
+  },
+  {
     "repo": "dustdustry/itembridgex",
     "internalName": "item-bridge-x",
     "name": "ItemBridgeX",
@@ -950,20 +964,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "A mod inspired by Starcraft 2, add zerg to the game and a bunch of spore related thing.\nCredit:\nHydro for creating the sprites\nDryehm for existing\nHave a great day :D\nhHhhhHH"
-  },
-  {
-    "repo": "mindustrydesignit/schematic-browser-mod",
-    "internalName": "schematic-browser",
-    "name": "Schematic Browser",
-    "version": "1.2",
-    "hidden": true,
-    "author": "SByte, Eeve-lyn, zxtej",
-    "lastUpdated": "2025-12-18T12:25:30Z",
-    "stars": 27,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A mod for browsing schematic repositories."
   },
   {
     "repo": "itzcraft/hjsonpp",
@@ -2154,20 +2154,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Novae technologiae modulares. Build your own machines using blocks and modules, and customize it however you like."
-  },
-  {
-    "repo": "stabu-dev/seam",
-    "internalName": "seam",
-    "name": "Seam",
-    "version": "1.0-beta",
-    "hidden": false,
-    "author": "stabu",
-    "lastUpdated": "2026-12-14T14:57:38Z",
-    "stars": 10,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Library mod for running multiple independent worlds in Mindustry."
   },
   {
     "repo": "plsubfarm61/project_b",
@@ -4108,7 +4094,7 @@
     "version": "0.21",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-17T18:33:31Z",
+    "lastUpdated": "2026-12-17T20:46:13Z",
     "stars": 4,
     "minGameVersion": "154",
     "hasScripts": true,
@@ -5388,6 +5374,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "\nМод добавляет множество нового контента\nмножество буров по типу Гранитного\nновые турели!\nв игре есть баги сообщите о них мне в ЛС ТГК\n\n Приватное сообщение  @MrHumanU\nTelegram TGH → t.me/LogicDustryJS \nYoutube YTC → youtube.com/@LogicDustryJS\n15/11/25 22:29 → Обновление 1.9\n\n\n[Orange]Полностью совместим с Mindustry v146-153. "
+  },
+  {
+    "repo": "zenthxsin/unitlaunchpad",
+    "internalName": "单位发射台",
+    "name": "Unit launch pad",
+    "version": "formal-01",
+    "hidden": false,
+    "author": "ZenXSin",
+    "lastUpdated": "2026-05-23T09:02:41Z",
+    "stars": 2,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "实现了一个可以跨星球/区块传送单位的建筑，启用了旧版发射台\n代码编写：@ZenXSin\n贴图制作：@花杨永瀛\n由@一得阁拉米委托\n灵感来源：@原我心依旧如初\n\nalpha-02:\n修复无法正常发射的问题\n修复状态显示不正常的问题\n修复星球选择为oh no的问题\n修复消耗器无法正常工作的问题\n修复单位无限复制的问题\n\nalpha-03:\n新增所有s星单位都可以在e星生成\n调整了音效\n\nalpha-04:\n完善了状态的读写\n修复了在使用科技树透视时可能出现的闪退问题\n修改了一些贴图\n修复新版单位无限复制的问题\n增加单位大小判断，过大无法进入发射台\n修复了可进入载荷的判断错误\n修复未满足消耗但是正在构建时构建动画突然消失的问题\n增加建筑详细页的默认发射区块设置\n\nalpha-05:\n平衡了一定数值\n新增e星版单位发射台\n原版发射台支持多星球选择\n\nformal-01：\n修复了跨星球发射时单位消失问题\n修复了使用科技树透视时的闪退问题\n"
   },
   {
     "repo": "jirocab/minimapasbutton",
@@ -6930,20 +6930,6 @@
     "description": "联机房间密码,初始密码：123456\n  Online room password, initial password: 123456,\n  在开联机时，需要别人使用密码登录\n  When you are online, you need someone else to log in with a password."
   },
   {
-    "repo": "zenthxsin/unitlaunchpad",
-    "internalName": "单位发射台",
-    "name": "Unit launch pad",
-    "version": "formal-01",
-    "hidden": false,
-    "author": "ZenXSin",
-    "lastUpdated": "2026-05-23T09:02:41Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "实现了一个可以跨星球/区块传送单位的建筑，启用了旧版发射台\n代码编写：@ZenXSin\n贴图制作：@花杨永瀛\n由@一得阁拉米委托\n灵感来源：@原我心依旧如初\n\nalpha-02:\n修复无法正常发射的问题\n修复状态显示不正常的问题\n修复星球选择为oh no的问题\n修复消耗器无法正常工作的问题\n修复单位无限复制的问题\n\nalpha-03:\n新增所有s星单位都可以在e星生成\n调整了音效\n\nalpha-04:\n完善了状态的读写\n修复了在使用科技树透视时可能出现的闪退问题\n修改了一些贴图\n修复新版单位无限复制的问题\n增加单位大小判断，过大无法进入发射台\n修复了可进入载荷的判断错误\n修复未满足消耗但是正在构建时构建动画突然消失的问题\n增加建筑详细页的默认发射区块设置\n\nalpha-05:\n平衡了一定数值\n新增e星版单位发射台\n原版发射台支持多星球选择\n\nformal-01：\n修复了跨星球发射时单位消失问题\n修复了使用科技树透视时的闪退问题\n"
-  },
-  {
     "repo": "nglam2911/lpad",
     "internalName": "lpad",
     "name": "LPad",
@@ -8126,7 +8112,7 @@
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2026-12-17T18:49:35Z",
+    "lastUpdated": "2026-12-17T22:50:51Z",
     "stars": 1,
     "minGameVersion": "154.1",
     "hasScripts": false,
