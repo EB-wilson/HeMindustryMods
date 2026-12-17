@@ -7,7 +7,7 @@
     "hidden": false,
     "author": "Yuria & Lao",
     "lastUpdated": "2026-12-14T07:32:52Z",
-    "stars": 659,
+    "stars": 658,
     "minGameVersion": "159.7",
     "hasScripts": false,
     "hasJava": true,
@@ -21,7 +21,7 @@
     "hidden": false,
     "author": "sk7725",
     "lastUpdated": "2026-08-16T10:44:50Z",
-    "stars": 378,
+    "stars": 377,
     "minGameVersion": "159",
     "hasScripts": false,
     "hasJava": true,
@@ -49,7 +49,7 @@
     "hidden": false,
     "author": "guiY",
     "lastUpdated": "2026-08-10T09:26:52Z",
-    "stars": 278,
+    "stars": 277,
     "minGameVersion": "155",
     "hasScripts": false,
     "hasJava": true,
@@ -133,7 +133,7 @@
     "hidden": false,
     "author": "Slava0135",
     "lastUpdated": "2025-12-17T18:35:45Z",
-    "stars": 151,
+    "stars": 150,
     "minGameVersion": "154",
     "hasScripts": false,
     "hasJava": true,
@@ -161,7 +161,7 @@
     "hidden": true,
     "author": "BlackDeluxeCat",
     "lastUpdated": "2026-09-13T14:37:50Z",
-    "stars": 147,
+    "stars": 146,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
@@ -259,7 +259,7 @@
     "hidden": true,
     "author": "Sharlotte",
     "lastUpdated": "2026-04-17T14:10:11Z",
-    "stars": 99,
+    "stars": 98,
     "minGameVersion": "155.4",
     "hasScripts": false,
     "hasJava": true,
@@ -322,20 +322,6 @@
     "description": "A Mindustry builds including some classic ones are added to Mindustry v7!"
   },
   {
-    "repo": "eb-wilson/toomanyitems",
-    "internalName": "tmi",
-    "name": "Too Many Items",
-    "version": "3.3",
-    "hidden": true,
-    "author": "EBwilson",
-    "lastUpdated": "2026-09-21T17:06:22Z",
-    "stars": 78,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "An auxiliary mod that provides you with quick retrieval of production and collection guidance information for materials, units, buildings, minerals, etc., so that you are no longer overwhelmed by installing too many mods.\n\n---\n\n一个辅助mod，为您提供快速检索材料，单位，建筑和矿物等的生产与采集引导信息，让您不再因为安装了太多mod而不知所措"
-  },
-  {
     "repo": "pointifix/autodrill",
     "internalName": "auto-drill",
     "name": "AutoDrill",
@@ -348,6 +334,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds tools for automatically filling resource patches with drills"
+  },
+  {
+    "repo": "eb-wilson/toomanyitems",
+    "internalName": "tmi",
+    "name": "Too Many Items",
+    "version": "3.3",
+    "hidden": true,
+    "author": "EBwilson",
+    "lastUpdated": "2026-09-21T17:06:22Z",
+    "stars": 77,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "An auxiliary mod that provides you with quick retrieval of production and collection guidance information for materials, units, buildings, minerals, etc., so that you are no longer overwhelmed by installing too many mods.\n\n---\n\n一个辅助mod，为您提供快速检索材料，单位，建筑和矿物等的生产与采集引导信息，让您不再因为安装了太多mod而不知所措"
   },
   {
     "repo": "tnmspiroct/exoprosopa",
@@ -1288,20 +1288,6 @@
     "description": "A mod featuring boss fights, only using HJSON and world processors. Best experienced with a mouse and a keyboard."
   },
   {
-    "repo": "guiymou/mindustry-lotterymod",
-    "internalName": "lottery",
-    "name": "lottery mod（抽卡模拟）",
-    "version": "beta0.6",
-    "hidden": false,
-    "author": "guiY",
-    "lastUpdated": "2026-08-07T06:56:54Z",
-    "stars": 18,
-    "minGameVersion": "148",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Come and try your luck! 来试试运气吧！\n\n\n- [!] This mod is currently in the testing phase and may update other prize pools in the future\n\n\nSupport for multiplayer online!\n\n\n封面是我老婆，她叫阿尔图罗"
-  },
-  {
     "repo": "itzcraft/epsilon",
     "internalName": "epsilon",
     "name": "Epsilon",
@@ -1342,6 +1328,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A mod with ambitious goals, and a fresh start. Incomplete, still in pre-pre-alpha."
+  },
+  {
+    "repo": "guiymou/mindustry-lotterymod",
+    "internalName": "lottery",
+    "name": "lottery mod（抽卡模拟）",
+    "version": "beta0.6",
+    "hidden": false,
+    "author": "guiY",
+    "lastUpdated": "2026-08-07T06:56:54Z",
+    "stars": 17,
+    "minGameVersion": "148",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Come and try your luck! 来试试运气吧！\n\n\n- [!] This mod is currently in the testing phase and may update other prize pools in the future\n\n\nSupport for multiplayer online!\n\n\n封面是我老婆，她叫阿尔图罗"
   },
   {
     "repo": "otamamori917/axthrix-modded-java",
@@ -1714,7 +1714,7 @@
     "version": "0.4 (indev)",
     "hidden": false,
     "author": "[#ffd469]Sputnuc",
-    "lastUpdated": "2026-12-15T21:52:14Z",
+    "lastUpdated": "2026-12-17T01:40:12Z",
     "stars": 13,
     "minGameVersion": "159",
     "hasScripts": false,
@@ -2044,20 +2044,6 @@
     "description": "THE MAIN PLANET Nauvis IS STILL UNDER DEVELOPMENT, IT IS EXTREMELY NOT RECOMMENDED TO PLAY ON IT.\n\nFactorio in mindustry!\n\nIn this mod, almost all the content from the Factorio game will be transferred. You have to build a big factory... and launch a rocket! The mod is not in very active development, support is needed for the development of the mod.\n\nFor an atmospheric game, it is recommended to download factroundustry. Good luck with building the factory!"
   },
   {
-    "repo": "guiymou/sakana-and-chinanago",
-    "internalName": "sakana",
-    "name": "~SAKANA~",
-    "version": "1.1",
-    "hidden": false,
-    "author": "guiY",
-    "lastUpdated": "2024-10-13T02:39:15Z",
-    "stars": 10,
-    "minGameVersion": "138",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "莉可丽丝的弹弹弹\n有点上头就做了，之前一直忘了"
-  },
-  {
     "repo": "dong-wo-long/enhancementturrets",
     "internalName": "ets",
     "name": "Enhancement Turrets",
@@ -2170,20 +2156,6 @@
     "description": "Novae technologiae modulares. Build your own machines using blocks and modules, and customize it however you like."
   },
   {
-    "repo": "routerxdd/forgotten-depths",
-    "internalName": "fd",
-    "name": "Forgotten Depths",
-    "version": "0.1A",
-    "hidden": false,
-    "author": "Unauthorized",
-    "lastUpdated": "2026-12-06T19:26:31Z",
-    "stars": 10,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Mod themed around game: Corebound by Overcurve\n\nOriginally supposed to be an april fools version of Buried In Ice but i fucked up with deadlines\n\n\nWARNING: Mod is not going to explain its own mechanics directly so... READ THE DAMN DESCRIPTIONS OF BLOCKS please...\n"
-  },
-  {
     "repo": "stabu-dev/seam",
     "internalName": "seam",
     "name": "Seam",
@@ -2212,6 +2184,20 @@
     "description": "[green]=============|DESCRIPTION|============\n[lightgray]I'm making the biggest mod for mindustry. If you like mod, please leave a [yellow]star [lightgray]on [purple]github.\n[green]=================|INFO|=================\n[white]Mod needs \"[#42a5f5]MultiCrafter[white]\" (by JojoFR1) and Mindustry v8 build 160+ to work.\n[green]===============|DISCORD|===============\n  [navy]Discord [white]link - \n [blue]https://discord.gg/7SSAupjxeD\n[forest]-------------------------------------\n[lime]Me [white]polish_subfarm61\n[green]==============|PROBLEMS|==============\n[white]If you have [lime]suggestion[white] or you find a \n[purple]bug[white], describe it on our discord server. \n[green]========================================"
   },
   {
+    "repo": "routerxdd/forgotten-depths",
+    "internalName": "fd",
+    "name": "Forgotten Depths",
+    "version": "0.1A",
+    "hidden": false,
+    "author": "Unauthorized",
+    "lastUpdated": "2026-12-16T23:01:21Z",
+    "stars": 10,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Mod themed around game: Corebound by Overcurve\n\nOriginally supposed to be an april fools version of Buried In Ice but i fucked up with deadlines\n\n\nWARNING: Mod is not going to explain its own mechanics directly so... READ THE DAMN DESCRIPTIONS OF BLOCKS please...\n"
+  },
+  {
     "repo": "agzam4/mindustry-mod",
     "internalName": "agzam4mod",
     "name": "Agzam's Mod",
@@ -2238,6 +2224,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "此mod分离自mod tools.\nFixed a lot of bugs."
+  },
+  {
+    "repo": "guiymou/sakana-and-chinanago",
+    "internalName": "sakana",
+    "name": "~SAKANA~",
+    "version": "1.1",
+    "hidden": false,
+    "author": "guiY",
+    "lastUpdated": "2024-10-13T02:39:15Z",
+    "stars": 9,
+    "minGameVersion": "138",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "莉可丽丝的弹弹弹\n有点上头就做了，之前一直忘了"
   },
   {
     "repo": "theserjio/advanceddatabase",
@@ -2828,20 +2828,6 @@
     "description": "Sebuah Mod yang ditujukan untuk menerjemahkan konten vanilla [accent]Mindustry Versi 7 Build 146[]\nDiharapkan untuk selalu menginstall ulang mod seminggu sekali.\n\n[accent]Anggota:[gray]\n• DaGamerFiles - Octavira\n• WilloIzCitron - William A\n• Kevin Vilyan - Kenny\n\n[scarlet]Tidak dapat berfungsi di Versi 8 Build 147 !!!"
   },
   {
-    "repo": "redstonneur1256/mindustry-modlib",
-    "internalName": "!mod-library",
-    "name": "Mod Library",
-    "version": "${version}",
-    "hidden": true,
-    "author": "Redstonneur1256",
-    "lastUpdated": "2024-05-19T19:48:29Z",
-    "stars": 6,
-    "minGameVersion": "142",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Mindustry modding utilities to make mod development easier."
-  },
-  {
     "repo": "some-t3a/doorlogic",
     "internalName": "door-logic",
     "name": "Door Logic  |  Texture Pack",
@@ -3136,6 +3122,20 @@
     "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
   },
   {
+    "repo": "redstonneur1256/mindustry-modlib",
+    "internalName": "!mod-library",
+    "name": "Mod Library",
+    "version": "${version}",
+    "hidden": true,
+    "author": "Redstonneur1256",
+    "lastUpdated": "2024-05-19T19:48:29Z",
+    "stars": 5,
+    "minGameVersion": "142",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Mindustry modding utilities to make mod development easier."
+  },
+  {
     "repo": "routerxdd/eternity-case",
     "internalName": "eternity-case",
     "name": "Eternity case",
@@ -3232,20 +3232,6 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "模仿了学术端cyan字的效果，增加了几乎所有物品的下方灰字补充说明"
-  },
-  {
-    "repo": "vini230909/hide-units",
-    "internalName": "vinicator",
-    "name": "Vinicator",
-    "version": "1.0",
-    "hidden": true,
-    "author": "Vini230909",
-    "lastUpdated": "2026-07-11T19:51:27Z",
-    "stars": 5,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Hides or fades units near your player, cursor, or camera so you can see what's underneath. Configure range, opacity and affected unit types in Settings > Vinicator."
   },
   {
     "repo": "tomahawkarc/mindustry-v8-engine",
@@ -3766,6 +3752,20 @@
     "description": "Automatically fills nearby item turrets with the best ammo from your carried items or the closest core. Toggle with F4; configure ammo priorities in Settings > Turret Auto Fill."
   },
   {
+    "repo": "vini230909/hide-units",
+    "internalName": "vinicator",
+    "name": "Vinicator",
+    "version": "1.0",
+    "hidden": true,
+    "author": "Vini230909",
+    "lastUpdated": "2026-07-11T19:51:27Z",
+    "stars": 4,
+    "minGameVersion": "158",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Hides or fades units near your player, cursor, or camera so you can see what's underneath. Configure range, opacity and affected unit types in Settings > Vinicator."
+  },
+  {
     "repo": "2936832655luoyu/mindustry.trace-day",
     "internalName": "痕迹日",
     "name": "痕迹日",
@@ -4072,6 +4072,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "idk."
+  },
+  {
+    "repo": "arcyde0078/vfx_plus",
+    "internalName": "vfx_plus",
+    "name": "VFX+",
+    "version": "1.0",
+    "hidden": true,
+    "author": "ARCYDE",
+    "lastUpdated": "2026-12-16T16:22:05Z",
+    "stars": 4,
+    "minGameVersion": "158",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Пост-обработка мира: свой bloom, цветокоррекция и виньетка; тени от построек, рельефа и юнитов; свет вспышек и ламп с тенями от стен; юниты и постройки разлетаются на осколки; отражения юнитов, пуль и света в воде, нефти, криожидкости и шлаке. Следы и свечение двигателей авиации, ресурсы из разрушенных построек (при взрыве разлетаются раскалёнными), гильзы всем турелям, частицы стройки по типу поверхности, дым повреждённых юнитов. Светящийся торий и кинетический сплав, особые смерти юнитов по типу добившего снаряда, стекание жидкостей с облитых юнитов, атмосферная погода (лужи, молнии, снежный покров, мгла). Дым пожаров по тому, что горит; свои эффекты плавилен, буров, заводов и генераторов; лужи у нефтяной вышки и гидронасоса. Сборка юнитов по частям, пульсация силовых узлов, следы гусениц у танков. Взрывы реакторов (цепная реакция — один большой взрыв), щиты с преломлением света, накал турелей, масс-катапульта, ремонт, ускорение, башня ударной волны, ядро и мелочи; капсулы, которым не суждено сесть, падают и сгорают. Волны на воде от кораблей, шагов юнитов и упавших в воду снарядов; отражения летящих капсул и снарядов «навесом» по их высоте. Пресеты качества (от «Низкого» для телефона до «Ультра») и стиля. Чисто клиентский: на сервере и в мультиплеере ничего не меняет. Вкл/выкл для сравнения — F2 (переназначается в «Управлении»).\n\nWorld post-processing: custom bloom, color grading and vignette; building, terrain and unit shadows; flash and lamp light blocked by walls; units and buildings shatter into shards; reflections of units, bullets and light in liquids. Engine trails & glow, items spilling from destroyed buildings, casings for every turret, floor-dependent placement particles, smoke from damaged units. Glowing thorium and surge alloy, special unit deaths by killing shot, liquids dripping off units, atmospheric weather (puddles, lightning, snow cover, haze). Fire smoke by what burns; custom effects for smelters, drills, factories, generators and extractors; unit assembly in printed parts, power node pulsing, tank track marks. Reactor explosions (a chain reaction becomes one big blast), shields with refraction, turret heat, mass drivers, repair, overdrive, shockwave tower, core and small details; pods that cannot land crash and burn. Water waves from ships, unit steps and shells hitting water; height-correct reflections of flying pods and artillery shells. Quality presets (Low for phones … Ultra) and style presets. Client-only. Toggle: F2."
   },
   {
     "repo": "bowen-h0/mindustry-mod-cryon",
@@ -4898,20 +4912,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "\n\n[gray]支持语言\n\n - [red]简体中文\n\n[gray] - [red]English\n\n\n[white]致谢\n某个t3小飞机 - 核心蓝图\n白义F-061 - 战役地图 & 部分简介\n\n为了您游玩此MOD拥有更佳的体验，请使用原版Mindustry游玩(不包含MdtX、学术等辅助版本)\n\n\n[red]请在游玩此MOD前开启双击采矿！\n\n[red]Please enable Double-Tap to Mine before playing this MOD!\n\n\n[gray]GitHub开源链接: https://github.com/shenqixingqioule/DAWN"
-  },
-  {
-    "repo": "arcyde0078/vfx_plus",
-    "internalName": "vfx_plus",
-    "name": "VFX+",
-    "version": "1.0",
-    "hidden": true,
-    "author": "ARCYDE",
-    "lastUpdated": "2026-12-16T16:22:05Z",
-    "stars": 3,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Пост-обработка мира: свой bloom, цветокоррекция и виньетка; тени от построек, рельефа и юнитов; свет вспышек и ламп с тенями от стен; юниты и постройки разлетаются на осколки; отражения юнитов, пуль и света в воде, нефти, криожидкости и шлаке. Следы и свечение двигателей авиации, ресурсы из разрушенных построек (при взрыве разлетаются раскалёнными), гильзы всем турелям, частицы стройки по типу поверхности, дым повреждённых юнитов. Светящийся торий и кинетический сплав, особые смерти юнитов по типу добившего снаряда, стекание жидкостей с облитых юнитов, атмосферная погода (лужи, молнии, снежный покров, мгла). Дым пожаров по тому, что горит; свои эффекты плавилен, буров, заводов и генераторов; лужи у нефтяной вышки и гидронасоса. Сборка юнитов по частям, пульсация силовых узлов, следы гусениц у танков. Взрывы реакторов (цепная реакция — один большой взрыв), щиты с преломлением света, накал турелей, масс-катапульта, ремонт, ускорение, башня ударной волны, ядро и мелочи; капсулы, которым не суждено сесть, падают и сгорают. Волны на воде от кораблей, шагов юнитов и упавших в воду снарядов; отражения летящих капсул и снарядов «навесом» по их высоте. Пресеты качества (от «Низкого» для телефона до «Ультра») и стиля. Чисто клиентский: на сервере и в мультиплеере ничего не меняет. Вкл/выкл для сравнения — F2 (переназначается в «Управлении»).\n\nWorld post-processing: custom bloom, color grading and vignette; building, terrain and unit shadows; flash and lamp light blocked by walls; units and buildings shatter into shards; reflections of units, bullets and light in liquids. Engine trails & glow, items spilling from destroyed buildings, casings for every turret, floor-dependent placement particles, smoke from damaged units. Glowing thorium and surge alloy, special unit deaths by killing shot, liquids dripping off units, atmospheric weather (puddles, lightning, snow cover, haze). Fire smoke by what burns; custom effects for smelters, drills, factories, generators and extractors; unit assembly in printed parts, power node pulsing, tank track marks. Reactor explosions (a chain reaction becomes one big blast), shields with refraction, turret heat, mass drivers, repair, overdrive, shockwave tower, core and small details; pods that cannot land crash and burn. Water waves from ships, unit steps and shells hitting water; height-correct reflections of flying pods and artillery shells. Quality presets (Low for phones … Ultra) and style presets. Client-only. Toggle: F2."
   },
   {
     "repo": "pancreaticcancer731/tuff-mod",
@@ -6118,20 +6118,6 @@
     "description": "No description provided."
   },
   {
-    "repo": "anstar263/galaxy",
-    "internalName": "galaxy",
-    "name": "星系Galaxy",
-    "version": "2.1.13",
-    "hidden": false,
-    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "lastUpdated": "2026-12-15T14:50:47Z",
-    "stars": 2,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
-  },
-  {
     "repo": "hiboy16/biomes",
     "internalName": "biomes",
     "name": "Biomes",
@@ -6144,6 +6130,20 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Sectors, Planets, And biomes will be added here"
+  },
+  {
+    "repo": "anstar263/galaxy",
+    "internalName": "galaxy",
+    "name": "星系Galaxy",
+    "version": "2.1.13",
+    "hidden": false,
+    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
+    "lastUpdated": "2026-12-17T03:40:12Z",
+    "stars": 2,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -6886,20 +6886,6 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "当前版本:[V1.2.8-a]\n  所有内容均已得到授权\n  mi2的钍反(未启用)\n  内容来自:工业mod，tinport-fancy-resprites mod，矩形mod， Fables mod\n  v1.2.8-a:允许用户自行编译背景图功能紧急回退，无法解决技术性难题\n  github地址：https://github.com/yjysy2004/Texture-reset\n  鸣谢原材质的作者：xelo Neko-copper[铜]- tinport- 裙带菜-Fallen Dragon\n  "
-  },
-  {
-    "repo": "hungrycloud4913/the-reformed-universes-project",
-    "internalName": "univ-project",
-    "name": "The Reformed Universe Project",
-    "version": "v0.1",
-    "hidden": false,
-    "author": "HungryCloud4913",
-    "lastUpdated": "2026-04-19T20:41:18Z",
-    "stars": 1,
-    "minGameVersion": "136",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "No description provided."
   },
   {
     "repo": "daniil15ddd/autodrill-reworked-",
