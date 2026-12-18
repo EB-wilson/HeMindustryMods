@@ -692,7 +692,7 @@
     "version": "3.2.10",
     "hidden": false,
     "author": "[grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[]",
-    "lastUpdated": "2026-12-17T16:50:09Z",
+    "lastUpdated": "2026-12-18T03:05:08Z",
     "stars": 41,
     "minGameVersion": "159.7",
     "hasScripts": true,
@@ -749,7 +749,7 @@
     "hidden": false,
     "author": "SezoVK",
     "lastUpdated": "2026-09-06T03:16:06Z",
-    "stars": 36,
+    "stars": 37,
     "minGameVersion": "154.3",
     "hasScripts": true,
     "hasJava": false,
@@ -2156,6 +2156,20 @@
     "description": "Novae technologiae modulares. Build your own machines using blocks and modules, and customize it however you like."
   },
   {
+    "repo": "stabu-dev/seam",
+    "internalName": "seam",
+    "name": "Seam",
+    "version": "1.0-beta",
+    "hidden": false,
+    "author": "stabu",
+    "lastUpdated": "2026-12-14T14:57:38Z",
+    "stars": 10,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Library mod for running multiple independent worlds in Mindustry."
+  },
+  {
     "repo": "plsubfarm61/project_b",
     "internalName": "project-b",
     "name": "Project B [Alpha]",
@@ -2870,20 +2884,6 @@
     "description": "A Mindustry mod for adding both larger and smaller content to Serpulo."
   },
   {
-    "repo": "prosta4okua/ukrajinisator",
-    "internalName": "ukrainian-translation-mod",
-    "name": "Ukrainian translation",
-    "version": "7.0.1",
-    "hidden": false,
-    "author": "Prosta4ok_ua#6336",
-    "lastUpdated": "2025-02-20T22:11:53Z",
-    "stars": 6,
-    "minGameVersion": "136",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "\nWARNING: For Ukrainian language only.\n\nModification for translation testing. Can be used for an example testing bundles and for testing a new Ukrainian translation. Developed in Ukraine.\nSupports v7 only.\n\nDiscord for Ukrainian speaking: https://discord.gg/VDjWyCssvP\n\n----------------------------------------\n\nПОПЕРЕДЖЕННЯ: Лише для української мови.\n\nМодифікація для тестування перекладів. Можете використовувати задля прикладу і задля тестування нового українського перекладу. Розроблено в Україні.\nПідтримує тільки v7.\n\nDiscord для українськомовних: https://discord.gg/VDjWyCssvP"
-  },
-  {
     "repo": "redonomo-team/colorspectrum",
     "internalName": "colorspec",
     "name": "Color Spectrum",
@@ -3134,6 +3134,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Just mod with random shit"
+  },
+  {
+    "repo": "prosta4okua/ukrajinisator",
+    "internalName": "ukrainian-translation-mod",
+    "name": "Ukrainian translation",
+    "version": "7.0.1",
+    "hidden": false,
+    "author": "Prosta4ok_ua#6336",
+    "lastUpdated": "2025-02-20T22:11:53Z",
+    "stars": 5,
+    "minGameVersion": "136",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "\nWARNING: For Ukrainian language only.\n\nModification for translation testing. Can be used for an example testing bundles and for testing a new Ukrainian translation. Developed in Ukraine.\nSupports v7 only.\n\nDiscord for Ukrainian speaking: https://discord.gg/VDjWyCssvP\n\n----------------------------------------\n\nПОПЕРЕДЖЕННЯ: Лише для української мови.\n\nМодифікація для тестування перекладів. Можете використовувати задля прикладу і задля тестування нового українського перекладу. Розроблено в Україні.\nПідтримує тільки v7.\n\nDiscord для українськомовних: https://discord.gg/VDjWyCssvP"
   },
   {
     "repo": "blackdeluxecat/mapfilterext",
@@ -3408,7 +3422,7 @@
     "version": "0.2.10",
     "hidden": true,
     "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-15T07:39:49Z",
+    "lastUpdated": "2026-12-18T03:08:45Z",
     "stars": 5,
     "minGameVersion": "160",
     "hasScripts": false,
