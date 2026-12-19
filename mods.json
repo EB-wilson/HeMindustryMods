@@ -692,7 +692,7 @@
     "version": "3.2.10",
     "hidden": false,
     "author": "[grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[]",
-    "lastUpdated": "2026-12-18T20:18:07Z",
+    "lastUpdated": "2026-12-19T04:03:00Z",
     "stars": 41,
     "minGameVersion": "159.7",
     "hasScripts": true,
@@ -748,7 +748,7 @@
     "version": "v1.3",
     "hidden": false,
     "author": "SezoVK",
-    "lastUpdated": "2026-09-06T03:16:06Z",
+    "lastUpdated": "2026-12-19T01:40:11Z",
     "stars": 37,
     "minGameVersion": "154.3",
     "hasScripts": true,
@@ -1862,6 +1862,20 @@
     "description": "\n神秘mod\n贴图抠得依托势，但胜在能看（）\n"
   },
   {
+    "repo": "palle00/eclipse-build",
+    "internalName": "eclipse",
+    "name": "ECLIPSE",
+    "version": "1.2.1",
+    "hidden": false,
+    "author": "palle00",
+    "lastUpdated": "2026-12-18T17:58:37Z",
+    "stars": 12,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
+  },
+  {
     "repo": "slotterleet/a-lot-of-damage",
     "internalName": "alod",
     "name": "A Lot of Damage!",
@@ -2014,20 +2028,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "[#ff0000]Aziris[] is a planet of breathtaking beauty and immense value, coveted by many factions for the rare and powerful [#bf2851]Erythronite Crystals[].\nFor centuries, Aziris has remained in the hands of the [blue]Sentinels[]. Now it is up to you to conquer this planet and seize its resources for yourself.\n\n-------\n\nThis is a WIP mod that adds a new planet, Aziris, with plenty of new content to explore.\nThere isn't a campaign yet, but all mod content can be checked out in sandbox, and you can join the discord for custom maps (and more!):\n\n[purple] https://discord.gg/2qc4WaCreP []\n\nCurrently unavailable for mobile platforms, sorry :/"
-  },
-  {
-    "repo": "palle00/eclipse-build",
-    "internalName": "eclipse",
-    "name": "ECLIPSE",
-    "version": "1.2.1",
-    "hidden": false,
-    "author": "palle00",
-    "lastUpdated": "2026-12-18T17:58:37Z",
-    "stars": 11,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
   },
   {
     "repo": "koctz34/factor",
@@ -4032,20 +4032,6 @@
     "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands."
   },
   {
-    "repo": "useroreo/sb-technology",
-    "internalName": "sb科技",
-    "name": "SB科技",
-    "version": "9.1.5",
-    "hidden": false,
-    "author": "The_SB",
-    "lastUpdated": "2026-12-12T11:12:17Z",
-    "stars": 4,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "这条科技树来自某个极度贫瘠的地方,\n那里只有铜和铅,还有极少量的液体和钛,\n然而那颗星球上面的文明是如此的强大,\n用着最烂的资源,造出最强的科技"
-  },
-  {
     "repo": "oleksiy1409liut/periodic-overhaul",
     "internalName": "periodic",
     "name": "[P]eri[O]di[C] [O]verh[Au]l",
@@ -4114,6 +4100,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\ndoes he know\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.\nhow to play gerra: its suggested to use a pc or you might envounter file corruption, otherwise you dont need to research anything else. (useless info rn i deleted pollution related code)"
+  },
+  {
+    "repo": "useroreo/sb-technology",
+    "internalName": "sb科技",
+    "name": "SB科技",
+    "version": "9.1.5",
+    "hidden": false,
+    "author": "The_SB",
+    "lastUpdated": "2026-12-19T02:40:13Z",
+    "stars": 4,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "这条科技树来自某个极度贫瘠的地方,\n那里只有铜和铅,还有极少量的液体和钛,\n然而那颗星球上面的文明是如此的强大,\n用着最烂的资源,造出最强的科技"
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -6152,7 +6152,7 @@
     "version": "2.1.15",
     "hidden": false,
     "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "lastUpdated": "2026-12-18T16:11:29Z",
+    "lastUpdated": "2026-12-19T04:00:53Z",
     "stars": 2,
     "minGameVersion": "160.8",
     "hasScripts": false,
@@ -8106,32 +8106,32 @@
     "description": "Enhanced minimap overlay with directional unit icons, smart unit clustering, and optional building markers with team-aware filters. / 提供带朝向的单位图标、智能单位聚合与可筛选建筑标记的小地图增强层。"
   },
   {
-    "repo": "akilis81x/fenadi",
-    "internalName": "fenadi",
-    "name": "Fenadi",
-    "version": "0.1",
-    "hidden": false,
-    "author": "Akilis81",
-    "lastUpdated": "2026-12-18T16:46:50Z",
-    "stars": 1,
-    "minGameVersion": "154.1",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
-  },
-  {
     "repo": "use-lessdev/the-aglomeration",
     "internalName": "the-aglomeration",
     "name": "The Aglomeration",
     "version": "1.0.0",
     "hidden": false,
     "author": "gubby",
-    "lastUpdated": "2026-12-18T18:26:18Z",
+    "lastUpdated": "2026-12-18T23:44:44Z",
     "stars": 1,
     "minGameVersion": "154",
     "hasScripts": false,
     "hasJava": true,
     "description": "Blocos de Zona que se fundem em quadrados de 1x1 até 8x8. Clique para abrir o menu de construções com custo e tempo real. Desmontagem devolve 75% dos recursos."
+  },
+  {
+    "repo": "akilis81x/fenadi",
+    "internalName": "fenadi",
+    "name": "Fenadi",
+    "version": "0.1",
+    "hidden": false,
+    "author": "Akilis81",
+    "lastUpdated": "2026-12-19T02:32:49Z",
+    "stars": 1,
+    "minGameVersion": "154.1",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9868,5 +9868,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds something bizarre to game."
+  },
+  {
+    "repo": "keainie77/mindustry-filter-rejoin",
+    "internalName": "filter-rejoin",
+    "name": "Chat Filter & Rejoin 聊天过滤 & 自动重连",
+    "version": "1.0",
+    "hidden": true,
+    "author": "七七~,DeepSeek",
+    "lastUpdated": "2026-12-19T02:06:48Z",
+    "stars": 0,
+    "minGameVersion": "160.7",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "过滤服务器聊天与弹窗、掉线自动重连。\nFilters server chat and pop-up notifications, and automatically reconnects after a disconnect."
   }
 ]
