@@ -146,7 +146,7 @@
     "version": "16.0",
     "hidden": false,
     "author": "Snake",
-    "lastUpdated": "2026-12-19T07:52:29Z",
+    "lastUpdated": "2026-12-20T06:18:25Z",
     "stars": 148,
     "minGameVersion": "136",
     "hasScripts": true,
@@ -994,6 +994,20 @@
     "description": "[#fed570] The[] [#feba93]Map[] [#fea0b6]Edi[][#ff85d9]tor[] [#ff6afc]mod []\n\n[#fff580] Improves Editor convenience and possibilities[]\n\nMaps created with this mod are [#89ff7a]fully compatible with vanilla []\n\n\n[#fff580] Features:[]\n\n[#efa8ff]- Revealed Hidden Features  -[]\nAbility to draw cliffs, use extra 250 teams, hidden map rules and planet backgrounds\n\n[#efa8ff]- Improved Dialogs  -[]\nBetter banned content dialogs (that's it rn)\n\n[#efa8ff]- Limit Bypasses  -[]\nMap sizes from 1 up to 2147483647\n\n\n[#ff8e82]⚠ In case of some other mods incompatibilities, feel free to open an issue on GitHub []"
   },
   {
+    "repo": "huanxefh/project-reindustrialization",
+    "internalName": "projreind",
+    "name": "Project Reindustrialization",
+    "version": "101.5",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-19T09:24:30Z",
+    "stars": 27,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "OBJECTIVE: Retrieve the forgotten technology.\n\n\nA mod inspired by Greg's Tech and Factorio that makes manufacturing realistic and even harder.\nRemade and improved version of Reindustrialization.\n\nMod features:\n- Distinct style of gameplay with realistic and hardcore production.\n- Peaceful sectors focused on mass production.\n- A separate and complex tech tree.\n- Tons of multi-crafters and intermediates.\n- Pipe corrosion and more mechanics stolen from Greg's Tech.\n\n\nRequired mods:\n- Lovecraftian Library\n- Lovecraftian Laboratory\n- Fluid Cells\n\n\nOptional mods:\n- TooManyItems\n\n\nWARNING: RECIPE HELL AHEAD!\n\n\nDo not directly download ProjReind and its dependencies in mod browser. The game chooses latest version differently for Java mods and JS/JSON mods, which can lead to unmatched version or even crash.\n\nDownload every single mod from \"View Releases\" manually. Do not rely on any means of auto-download or auto-update.\n\nVersion number including a date number (xxx.x.xxxxxxxx) is for unstable test versions. Normally you shouldn't download them, do not try test versions unless you're ready."
+  },
+  {
     "repo": "nullotte/dusted-lands",
     "internalName": "dusted-lands",
     "name": "Dusted Lands",
@@ -1034,20 +1048,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "[00ffbf]Project viscott is a mindustry mod that adds a \nnew Planet to the campaign, [f8ff78]Vercilus, and gives the player a new and unique gameplay experience \n\nThis mod is still in development. \n Expect it to have some slight balancing issues"
-  },
-  {
-    "repo": "huanxefh/project-reindustrialization",
-    "internalName": "projreind",
-    "name": "Project Reindustrialization",
-    "version": "101.5",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-19T09:24:30Z",
-    "stars": 26,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "OBJECTIVE: Retrieve the forgotten technology.\n\n\nA mod inspired by Greg's Tech and Factorio that makes manufacturing realistic and even harder.\nRemade and improved version of Reindustrialization.\n\nMod features:\n- Distinct style of gameplay with realistic and hardcore production.\n- Peaceful sectors focused on mass production.\n- A separate and complex tech tree.\n- Tons of multi-crafters and intermediates.\n- Pipe corrosion and more mechanics stolen from Greg's Tech.\n\n\nRequired mods:\n- Lovecraftian Library\n- Lovecraftian Laboratory\n- Fluid Cells\n\n\nOptional mods:\n- TooManyItems\n\n\nWARNING: RECIPE HELL AHEAD!\n\n\nDo not directly download ProjReind and its dependencies in mod browser. The game chooses latest version differently for Java mods and JS/JSON mods, which can lead to unmatched version or even crash.\n\nDownload every single mod from \"View Releases\" manually. Do not rely on any means of auto-download or auto-update.\n\nVersion number including a date number (xxx.x.xxxxxxxx) is for unstable test versions. Normally you shouldn't download them, do not try test versions unless you're ready."
   },
   {
     "repo": "arktcode/dynamic-shadows",
@@ -2002,20 +2002,6 @@
     "description": "当你在在行星发射终端击退最后敌人时，他们小部分部队逃逸到了更遥远的星系，他们用极快的时间打败了原住民，当你发现他们的时候他们早已占领整个星球以及他旁边的卫星\n为维护 赛普勒斯的和平 我们决定出征 科沃德星系 铲除敌人的残党"
   },
   {
-    "repo": "slashkig/astranium-mod",
-    "internalName": "astramod",
-    "name": "Operation: Aziris",
-    "version": "0.4.1",
-    "hidden": false,
-    "author": "Slashkig, IAmRustee, VoidThreader",
-    "lastUpdated": "2026-12-19T06:04:47Z",
-    "stars": 11,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "[#ff0000]Aziris[] is a planet of breathtaking beauty and immense value, coveted by many factions for the rare and powerful [#bf2851]Erythronite Crystals[].\nFor centuries, Aziris has remained in the hands of the [blue]Sentinels[]. Now it is up to you to conquer this planet and seize its resources for yourself.\n\n-------\n\nThis is a WIP mod that adds a new planet, Aziris, with plenty of new content to explore.\nThere isn't a campaign yet, but all mod content can be checked out in sandbox, and you can join the discord for custom maps (and more!):\n\n[purple] https://discord.gg/2qc4WaCreP []\n\nCurrently unavailable for mobile platforms, sorry :/"
-  },
-  {
     "repo": "huanxefh/lovecraftian-laboratory",
     "internalName": "loveclab",
     "name": "Lovecraftian Laboratory",
@@ -2028,6 +2014,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
+  },
+  {
+    "repo": "slashkig/astranium-mod",
+    "internalName": "astramod",
+    "name": "Operation: Aziris",
+    "version": "0.4.1",
+    "hidden": false,
+    "author": "Slashkig, IAmRustee, VoidThreader",
+    "lastUpdated": "2026-12-20T01:26:08Z",
+    "stars": 11,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "[#ff0000]Aziris[] is a planet of breathtaking beauty and immense value, coveted by many factions for the rare and powerful [#bf2851]Erythronite Crystals[].\nFor centuries, Aziris has remained in the hands of the [blue]Sentinels[]. Now it is up to you to conquer this planet and seize its resources for yourself.\n\n-------\n\nThis is a WIP mod that adds a new planet, Aziris, with plenty of new content to explore.\nThere isn't a campaign yet, but all mod content can be checked out in sandbox, and you can join the discord for custom maps (and more!):\n\n[purple] https://discord.gg/2qc4WaCreP []\n\nCurrently unavailable for mobile platforms, sorry :/"
   },
   {
     "repo": "koctz34/factor",
@@ -2324,20 +2324,6 @@
     "description": "Improves your experience on the official Corium  Flood server."
   },
   {
-    "repo": "alecthe2nd/tantros",
-    "internalName": "tantros",
-    "name": "Tantros",
-    "version": "1.2.2",
-    "hidden": false,
-    "author": "Alecthe2nd, bob26786",
-    "lastUpdated": "2026-12-16T05:27:42Z",
-    "stars": 9,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Breathes life into Tantros, the planet Anuke has ceased working on. This mod is meant to faithfully recreate what Tantros could have been, had work not ceased."
-  },
-  {
     "repo": "determination-wind/radial-build-menu-hud-",
     "internalName": "radial-build-menu",
     "name": "圆盘快捷建造 / Radial Build Menu",
@@ -2378,6 +2364,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A to be produced mod"
+  },
+  {
+    "repo": "alecthe2nd/tantros",
+    "internalName": "tantros",
+    "name": "Tantros",
+    "version": "1.3.0",
+    "hidden": false,
+    "author": "Alecthe2nd, bob26786",
+    "lastUpdated": "2026-12-20T04:14:44Z",
+    "stars": 9,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Breathes life into Tantros, the planet Anuke has ceased working on. This mod is meant to faithfully recreate what Tantros could have been, had work not ceased."
   },
   {
     "repo": "p101q/snowdustry",
@@ -3422,7 +3422,7 @@
     "version": "0.2.10",
     "hidden": true,
     "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-19T08:08:23Z",
+    "lastUpdated": "2026-12-20T01:00:34Z",
     "stars": 5,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -4108,7 +4108,7 @@
     "version": "0.22",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-19T21:34:40Z",
+    "lastUpdated": "2026-12-20T07:32:53Z",
     "stars": 4,
     "minGameVersion": "154",
     "hasScripts": true,
@@ -8162,6 +8162,20 @@
     "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
   },
   {
+    "repo": "determination-wind/mlogcopilot",
+    "internalName": "mlogcopilot",
+    "name": "Mlog Copilot",
+    "version": "0.1.0",
+    "hidden": false,
+    "author": "DeterMination-Wind",
+    "lastUpdated": "2026-12-20T04:48:42Z",
+    "stars": 1,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "An in-game Mlog workbench with live agent progress, AskUser, MlogCli validation and confirmed edits."
+  },
+  {
     "repo": "lorendoscsharp/tzarbimbajava",
     "internalName": "tzarbimbajava",
     "name": "tzarbimbajava",
@@ -9915,14 +9929,14 @@
     "repo": "watodoto/chat-plus-plus",
     "internalName": "chat-plus-plus",
     "name": "Chat++",
-    "version": "1.0.0",
+    "version": "1.1.3",
     "hidden": true,
     "author": "wato",
-    "lastUpdated": "2026-12-19T19:41:16Z",
+    "lastUpdated": "2026-12-20T05:31:14Z",
     "stars": 0,
-    "minGameVersion": "160.7",
+    "minGameVersion": "157.1",
     "hasScripts": false,
     "hasJava": true,
-    "description": "A mod that adds some useful chat features to your game :D\r\n\r\nThis mod is heavily WIP! Be careful of bugs!\r\n\r\nFeatures:\r\nAn emoji picker on the left of the chat bar (Compatible with Foo's client)\r\n\r\nIf there are any bugs, create a GitHub issue!"
+    "description": "A mod that adds some useful chat features to your game :D\r\n\r\nThis mod is heavily WIP! Be careful of bugs!\r\n\r\nFeatures:\r\n- An emoji picker on the left of the chat bar\r\n- A text color picker that appears whenever you select text then right click\r\n\r\nIf there are any bugs, create a GitHub issue!"
   }
 ]
