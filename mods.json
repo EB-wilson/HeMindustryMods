@@ -692,7 +692,7 @@
     "version": "3.2.10",
     "hidden": false,
     "author": "[grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[]",
-    "lastUpdated": "2026-12-20T18:25:00Z",
+    "lastUpdated": "2026-12-20T20:28:17Z",
     "stars": 41,
     "minGameVersion": "159.7",
     "hasScripts": true,
@@ -1865,10 +1865,10 @@
     "repo": "palle00/eclipse-build",
     "internalName": "eclipse",
     "name": "ECLIPSE",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "hidden": false,
     "author": "palle00",
-    "lastUpdated": "2026-12-20T16:32:56Z",
+    "lastUpdated": "2026-12-20T21:48:31Z",
     "stars": 12,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -2296,20 +2296,6 @@
     "description": "A mod that adds a procedurally generated map option with adjustable game modes including an expanding Tower Defense mode!"
   },
   {
-    "repo": "nikitos-f/signaturew",
-    "internalName": "signaturew",
-    "name": "Signature W",
-    "version": "X.1.1.A",
-    "hidden": false,
-    "author": "Creen & -Arlekino-",
-    "lastUpdated": "2026-11-14T12:40:18Z",
-    "stars": 9,
-    "minGameVersion": "157.4",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "RU: мод, ориентированный на долгое и тяжелое пвп, играющееся от глухой обороны и сильное промышленности (В будущем)\n\n\nEN: A mod focused on long and heavy PVP, played from a blind defense and a strong industry (In distant future)\n\n\n\nВступайте в наш дискорд \nJoin our discord server\n\nhttps://discord.gg/AsHckERqCW"
-  },
-  {
     "repo": "coriummindustry/floodcompat",
     "internalName": "floodcompat",
     "name": "FloodCompat",
@@ -2378,6 +2364,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Breathes life into Tantros, the planet Anuke has ceased working on. This mod is meant to faithfully recreate what Tantros could have been, had work not ceased."
+  },
+  {
+    "repo": "nikitos-f/signaturew",
+    "internalName": "signaturew",
+    "name": "Signature W",
+    "version": "X.1.1.A",
+    "hidden": false,
+    "author": "Creen & -Arlekino-",
+    "lastUpdated": "2026-12-20T20:26:56Z",
+    "stars": 9,
+    "minGameVersion": "157.4",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "RU: мод, ориентированный на долгое и тяжелое пвп, играющееся от глухой обороны и сильное промышленности (В будущем)\n\n\nEN: A mod focused on long and heavy PVP, played from a blind defense and a strong industry (In distant future)\n\n\n\nВступайте в наш дискорд \nJoin our discord server\n\nhttps://discord.gg/AsHckERqCW"
   },
   {
     "repo": "p101q/snowdustry",
@@ -4108,7 +4108,7 @@
     "version": "0.22",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-20T19:48:36Z",
+    "lastUpdated": "2026-12-20T20:16:55Z",
     "stars": 4,
     "minGameVersion": "154",
     "hasScripts": true,
@@ -8106,20 +8106,6 @@
     "description": "A basic SLF4J implementation for Mindustry."
   },
   {
-    "repo": "akilis81x/fenadi",
-    "internalName": "fenadi",
-    "name": "Fenadi",
-    "version": "0.1",
-    "hidden": false,
-    "author": "Akilis81",
-    "lastUpdated": "2026-12-19T23:52:00Z",
-    "stars": 1,
-    "minGameVersion": "154.1",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
-  },
-  {
     "repo": "oleksiy1409liut/multiblock-v8",
     "internalName": "multiblock",
     "name": "Multiblock",
@@ -8174,6 +8160,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
+  },
+  {
+    "repo": "akilis81x/fenadi",
+    "internalName": "fenadi",
+    "name": "Fenadi",
+    "version": "0.1",
+    "hidden": false,
+    "author": "Akilis81",
+    "lastUpdated": "2026-12-20T21:05:37Z",
+    "stars": 1,
+    "minGameVersion": "154.1",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10010,20 +10010,6 @@
     "description": "Zoom far into the map screen and it turns into a live view of the game, so you can watch any part of your base without going there."
   },
   {
-    "repo": "palle00/production-panel",
-    "internalName": "production-panel",
-    "name": "Production Panel",
-    "version": "1.0.0",
-    "hidden": true,
-    "author": "palle00",
-    "lastUpdated": "2026-12-20T16:37:08Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Press O for what your base makes and uses each second, with graphs, every machine's production chain and your power grid. K marks every stopped machine with the reason, and placing a machine shows supplier ratios and heat."
-  },
-  {
     "repo": "palle00/turret-stats",
     "internalName": "turret-stats",
     "name": "Turret Stats",
@@ -10036,5 +10022,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Damage per second, kills and total damage in every turret's info panel, vanilla and modded."
+  },
+  {
+    "repo": "palle00/production-panel",
+    "internalName": "production-panel",
+    "name": "Production Panel",
+    "version": "1.0.1",
+    "hidden": true,
+    "author": "palle00",
+    "lastUpdated": "2026-12-20T21:47:15Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Press O for what your base makes and uses each second, with graphs, every machine's production chain and your power grid. K marks every stopped machine with the reason, and placing a machine shows supplier ratios and heat."
   }
 ]
