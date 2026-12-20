@@ -692,7 +692,7 @@
     "version": "3.2.10",
     "hidden": false,
     "author": "[grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[]",
-    "lastUpdated": "2026-12-19T19:02:37Z",
+    "lastUpdated": "2026-12-20T00:12:38Z",
     "stars": 41,
     "minGameVersion": "159.7",
     "hasScripts": true,
@@ -4108,7 +4108,7 @@
     "version": "0.22",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-19T20:49:58Z",
+    "lastUpdated": "2026-12-19T21:34:40Z",
     "stars": 4,
     "minGameVersion": "154",
     "hasScripts": true,
@@ -4772,6 +4772,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "A mod adding new unfair difficulties."
+  },
+  {
+    "repo": "kernelitt/osu-mindustry",
+    "internalName": "kernelit-osu-mindustry",
+    "name": "osu!Mindustry",
+    "version": "0.3",
+    "hidden": true,
+    "author": "Kernelit",
+    "lastUpdated": "2026-12-02T12:18:34Z",
+    "stars": 3,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "osu in mindustry"
   },
   {
     "repo": "trmuhittin/mindtranslator",
@@ -5976,20 +5990,6 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "A new planet marked by is ancient civilizations and wars during is history, named [accent]Clasmodila[].\nThe [accent]Sharded[] team has sent you here to retrieve information about this planet, yet you know theres more than just information.\n\nAdds a new storyline to the game where you are selected as the leader of an operation to retake control on [accent]Clasmodila[] after a new enemy, [accent]Anthalos[], decided to show up and settle their own regiment.\n[red]NOTE: THIS IS A HARD MOD[]\n[red]IMPORTANT NOTE: BETTER TO BE PLAYED ON A NEW SAVE FILE DUE TO FILE CORRUPTION IN THE FULL RELEASE (AKA COMPLETE RESPRITE AND PROPER UNIT DESING)[]"
-  },
-  {
-    "repo": "kernelitt/osu-mindustry",
-    "internalName": "kernelit-osu-mindustry",
-    "name": "osu!Mindustry",
-    "version": "0.3",
-    "hidden": true,
-    "author": "Kernelit",
-    "lastUpdated": "2026-12-02T12:18:34Z",
-    "stars": 2,
-    "minGameVersion": "160.3",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "osu in mindustry"
   },
   {
     "repo": "chax0180/challenge-additions",
@@ -8050,20 +8050,6 @@
     "description": "A Mindustry mod that adds nodes to transport items using laser links. Desktop Only Java Mod. For 160.5"
   },
   {
-    "repo": "xpdustry/slf4md",
-    "internalName": "slf4md",
-    "name": "SLF4MD",
-    "version": "1.3.0",
-    "hidden": true,
-    "author": "xpdustry",
-    "lastUpdated": "2026-12-16T21:50:39Z",
-    "stars": 1,
-    "minGameVersion": "157",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A basic SLF4J implementation for Mindustry."
-  },
-  {
     "repo": "determination-wind/betterprojectoroverlay",
     "internalName": "betterprojectoroverlay",
     "name": "BetterProjectorOverlay",
@@ -8120,20 +8106,6 @@
     "description": "Blocos de Zona que se fundem em quadrados de 1x1 até 8x8. Clique para abrir o menu de construções com custo e tempo real. Desmontagem devolve 75% dos recursos."
   },
   {
-    "repo": "akilis81x/fenadi",
-    "internalName": "fenadi",
-    "name": "Fenadi",
-    "version": "0.1",
-    "hidden": false,
-    "author": "Akilis81",
-    "lastUpdated": "2026-12-19T02:32:49Z",
-    "stars": 1,
-    "minGameVersion": "154.1",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
-  },
-  {
     "repo": "pproton96/cursorspoofer",
     "internalName": "cursor-spoofer",
     "name": "Cursor Spoofer",
@@ -8160,6 +8132,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
+  },
+  {
+    "repo": "xpdustry/slf4md",
+    "internalName": "slf4md",
+    "name": "SLF4MD",
+    "version": "1.3.0",
+    "hidden": true,
+    "author": "xpdustry",
+    "lastUpdated": "2026-12-19T22:01:32Z",
+    "stars": 1,
+    "minGameVersion": "157",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A basic SLF4J implementation for Mindustry."
+  },
+  {
+    "repo": "akilis81x/fenadi",
+    "internalName": "fenadi",
+    "name": "Fenadi",
+    "version": "0.1",
+    "hidden": false,
+    "author": "Akilis81",
+    "lastUpdated": "2026-12-19T23:52:00Z",
+    "stars": 1,
+    "minGameVersion": "154.1",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
