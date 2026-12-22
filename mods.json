@@ -2022,7 +2022,7 @@
     "version": "0.4.1",
     "hidden": false,
     "author": "Slashkig, IAmRustee, VoidThreader",
-    "lastUpdated": "2026-12-20T01:26:08Z",
+    "lastUpdated": "2026-12-22T04:34:01Z",
     "stars": 11,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -4606,20 +4606,6 @@
     "description": "This is a java edition of my mod that will eventually replace the json one \n\nHere you have a list of colors to use because why not?\nred\ngreen\nblue\nyellow\norange\nwhite\ngray\ndarkgray\nblack"
   },
   {
-    "repo": "penguip/a-mindustry-mod",
-    "internalName": "beepdustry",
-    "name": "BEEPDUSTRY",
-    "version": "0.7",
-    "hidden": false,
-    "author": "DNAlly/penguip\nSound wave sprite from Asthosus\nRho shoot SFX from Napelus\nMelee tree shoot SFX from Exoprosopa",
-    "lastUpdated": "2026-10-25T15:43:24Z",
-    "stars": 3,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
-  },
-  {
     "repo": "boolmano/bombermod",
     "internalName": "bombermod",
     "name": "Bombers mod",
@@ -4948,12 +4934,26 @@
     "version": "1.4",
     "hidden": false,
     "author": "LogicNest",
-    "lastUpdated": "2026-12-21T21:13:46Z",
+    "lastUpdated": "2026-12-21T23:28:00Z",
     "stars": 3,
     "minGameVersion": "160.8",
     "hasScripts": false,
     "hasJava": false,
     "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
+  },
+  {
+    "repo": "penguip/a-mindustry-mod",
+    "internalName": "beepdustry",
+    "name": "BEEPDUSTRY",
+    "version": "0.7",
+    "hidden": false,
+    "author": "DNAlly/penguip\nSound wave sprite from Asthosus\nRho shoot SFX from Napelus\nMelee tree shoot SFX from Exoprosopa",
+    "lastUpdated": "2026-12-22T00:45:27Z",
+    "stars": 3,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6846,20 +6846,6 @@
     "description": "\n\n in dev...\n What these?\n- lots of factories\n- lots of turrets\n- quantum transport system\n- ...\n"
   },
   {
-    "repo": "zeefoe/simple-chat-translator",
-    "internalName": "simple-chat-translator",
-    "name": "Simple Chat Translator",
-    "version": "1.0",
-    "hidden": true,
-    "author": "Zeefoe",
-    "lastUpdated": "2026-03-22T05:21:42Z",
-    "stars": 1,
-    "minGameVersion": "154.2",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A chat translator that just works.\nTranslates the chat using google translate without any setup and configuration.\n\nThe target language should be automatically set by what language you have your game in."
-  },
-  {
     "repo": "darkdustry-coders/mindurkacompatv7",
     "internalName": "mindurkacompat",
     "name": "MindurkaCompat",
@@ -8134,20 +8120,6 @@
     "description": "Adds rotatable blocks of any shape and WIDTHxHEIGHT: drills, crafters, turrets, pumps, generators and more. Library for JSON and Java mods. Works with Pollution and MultiCrafter."
   },
   {
-    "repo": "akilis81x/fenadi",
-    "internalName": "fenadi",
-    "name": "Fenadi",
-    "version": "0.1",
-    "hidden": false,
-    "author": "Akilis81",
-    "lastUpdated": "2026-12-20T21:05:37Z",
-    "stars": 1,
-    "minGameVersion": "154.1",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
-  },
-  {
     "repo": "rt334/utility-pack",
     "internalName": "utility-pack",
     "name": "更多实用功能",
@@ -8188,6 +8160,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
+  },
+  {
+    "repo": "zeefoe/simple-chat-translator",
+    "internalName": "simple-chat-translator",
+    "name": "Simple Chat Translator",
+    "version": "1.0",
+    "hidden": true,
+    "author": "Zeefoe",
+    "lastUpdated": "2026-12-22T01:10:18Z",
+    "stars": 1,
+    "minGameVersion": "154.2",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A chat translator that just works.\nTranslates the chat using google translate without any setup and configuration.\n\nThe target language should be automatically set by what language you have your game in."
+  },
+  {
+    "repo": "akilis81x/fenadi",
+    "internalName": "fenadi",
+    "name": "Fenadi",
+    "version": "0.1",
+    "hidden": false,
+    "author": "Akilis81",
+    "lastUpdated": "2026-12-22T03:08:35Z",
+    "stars": 1,
+    "minGameVersion": "154.1",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
