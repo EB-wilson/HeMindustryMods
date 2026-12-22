@@ -35,7 +35,7 @@
     "hidden": false,
     "author": "Catser",
     "lastUpdated": "2026-12-13T15:04:09Z",
-    "stars": 283,
+    "stars": 284,
     "minGameVersion": "156.2",
     "hasScripts": false,
     "hasJava": false,
@@ -426,7 +426,7 @@
     "version": "0.51",
     "hidden": false,
     "author": "DeerCarbonate",
-    "lastUpdated": "2026-12-21T17:27:52Z",
+    "lastUpdated": "2026-12-22T13:23:55Z",
     "stars": 62,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -686,6 +686,20 @@
     "description": "testbuild.A advance library of mod, contains so many tools and method, please see the usage doc on github.\n\n一个高级的mod开发前置库，提供了很多有用的工具和方法，用法内容请参见github使用文档。"
   },
   {
+    "repo": "fat-bird-owner/gier-revitalized",
+    "internalName": "gr",
+    "name": "Gier: Revitalized",
+    "version": "v5 - Gier",
+    "hidden": false,
+    "author": "Fat Bird's Owner - Dev\n\n[grey]Other contributors: []\n- Lu69159 (Space)\n- Watodoto (wato)\n- anupamme (Anupam Mediratta)\n- 黒板消し (kokubankesei)\n",
+    "lastUpdated": "2026-12-20T08:26:28Z",
+    "stars": 41,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "\nMakes gier a playable planet.\n\nGiving it procedural endless maps that refresh\ndaily. plus a secondary challange planet.\n\n[accent]IOS Compatible\n\n[grey]More info in the repository's ReadMe.\n\nDownload from the latest commits\notherwise refer to the newest release if\nthe current commit is bugged\n[]\n\nReport bugs on the repo or discord server\nand has partial chinese support\n\n[accent]Starring is greatly appreciated[]\n[grey](Our current goal is 40 stars)[]\n"
+  },
+  {
     "repo": "coaldeficit/moredefences",
     "internalName": "md3",
     "name": "MoreDefences",
@@ -698,20 +712,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "A mod made by [grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[] that overhauls the campaign, significantly modifying [#7457ce]Serpulo[]'s campaign and adding a new planet, [blue]Fieros[].\n\nAmidst the features in this mod are:\n[grey]-[] [accent]18[] New [accent]Turrets[] to defend with\n[grey]-[] [accent]21[] New [accent]Units[] to attack with\n[grey]-[] [accent]16[] New campaign [accent]Sectors[] to play on, including [accent]2 Remakes[] of vanilla sectors\n[grey]-[] [accent]Post-Surge Alloy-tier[] content for Serpulo\n[grey]-[] [accent]12[] New Miscellaneous blocks to mess around with on Serpulo\n\n[#e38a88]⚠ This mod moves Serpulo sectors around without moving their saves, backup your game data in [ SETTINGS > GAME DATA ] before enabling/disabling this mod to prevent campaign corruption if you have any campaign saves. ⚠[]\n\n[grey]Discord: https://discord.gg/9YHA3q8HHq[]"
-  },
-  {
-    "repo": "fat-bird-owner/gier-revitalized",
-    "internalName": "gr",
-    "name": "Gier: Revitalized",
-    "version": "v5 - Gier",
-    "hidden": false,
-    "author": "Fat Bird's Owner - Dev\n\n[grey]Other contributors: []\n- Lu69159 (Space)\n- Watodoto (wato)\n- anupamme (Anupam Mediratta)\n- 黒板消し (kokubankesei)\n",
-    "lastUpdated": "2026-12-20T08:26:28Z",
-    "stars": 40,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "\nMakes gier a playable planet.\n\nGiving it procedural endless maps that refresh\ndaily. plus a secondary challange planet.\n\n[accent]IOS Compatible\n\n[grey]More info in the repository's ReadMe.\n\nDownload from the latest commits\notherwise refer to the newest release if\nthe current commit is bugged\n[]\n\nReport bugs on the repo or discord server\nand has partial chinese support\n\n[accent]Starring is greatly appreciated[]\n[grey](Our current goal is 40 stars)[]\n"
   },
   {
     "repo": "sublemon-team/subvoyage",
@@ -997,10 +997,10 @@
     "repo": "huanxefh/project-reindustrialization",
     "internalName": "projreind",
     "name": "Project Reindustrialization",
-    "version": "101.5",
+    "version": "101.6",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-19T09:24:30Z",
+    "lastUpdated": "2026-12-22T06:12:32Z",
     "stars": 27,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -1708,20 +1708,6 @@
     "description": "A mindustry mod which allow customize player's unit via using existing contents."
   },
   {
-    "repo": "huanxefh/lovecraftian-library-java",
-    "internalName": "lovec",
-    "name": "Lovecraftian Library",
-    "version": "101.5",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-19T12:05:14Z",
-    "stars": 13,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
-    "hasJava": true,
-    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
-  },
-  {
     "repo": "sputnuc/deepsea",
     "internalName": "deepsea",
     "name": "Project: Deep Sea",
@@ -1734,6 +1720,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "The mod is about underwater campaign and more. \n[#4b457a]You're going TOO DEEP to come back[white] \n\nSpecial thanks to: \n [#ef75ff]Cirrusisakey (c4anide) - for many things[white] \n [#ffb969]AnDashik - some help[white] \n [#ff3d61]Skifor - some sounds[white] \n [#d488db]Scp Solverion - music[white]"
+  },
+  {
+    "repo": "huanxefh/lovecraftian-library-java",
+    "internalName": "lovec",
+    "name": "Lovecraftian Library",
+    "version": "101.6",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-22T06:10:53Z",
+    "stars": 13,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": true,
+    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
   },
   {
     "repo": "bloody-ocean/bloodyvisual",
@@ -2005,10 +2005,10 @@
     "repo": "huanxefh/lovecraftian-laboratory",
     "internalName": "loveclab",
     "name": "Lovecraftian Laboratory",
-    "version": "101.5",
+    "version": "101.6",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-19T09:23:58Z",
+    "lastUpdated": "2026-12-22T06:11:39Z",
     "stars": 11,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -2022,7 +2022,7 @@
     "version": "0.4.1",
     "hidden": false,
     "author": "Slashkig, IAmRustee, VoidThreader",
-    "lastUpdated": "2026-12-22T04:34:01Z",
+    "lastUpdated": "2026-12-22T09:14:36Z",
     "stars": 11,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -3096,11 +3096,11 @@
   {
     "repo": "newxaky/neowex",
     "internalName": "newex",
-    "name": "NeoWex v1.0.39 T",
-    "version": "v1.0.39",
+    "name": "NeoWex v1.0.41 T",
+    "version": "v1.0.41",
     "hidden": false,
     "author": "XakyW56",
-    "lastUpdated": "2026-12-15T10:55:19Z",
+    "lastUpdated": "2026-12-22T10:01:10Z",
     "stars": 6,
     "minGameVersion": "157",
     "hasScripts": false,
@@ -3402,20 +3402,6 @@
     "description": "[#ff3030]// SIGNAL LOG //[]\n\n[#9b9b9b]Origin:[] [#ff0000]UNDETERMINED[]\n[#9b9b9b]Source:[] [#ff3030]UNKNOWN[]\n[#9b9b9b]Classification:[] [#ff8a24]UNIDENTIFIED[]\n\n[#e0e0e0]Something has appeared beyond the known territories of Erekir.[]\n\n[#ff8a24]New sectors have been discovered.[]\n[#00d9ff]Unfamiliar environments have been recorded.[]\n[#00d9ff]Unknown anomalies have been detected.[]\n\n[#e0e0e0]Explore the forgotten regions of [#ff8a24]Erekir[],\nuncover the secrets hidden within its uncharted sectors,\nand follow the signal to discover what lies beyond the known frontier.[]\n\n[#ff8a24]NEW TECHNOLOGIES DETECTED[]\n\n[#00d9ff]• New blocks[]\n[#00d9ff]• New turrets[]\n[#00d9ff]• New resources and technologies[]\n[#00d9ff]• New sectors to explore[]\n[#00d9ff]• New units to create[]\n\n[#ff3030]WARNING:[]\n[#cfcfcf]The source remains unidentified.[]\n[#cfcfcf]The signal is still active.[]\n\n[#777777]Proceed with caution.[]\n\n\n[#8a8a8a]Languages:[] [#00d9ff]English[], [#ff8a24]Russian[]"
   },
   {
-    "repo": "redeagle0705/shinny-dustry",
-    "internalName": "mshaders",
-    "name": "Mindustry Shaders",
-    "version": "0.2.10",
-    "hidden": true,
-    "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-20T13:00:36Z",
-    "stars": 5,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8."
-  },
-  {
     "repo": "ion7274/minduntm",
     "internalName": "ntm",
     "name": "NTM - Nuclear tech mod",
@@ -3428,6 +3414,20 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Hbm's NTM (by Bobcat) in mindustry!\nMinecraft, Satisfactory, Rust, Day R and other...\n\nOnly decorative blocks.\n\nDisable linear filtering in settings!"
+  },
+  {
+    "repo": "redeagle0705/shinny-dustry",
+    "internalName": "mshaders",
+    "name": "Mindustry Shaders",
+    "version": "0.2.10",
+    "hidden": true,
+    "author": "REDEagle0705, Claude",
+    "lastUpdated": "2026-12-22T07:48:26Z",
+    "stars": 5,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8."
   },
   {
     "repo": "koctz34/canvases",
@@ -3920,20 +3920,6 @@
     "description": "Resprites some of serpulo sprites available on vanilla mindustry, work in progress."
   },
   {
-    "repo": "justsharga/modar-sharga",
-    "internalName": "mod-ar",
-    "name": "Ark of Rebirth",
-    "version": "1.0",
-    "hidden": false,
-    "author": "sharga",
-    "lastUpdated": "2026-11-15T03:53:42Z",
-    "stars": 4,
-    "minGameVersion": "146",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
-  },
-  {
     "repo": "ls-hdu/multi-crafter-lib",
     "internalName": "multi-crafter-lib",
     "name": "MultiCrafter 库",
@@ -4102,13 +4088,27 @@
     "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\nDark V（贴图）\n"
   },
   {
+    "repo": "justsharga/modar-sharga",
+    "internalName": "mod-ar",
+    "name": "Ark of Rebirth",
+    "version": "1.0",
+    "hidden": false,
+    "author": "sharga",
+    "lastUpdated": "2026-12-22T12:10:18Z",
+    "stars": 4,
+    "minGameVersion": "146",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
+  },
+  {
     "repo": "oleksiy1409liut/oleksiysstuff",
     "internalName": "oleksiyresprites",
     "name": "oleksiy's stuff",
     "version": "0.22",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-21T20:20:54Z",
+    "lastUpdated": "2026-12-22T13:32:51Z",
     "stars": 4,
     "minGameVersion": "154",
     "hasScripts": true,
@@ -8022,6 +8022,20 @@
     "description": "Menambahkan item ruby beserta senjata hingga tembok baru juga menambahkan ore baru,termasuk uranium dan EMAS!! serta beberapa senjata unik dan mekanika yang menantang dan COIN GUN?!! hamburkan emas kalian."
   },
   {
+    "repo": "yjysy2004/hemodui",
+    "internalName": "hemodui",
+    "name": "Helium ModUI",
+    "version": "1.1.72",
+    "hidden": true,
+    "author": "原作者:EBwilson\n  移植者:云卷云舒意",
+    "lastUpdated": "2026-12-16T05:04:39Z",
+    "stars": 1,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Helium ModUI：独立的模组管理器，浏览、搜索、安装、覆盖更新与本地收藏夹。\n原作者：EBwilson；移植者：云卷云舒意。\n只依赖像素工厂自身的 Arc 与 Mindustry 引擎，不反射游戏私有字段。\n其他模组可通过 He.setModsDialogEnabled(...) 控制界面接管，详见 jar 内 API.md。"
+  },
+  {
     "repo": "tommywhale28/beam-up",
     "internalName": "beam-up",
     "name": "Beam Up",
@@ -8176,13 +8190,27 @@
     "description": "A chat translator that just works.\nTranslates the chat using google translate without any setup and configuration.\n\nThe target language should be automatically set by what language you have your game in."
   },
   {
+    "repo": "mindustrynew/hightech-pack-mindustry",
+    "internalName": "hightech-pack",
+    "name": "Hightech-Paket",
+    "version": "3.5",
+    "hidden": false,
+    "author": "Q",
+    "lastUpdated": "2026-12-22T11:29:42Z",
+    "stars": 1,
+    "minGameVersion": "146",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Eigener Planet xTec mit Ferrox-Erzadern und dem Sektor Quantenphysik. Neuaufbau in Arbeit."
+  },
+  {
     "repo": "akilis81x/fenadi",
     "internalName": "fenadi",
     "name": "Fenadi",
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2026-12-22T03:08:35Z",
+    "lastUpdated": "2026-12-22T12:37:18Z",
     "stars": 1,
     "minGameVersion": "154.1",
     "hasScripts": false,
@@ -9800,20 +9828,6 @@
     "description": "Adds new unit, blocks, weapons, and new core made based on upgraded tiers vannila contents. some code was taken from upgraded tiers to get me into the code. contact me on github. best thing mod will add is core that stores 30k resourse and gives 34k energy storage and all of the new materials you'll find out about yourself. upgraded tiers files will be added since it's the important mod\r\n\r\nCREDITS TO:\r\nupgraded tiers for whole mod\r\nproject unity for core design like an eye core in trailer\r\nand few other mods that gave me ideas"
   },
   {
-    "repo": "yjysy2004/hemodui",
-    "internalName": "hemodui",
-    "name": "Helium ModUI",
-    "version": "1.1.72",
-    "hidden": true,
-    "author": "原作者:EBwilson\n  移植者:云卷云舒意",
-    "lastUpdated": "2026-12-16T05:04:39Z",
-    "stars": 0,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Helium ModUI：独立的模组管理器，浏览、搜索、安装、覆盖更新与本地收藏夹。\n原作者：EBwilson；移植者：云卷云舒意。\n只依赖像素工厂自身的 Arc 与 Mindustry 引擎，不反射游戏私有字段。\n其他模组可通过 He.setModsDialogEnabled(...) 控制界面接管，详见 jar 内 API.md。"
-  },
-  {
     "repo": "makotakoshi/mindustry-first-person",
     "internalName": "first-person",
     "name": "First Person",
@@ -10038,20 +10052,6 @@
     "description": "A Mindustry mod that adds a new turret, resource, wall, and smelter."
   },
   {
-    "repo": "yan-cat/mod-hot-reload",
-    "internalName": "mod-hot-reload",
-    "name": "Mod Hot Reload",
-    "version": "0.1.3",
-    "hidden": true,
-    "author": "DeepSeek x yancat",
-    "lastUpdated": "2026-12-21T10:52:21Z",
-    "stars": 0,
-    "minGameVersion": "160.7",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "实验性 Mod，不保证全部功能或版本可用。代码由 DeepSeek 编写，思路来自 yancat。在模组菜单或本地单人游戏的暂停菜单里一键重新加载全部 Mod，并自动恢复当前地图状态。"
-  },
-  {
     "repo": "darkjeanne/mindagent",
     "internalName": "mindagent",
     "name": "MindAgent",
@@ -10106,5 +10106,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Dvizhyha - the movement."
+  },
+  {
+    "repo": "yan-cat/mod-hot-reload",
+    "internalName": "mod-hot-reload",
+    "name": "Mod Hot Reload",
+    "version": "0.1.4",
+    "hidden": true,
+    "author": "DeepSeek x yancat",
+    "lastUpdated": "2026-12-22T06:45:54Z",
+    "stars": 0,
+    "minGameVersion": "160.7",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "实验性 Mod，不保证全部功能或版本可用。代码由 DeepSeek 编写，思路来自 yancat。在模组菜单或本地单人游戏的暂停菜单里一键重新加载全部 Mod，并自动恢复当前地图状态。"
   }
 ]
