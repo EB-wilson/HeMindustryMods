@@ -706,7 +706,7 @@
     "version": "3.2.10",
     "hidden": false,
     "author": "[grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[]",
-    "lastUpdated": "2026-12-22T19:50:30Z",
+    "lastUpdated": "2026-12-23T04:29:05Z",
     "stars": 41,
     "minGameVersion": "159.7",
     "hasScripts": true,
@@ -2022,7 +2022,7 @@
     "version": "0.4.1",
     "hidden": false,
     "author": "Slashkig, IAmRustee, VoidThreader",
-    "lastUpdated": "2026-12-22T09:14:36Z",
+    "lastUpdated": "2026-12-23T04:30:13Z",
     "stars": 11,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -4108,7 +4108,7 @@
     "version": "0.22",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-22T19:37:40Z",
+    "lastUpdated": "2026-12-23T08:32:51Z",
     "stars": 4,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -4926,6 +4926,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
+  },
+  {
+    "repo": "mzhze/infinity-mod",
+    "internalName": "infinity-mod",
+    "name": "Infinity Mod",
+    "version": "0.96.1_beta",
+    "hidden": false,
+    "author": "Zero",
+    "lastUpdated": "2026-12-20T11:18:29Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "RU: Этот мод добавляет бесконечное количество новых заводов, турелей, юнитов и функций, которых вы ещё нигде не видели.\n\nENG: This mod adds an endless stream of new factories, turrets, units and features you've never seen before."
   },
   {
     "repo": "penguip/a-mindustry-mod",
@@ -6130,20 +6144,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Red Alert 2 battlefield announcer with the original Sophia (Zofia) voice: waves, base alerts, rally and core-threat detection, manual control marking, unit/building loss reports with callout names, production and high-value target alerts, command-mode unit watch, plus a right-side event feed. 红警2索菲亚语音战场播报:波次/基地警报、敌方集结与核心威胁、单控标点、带具体类别的损失与生产播报、指挥模式单位监控、右侧事件卡片。"
-  },
-  {
-    "repo": "mzhze/infinity-mod",
-    "internalName": "infinity-mod",
-    "name": "Infinity Mod",
-    "version": "0.96.1_beta",
-    "hidden": false,
-    "author": "Zero",
-    "lastUpdated": "2026-12-20T11:18:29Z",
-    "stars": 2,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "RU: Этот мод добавляет бесконечное количество новых заводов, турелей, юнитов и функций, которых вы ещё нигде не видели.\n\nENG: This mod adds an endless stream of new factories, turrets, units and features you've never seen before."
   },
   {
     "repo": "anstar263/galaxy",
