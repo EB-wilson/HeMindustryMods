@@ -49,7 +49,7 @@
     "hidden": false,
     "author": "guiY",
     "lastUpdated": "2026-08-10T09:26:52Z",
-    "stars": 278,
+    "stars": 279,
     "minGameVersion": "155",
     "hasScripts": false,
     "hasJava": true,
@@ -706,7 +706,7 @@
     "version": "3.2.10",
     "hidden": false,
     "author": "[grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[]",
-    "lastUpdated": "2026-12-23T04:29:05Z",
+    "lastUpdated": "2026-12-23T22:30:55Z",
     "stars": 41,
     "minGameVersion": "159.7",
     "hasScripts": true,
@@ -720,7 +720,7 @@
     "version": "0.6.2-beta",
     "hidden": false,
     "author": "Skoow, IriDark",
-    "lastUpdated": "2026-12-21T12:12:40Z",
+    "lastUpdated": "2026-12-23T17:06:35Z",
     "stars": 40,
     "minGameVersion": "147",
     "hasScripts": false,
@@ -4108,7 +4108,7 @@
     "version": "0.22",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-23T17:01:23Z",
+    "lastUpdated": "2026-12-23T20:54:04Z",
     "stars": 4,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -4962,7 +4962,7 @@
     "version": "1.5",
     "hidden": false,
     "author": "LogicNest",
-    "lastUpdated": "2026-12-22T19:49:23Z",
+    "lastUpdated": "2026-12-23T22:27:35Z",
     "stars": 3,
     "minGameVersion": "160.8",
     "hasScripts": false,
@@ -6146,20 +6146,6 @@
     "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
   },
   {
-    "repo": "kjeraganderr/endless-wars",
-    "internalName": "endless wars",
-    "name": "Endless Wars",
-    "version": "0.9.05",
-    "hidden": false,
-    "author": "Gander",
-    "lastUpdated": "2026-12-21T17:16:29Z",
-    "stars": 2,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
-  },
-  {
     "repo": "hiboy16/biomes",
     "internalName": "biomes",
     "name": "Biomes",
@@ -6186,6 +6172,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
+  },
+  {
+    "repo": "kjeraganderr/endless-wars",
+    "internalName": "endless wars",
+    "name": "Endless Wars",
+    "version": "0.9.05",
+    "hidden": false,
+    "author": "Gander",
+    "lastUpdated": "2026-12-23T22:33:01Z",
+    "stars": 2,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -8106,20 +8106,6 @@
     "description": "A basic SLF4J implementation for Mindustry."
   },
   {
-    "repo": "oleksiy1409liut/multiblock-v8",
-    "internalName": "multiblock",
-    "name": "Multiblock",
-    "version": "1.4",
-    "hidden": false,
-    "author": "olek",
-    "lastUpdated": "2026-12-20T08:37:40Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Adds rotatable blocks of any shape and WIDTHxHEIGHT: drills, crafters, turrets, pumps, generators and more. Library for JSON and Java mods. Works with Pollution and MultiCrafter."
-  },
-  {
     "repo": "rt334/utility-pack",
     "internalName": "utility-pack",
     "name": "更多实用功能",
@@ -8216,6 +8202,34 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n27/92 (10/75 maps complete)[]\n\n[#808080]Map credits:\nolek - Rampart\nComi - Scarps"
+  },
+  {
+    "repo": "lexilexa7/dvizhyha",
+    "internalName": "dvizhyha",
+    "name": "Dvizhyha",
+    "version": "1.2.0",
+    "hidden": true,
+    "author": "LexiLexa7",
+    "lastUpdated": "2026-12-23T19:24:52Z",
+    "stars": 1,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Dvizhyha - the movement."
+  },
+  {
+    "repo": "oleksiy1409liut/multiblock-v8",
+    "internalName": "multiblock",
+    "name": "Multiblock",
+    "version": "1.5",
+    "hidden": false,
+    "author": "olek",
+    "lastUpdated": "2026-12-23T21:15:37Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds rotatable blocks of any shape and WIDTHxHEIGHT: drills, crafters, turrets, pumps, generators and more. Library for JSON and Java mods. Works with Pollution and MultiCrafter."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10080,34 +10094,6 @@
     "description": "Installs Wülfs Client, a modified Mindustry build with player and modder tools, into your game, or runs it straight from the mod (phones, or PC if you pick it). The PC install backs up your game first and can put vanilla back at any time."
   },
   {
-    "repo": "lexilexa7/dvizhyha",
-    "internalName": "dvizhyha",
-    "name": "Dvizhyha",
-    "version": "1.2.0",
-    "hidden": true,
-    "author": "LexiLexa7",
-    "lastUpdated": "2026-12-21T19:19:01Z",
-    "stars": 0,
-    "minGameVersion": "160.3",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Dvizhyha - the movement."
-  },
-  {
-    "repo": "yan-cat/mod-hot-reload",
-    "internalName": "mod-hot-reload",
-    "name": "Mod Hot Reload",
-    "version": "0.1.4",
-    "hidden": true,
-    "author": "DeepSeek x yancat",
-    "lastUpdated": "2026-12-22T06:45:54Z",
-    "stars": 0,
-    "minGameVersion": "160.7",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "实验性 Mod，不保证全部功能或版本可用。代码由 DeepSeek 编写，思路来自 yancat。在模组菜单或本地单人游戏的暂停菜单里一键重新加载全部 Mod，并自动恢复当前地图状态。"
-  },
-  {
     "repo": "coolvovanchik/sahed-drones",
     "internalName": "more-drones",
     "name": "More Drones",
@@ -10120,5 +10106,33 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds plastic, batteries, warheads, a rotatable kamikaze drone launcher and an automatic cargo drone line for Serpulo, with an on-screen joystick for the drone on phones. Fully AI-generated: balance pass is done, development continues."
+  },
+  {
+    "repo": "yan-cat/mod-hot-reload",
+    "internalName": "mod-hot-reload",
+    "name": "Mod Hot Reload",
+    "version": "0.1.5",
+    "hidden": true,
+    "author": "DeepSeek x yancat",
+    "lastUpdated": "2026-12-23T17:22:03Z",
+    "stars": 0,
+    "minGameVersion": "160.7",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "实验性 Mod，不保证全部功能或版本可用。代码由 DeepSeek 编写，思路来自 yancat。在模组菜单或本地单人游戏的暂停菜单里一键重新加载全部 Mod，并自动恢复当前地图状态。"
+  },
+  {
+    "repo": "slainecat/violas-assistant",
+    "internalName": "violas-assistant",
+    "name": "Viola's Assistant",
+    "version": "0.7.0",
+    "hidden": true,
+    "author": "Eleveslaine",
+    "lastUpdated": "2026-12-23T21:34:48Z",
+    "stars": 0,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "失序制作的辅助模组。\n所有地图都能SL · 支持自定义原版战役地图游玩\n采集和工厂产量统计 · 蓝图分组与产量预估\n资源流场 · 超速与治疗范围 · 炮塔射程与建造预警\n建造时淡化遮挡 · 搜索行星区块 · 窗口截图与复制\n支持中英文 · 兼容mdtX · 仅限桌面端\n\nA helper mod by Eleveslaine.\nSave and reload on any map. Play vanilla campaign sectors as custom games.\nTrack mining and production, group schematics and preview output.\nSee resource flows, boost and healing coverage, turret ranges and build warnings.\nFade clutter while building, find sectors and copy window screenshots.\nChinese and English UI. Compatible with MindustryX. Desktop only."
   }
 ]
