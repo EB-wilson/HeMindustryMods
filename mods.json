@@ -706,7 +706,7 @@
     "version": "3.2.10",
     "hidden": false,
     "author": "[grey]CD[], [#FC8E6C]meowkitty[] and [#ff0059]7rodo[]",
-    "lastUpdated": "2026-12-23T22:30:55Z",
+    "lastUpdated": "2026-12-24T04:48:20Z",
     "stars": 41,
     "minGameVersion": "159.7",
     "hasScripts": true,
@@ -980,20 +980,6 @@
     "description": "Adds some new additional classes to help hjson modders. \nNote: this a library. Not playable mod."
   },
   {
-    "repo": "apszoldat/mindustrymappingutilities",
-    "internalName": "mapping-utilities",
-    "name": " Mapping Utilities ",
-    "version": "1.9",
-    "hidden": true,
-    "author": "ApsZoldat",
-    "lastUpdated": "2026-10-12T05:28:27Z",
-    "stars": 27,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "[#fed570] The[] [#feba93]Map[] [#fea0b6]Edi[][#ff85d9]tor[] [#ff6afc]mod []\n\n[#fff580] Improves Editor convenience and possibilities[]\n\nMaps created with this mod are [#89ff7a]fully compatible with vanilla []\n\n\n[#fff580] Features:[]\n\n[#efa8ff]- Revealed Hidden Features  -[]\nAbility to draw cliffs, use extra 250 teams, hidden map rules and planet backgrounds\n\n[#efa8ff]- Improved Dialogs  -[]\nBetter banned content dialogs (that's it rn)\n\n[#efa8ff]- Limit Bypasses  -[]\nMap sizes from 1 up to 2147483647\n\n\n[#ff8e82]⚠ In case of some other mods incompatibilities, feel free to open an issue on GitHub []"
-  },
-  {
     "repo": "huanxefh/project-reindustrialization",
     "internalName": "projreind",
     "name": "Project Reindustrialization",
@@ -1048,6 +1034,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "[00ffbf]Project viscott is a mindustry mod that adds a \nnew Planet to the campaign, [f8ff78]Vercilus, and gives the player a new and unique gameplay experience \n\nThis mod is still in development. \n Expect it to have some slight balancing issues"
+  },
+  {
+    "repo": "apszoldat/mindustrymappingutilities",
+    "internalName": "mapping-utilities",
+    "name": " Mapping Utilities ",
+    "version": "1.9",
+    "hidden": true,
+    "author": "ApsZoldat",
+    "lastUpdated": "2026-10-12T05:28:27Z",
+    "stars": 26,
+    "minGameVersion": "158",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "[#fed570] The[] [#feba93]Map[] [#fea0b6]Edi[][#ff85d9]tor[] [#ff6afc]mod []\n\n[#fff580] Improves Editor convenience and possibilities[]\n\nMaps created with this mod are [#89ff7a]fully compatible with vanilla []\n\n\n[#fff580] Features:[]\n\n[#efa8ff]- Revealed Hidden Features  -[]\nAbility to draw cliffs, use extra 250 teams, hidden map rules and planet backgrounds\n\n[#efa8ff]- Improved Dialogs  -[]\nBetter banned content dialogs (that's it rn)\n\n[#efa8ff]- Limit Bypasses  -[]\nMap sizes from 1 up to 2147483647\n\n\n[#ff8e82]⚠ In case of some other mods incompatibilities, feel free to open an issue on GitHub []"
   },
   {
     "repo": "jojofr1/multicrafter",
@@ -1778,6 +1778,20 @@
     "description": "A Java Mindustry mod that adds a new campaign on the planet Xilion. Currently still in pre-alpha"
   },
   {
+    "repo": "oscaremoran/beyondserpulo-mod",
+    "internalName": "xorinal",
+    "name": "Beyond Serpulo",
+    "version": "1.6",
+    "hidden": false,
+    "author": "Oscar Moran",
+    "lastUpdated": "2026-05-22T22:59:46Z",
+    "stars": 12,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Beyond Serpulo expands the Mindustry universe with new planets — Xorinal (organic spore world), Tetra (frost moon), and Vantres (blackened volcanic moon of Erekir). Currently v1.6. Firmly Beta. Try it and if you like it please star on github! Contact me at oscaremoran20@gmail.com. \nUPDATES:\nLICHEN UPDATE (v1.2)\nFLAMEWAR UPDATE (v1.3)\nTETRA UPDATE (v1.4)\nQOL UPDATE (v1.5)\nPILOTS UPDATE (v1.6) \n\nPlease star if you like the mod! Our goal right now is 10 stars. If we get there, I'll add more campaign features!"
+  },
+  {
     "repo": "racti2037/real-military-techic-mod",
     "internalName": "military-techic-mod",
     "name": "Military Technic Mod",
@@ -1930,20 +1944,6 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "THE SECOND INSTALLMENT to the lore of the crux\n\n A mod that adds a new planet and it focuses on combat.\n\nA planet called shards was located far away from the sun\nyour sent mission was to destroy this planet but you went to investigate the new planet but soon to discover this planet had been destroyed but what lives on this planet and why...\n\nShards: a strange mystic planet filled with snow and unnamed matter across its surface but deeper down the more crystal stone will be. beware that the surface is covered in slow pace purple like winds. \n\nkjol: a surging cold moon was the last history before the D##N#7# incident.\n\nMake sure to reinstall regular or your progression will be error\n\nEvents coming: [\n-waste land mode\n-rework units effects and descriptions\n-sector balances\n-halloween event soon!\n-christmas event soon \n-secret mode?\n]\nVengeance will happen"
-  },
-  {
-    "repo": "oscaremoran/beyondserpulo-mod",
-    "internalName": "xorinal",
-    "name": "Beyond Serpulo",
-    "version": "1.6",
-    "hidden": false,
-    "author": "Oscar Moran",
-    "lastUpdated": "2026-05-22T22:59:46Z",
-    "stars": 11,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Beyond Serpulo expands the Mindustry universe with new planets — Xorinal (organic spore world), Tetra (frost moon), and Vantres (blackened volcanic moon of Erekir). Currently v1.6. Firmly Beta. Try it and if you like it please star on github! Contact me at oscaremoran20@gmail.com. \nUPDATES:\nLICHEN UPDATE (v1.2)\nFLAMEWAR UPDATE (v1.3)\nTETRA UPDATE (v1.4)\nQOL UPDATE (v1.5)\nPILOTS UPDATE (v1.6) \n\nPlease star if you like the mod! Our goal right now is 10 stars. If we get there, I'll add more campaign features!"
   },
   {
     "repo": "thegodshand777/extra-editor",
@@ -4948,7 +4948,7 @@
     "version": "0.7",
     "hidden": false,
     "author": "DNAlly/penguip\nSound wave sprite from Asthosus\nRho shoot SFX from Napelus\nMelee tree shoot SFX from Exoprosopa",
-    "lastUpdated": "2026-12-22T00:45:27Z",
+    "lastUpdated": "2026-12-23T23:11:28Z",
     "stars": 3,
     "minGameVersion": "159",
     "hasScripts": true,
@@ -4962,12 +4962,26 @@
     "version": "1.5",
     "hidden": false,
     "author": "LogicNest",
-    "lastUpdated": "2026-12-23T22:27:35Z",
+    "lastUpdated": "2026-12-24T00:27:50Z",
     "stars": 3,
     "minGameVersion": "160.8",
     "hasScripts": false,
     "hasJava": false,
     "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
+  },
+  {
+    "repo": "kjeraganderr/endless-wars",
+    "internalName": "endless wars",
+    "name": "Endless Wars",
+    "version": "0.9.05",
+    "hidden": false,
+    "author": "Gander",
+    "lastUpdated": "2026-12-24T03:35:42Z",
+    "stars": 3,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6160,6 +6174,20 @@
     "description": "Sectors, Planets, And biomes will be added here"
   },
   {
+    "repo": "skyeboxuwu/erekir-092",
+    "internalName": "erekir092",
+    "name": "Erekir-092",
+    "version": "0.2",
+    "hidden": true,
+    "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
+    "lastUpdated": "2026-12-23T14:10:04Z",
+    "stars": 2,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n27/92 (10/75 maps complete)[]\n\n[#808080]Map credits:\nolek - Rampart\nComi - Scarps"
+  },
+  {
     "repo": "anstar263/galaxy",
     "internalName": "galaxy",
     "name": "星系Galaxy",
@@ -6174,18 +6202,18 @@
     "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
   },
   {
-    "repo": "kjeraganderr/endless-wars",
-    "internalName": "endless wars",
-    "name": "Endless Wars",
-    "version": "0.9.05",
+    "repo": "akilis81x/fenadi",
+    "internalName": "fenadi",
+    "name": "Fenadi",
+    "version": "0.1",
     "hidden": false,
-    "author": "Gander",
-    "lastUpdated": "2026-12-23T22:33:01Z",
+    "author": "Akilis81",
+    "lastUpdated": "2026-12-24T02:12:35Z",
     "stars": 2,
-    "minGameVersion": "159",
-    "hasScripts": true,
+    "minGameVersion": "154.1",
+    "hasScripts": false,
     "hasJava": false,
-    "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
+    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -8176,34 +8204,6 @@
     "description": "Eigener Planet xTec mit Ferrox-Erzadern und dem Sektor Quantenphysik. Neuaufbau in Arbeit."
   },
   {
-    "repo": "akilis81x/fenadi",
-    "internalName": "fenadi",
-    "name": "Fenadi",
-    "version": "0.1",
-    "hidden": false,
-    "author": "Akilis81",
-    "lastUpdated": "2026-12-23T13:10:56Z",
-    "stars": 1,
-    "minGameVersion": "154.1",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
-  },
-  {
-    "repo": "skyeboxuwu/erekir-092",
-    "internalName": "erekir092",
-    "name": "Erekir-092",
-    "version": "0.2",
-    "hidden": true,
-    "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
-    "lastUpdated": "2026-12-23T14:10:04Z",
-    "stars": 1,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n27/92 (10/75 maps complete)[]\n\n[#808080]Map credits:\nolek - Rampart\nComi - Scarps"
-  },
-  {
     "repo": "lexilexa7/dvizhyha",
     "internalName": "dvizhyha",
     "name": "Dvizhyha",
@@ -10134,5 +10134,33 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "失序制作的辅助模组。\n所有地图都能SL · 支持自定义原版战役地图游玩\n采集和工厂产量统计 · 蓝图分组与产量预估\n资源流场 · 超速与治疗范围 · 炮塔射程与建造预警\n建造时淡化遮挡 · 搜索行星区块 · 窗口截图与复制\n支持中英文 · 兼容mdtX · 仅限桌面端\n\nA helper mod by Eleveslaine.\nSave and reload on any map. Play vanilla campaign sectors as custom games.\nTrack mining and production, group schematics and preview output.\nSee resource flows, boost and healing coverage, turret ranges and build warnings.\nFade clutter while building, find sectors and copy window screenshots.\nChinese and English UI. Compatible with MindustryX. Desktop only."
+  },
+  {
+    "repo": "sadnexz/dimension",
+    "internalName": "dimension-view",
+    "name": "Dimension",
+    "version": "beta 1.0",
+    "hidden": true,
+    "author": "SadNix",
+    "lastUpdated": "2026-12-24T02:41:08Z",
+    "stars": 0,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "3D visualizer of 2D space"
+  },
+  {
+    "repo": "acharcheus/dieselgeddon",
+    "internalName": "dieselgeddon",
+    "name": "Dieselgeddon",
+    "version": "0",
+    "hidden": false,
+    "author": "AchArcheus",
+    "lastUpdated": "2026-12-24T03:49:53Z",
+    "stars": 0,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Newbie tries to make a mod"
   }
 ]
