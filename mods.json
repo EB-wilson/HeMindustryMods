@@ -245,7 +245,7 @@
     "hidden": false,
     "author": "Alon",
     "lastUpdated": "2026-09-15T10:10:25Z",
-    "stars": 106,
+    "stars": 105,
     "minGameVersion": "158.1",
     "hasScripts": false,
     "hasJava": true,
@@ -300,7 +300,7 @@
     "version": "30.6",
     "hidden": false,
     "author": "MEEP of Faith (And a bunch of contributors. Load the game with Meepscillaneous Concepts enabled to view them!)",
-    "lastUpdated": "2026-06-22T23:13:09Z",
+    "lastUpdated": "2026-12-25T01:02:41Z",
     "stars": 92,
     "minGameVersion": "158.1",
     "hasScripts": false,
@@ -1064,6 +1064,20 @@
     "description": "A library for mods that allows you to create factories with [yellow]multiple recipes[] in a single block.\n\n[lightgray]Official port and rewrite of the original library [gray]MutliCrafterLib[].[]\n\n[red]⚠[] Does [red]NOT[] add any content on its own, but is [gold]required[] for mods that want to use the library."
   },
   {
+    "repo": "determination-wind/logicsugar",
+    "internalName": "logicsugar",
+    "name": "Logic Sugar",
+    "version": "6.5.0",
+    "hidden": true,
+    "author": "DeterMination-Wind",
+    "lastUpdated": "2026-12-25T04:32:35Z",
+    "stars": 26,
+    "minGameVersion": "160.1",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog."
+  },
+  {
     "repo": "arktcode/dynamic-shadows",
     "internalName": "dynamic-shadows",
     "name": "Dynamic Shadows",
@@ -1076,20 +1090,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Standalone high-fidelity dynamic shadow system\nThe first Shadow [#fed17b]Shaders [white]for Mindustry.\n\n[crimson]!NOTE: [white]These can be quite large [gray](not recommended for low-end devices).."
-  },
-  {
-    "repo": "determination-wind/logicsugar",
-    "internalName": "logicsugar",
-    "name": "Logic Sugar",
-    "version": "6.4.11",
-    "hidden": true,
-    "author": "DeterMination-Wind",
-    "lastUpdated": "2026-12-24T12:40:23Z",
-    "stars": 25,
-    "minGameVersion": "160.1",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog."
   },
   {
     "repo": "sunkenmelody/rospule",
@@ -3422,7 +3422,7 @@
     "version": "0.2.10",
     "hidden": true,
     "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-24T17:32:20Z",
+    "lastUpdated": "2026-12-25T02:20:13Z",
     "stars": 5,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -4074,20 +4074,6 @@
     "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\nDark V（贴图）\n"
   },
   {
-    "repo": "justsharga/modar-sharga",
-    "internalName": "mod-ar",
-    "name": "Ark of Rebirth",
-    "version": "1.0",
-    "hidden": false,
-    "author": "sharga",
-    "lastUpdated": "2026-12-22T12:10:18Z",
-    "stars": 4,
-    "minGameVersion": "146",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
-  },
-  {
     "repo": "oleksiy1409liut/periodic-overhaul",
     "internalName": "periodic",
     "name": "[P]eri[O]di[C] [O]verh[Au]l",
@@ -4114,6 +4100,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\norganic farm may return in pollution library: mobile fix.\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.\nhow to play gerra: its suggested to use a pc or you might envounter file corruption, otherwise you dont need to research anything else. (useless info rn i deleted pollution related code)\nhow to play zemla: beat all of serpulo and maybe mechara too, its an optional planet that is good for its exotic resources.\nhow to use multiblock library on mobile: download multicrafter lib with it, if it forces you to download pollution library, download it and disable it after you got multiblock lib working."
+  },
+  {
+    "repo": "justsharga/modar-sharga",
+    "internalName": "mod-ar",
+    "name": "Ark of Rebirth",
+    "version": "1.0",
+    "hidden": false,
+    "author": "sharga",
+    "lastUpdated": "2026-12-25T04:00:18Z",
+    "stars": 4,
+    "minGameVersion": "146",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -6188,20 +6188,6 @@
     "description": "Timing-only mod for Mindustry speedruns. Shows RTA and IGT on screen and controls LiveSplit automatically. Does not change gameplay."
   },
   {
-    "repo": "anstar263/galaxy",
-    "internalName": "galaxy",
-    "name": "星系Galaxy",
-    "version": "2.1.16",
-    "hidden": false,
-    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "lastUpdated": "2026-12-24T16:04:57Z",
-    "stars": 2,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
-  },
-  {
     "repo": "akilis81x/fenadi",
     "internalName": "fenadi",
     "name": "Fenadi",
@@ -6214,6 +6200,20 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
+  },
+  {
+    "repo": "anstar263/galaxy",
+    "internalName": "galaxy",
+    "name": "星系Galaxy",
+    "version": "2.1.16",
+    "hidden": false,
+    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
+    "lastUpdated": "2026-12-25T03:53:09Z",
+    "stars": 2,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -8120,20 +8120,6 @@
     "description": "Hides your cursor from cheaters, now it will appear to always be on your unit, unless you try to shoot."
   },
   {
-    "repo": "xpdustry/slf4md",
-    "internalName": "slf4md",
-    "name": "SLF4MD",
-    "version": "1.3.0",
-    "hidden": true,
-    "author": "xpdustry",
-    "lastUpdated": "2026-12-19T22:01:32Z",
-    "stars": 1,
-    "minGameVersion": "157",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A basic SLF4J implementation for Mindustry."
-  },
-  {
     "repo": "palle00/block-search",
     "internalName": "block-search",
     "name": "Block Search",
@@ -8218,20 +8204,6 @@
     "description": "实用功能合集：方块搜索（在方块选择菜单添加搜索栏，跨分类搜索所有合法方块，支持拼音）与多人暂停（允许其他玩家请求暂停/解除暂停，支持管理员与自定义白名单模式）。"
   },
   {
-    "repo": "october-maker/tri-mod",
-    "internalName": "triangle",
-    "name": "triangle-mod",
-    "version": "0.2.2.1",
-    "hidden": false,
-    "author": "October",
-    "lastUpdated": "2026-12-21T15:53:40Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
-  },
-  {
     "repo": "zeefoe/simple-chat-translator",
     "internalName": "simple-chat-translator",
     "name": "Simple Chat Translator",
@@ -8274,6 +8246,20 @@
     "description": "Adds rotatable blocks of any shape and WIDTHxHEIGHT: drills, crafters, turrets, pumps, generators and more. Library for JSON and Java mods. Works with Pollution and MultiCrafter."
   },
   {
+    "repo": "sadnexz/dimension",
+    "internalName": "dimension-view",
+    "name": "Dimension",
+    "version": "beta 1.0",
+    "hidden": true,
+    "author": "SadNix",
+    "lastUpdated": "2026-12-24T09:32:27Z",
+    "stars": 1,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "3D visualizer of 2D space"
+  },
+  {
     "repo": "determination-wind/mlogcopilot",
     "internalName": "mlogcopilot",
     "name": "Mlog Copilot",
@@ -8300,6 +8286,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Dvizhyha - the movement."
+  },
+  {
+    "repo": "xpdustry/slf4md",
+    "internalName": "slf4md",
+    "name": "SLF4MD",
+    "version": "1.3.0",
+    "hidden": true,
+    "author": "xpdustry",
+    "lastUpdated": "2026-12-25T02:58:35Z",
+    "stars": 1,
+    "minGameVersion": "157",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A basic SLF4J implementation for Mindustry."
+  },
+  {
+    "repo": "october-maker/tri-mod",
+    "internalName": "triangle",
+    "name": "triangle-mod",
+    "version": "0.2.2.1",
+    "hidden": false,
+    "author": "October",
+    "lastUpdated": "2026-12-25T04:15:12Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10122,34 +10136,6 @@
     "description": "Suivi des ressources dans le temps (graphiques, flux exacts, prévisions, objectifs, alertes) et dashboard de gestion (énergie, industries, défense). Plus de 15 ressources, industries, bâtiments, unités alliées et ennemis pour Serpulo, et une IA ennemie qui vise vos points faibles, attaque en escouades et s'adapte à vos défenses."
   },
   {
-    "repo": "sadnexz/dimension",
-    "internalName": "dimension-view",
-    "name": "Dimension",
-    "version": "beta 1.0",
-    "hidden": true,
-    "author": "SadNix",
-    "lastUpdated": "2026-12-24T09:32:27Z",
-    "stars": 0,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "3D visualizer of 2D space"
-  },
-  {
-    "repo": "jonathandacube/themindustrialrevolution",
-    "internalName": "mindustrial-revolution",
-    "name": "The Mindustrial Revolution",
-    "version": "1.1.0",
-    "hidden": false,
-    "author": "JonathanDaCube",
-    "lastUpdated": "2026-12-24T14:55:38Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "The Mindustrial Revolution: Helios star system with custom terrain generators, Cryo team, Core: Hydrogen, vaultRange, Fluid Unloader, new ores & alloys, Fuel Mixer, octagonal 7x7 Payload Launch/Landing Pads, Aero logistics, cornerless Hexa turret, unified hitbox-block, Magnetic/Attractor blocks, and Spiked Wall."
-  },
-  {
     "repo": "ggllfr/reverie",
     "internalName": "reverie",
     "name": "Reverie",
@@ -10164,13 +10150,27 @@
     "description": "Will you bear witness to my dreams?"
   },
   {
+    "repo": "jonathandacube/themindustrialrevolution",
+    "internalName": "mindustrial-revolution",
+    "name": "The Mindustrial Revolution",
+    "version": "1.1.0",
+    "hidden": false,
+    "author": "JonathanDaCube",
+    "lastUpdated": "2026-12-25T03:22:25Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "The Mindustrial Revolution: Helios star system with custom terrain generators, Cryo team, Core: Hydrogen, vaultRange, Fluid Unloader, new ores & alloys, Fuel Mixer, octagonal 7x7 Payload Launch/Landing Pads, Aero logistics, cornerless Hexa turret, unified hitbox-block, Magnetic/Attractor blocks, and Spiked Wall."
+  },
+  {
     "repo": "acharcheus/dieselgeddon",
     "internalName": "dieselgeddon",
     "name": "Dieselgeddon",
     "version": "0",
     "hidden": false,
     "author": "AchArcheus",
-    "lastUpdated": "2026-12-24T18:24:33Z",
+    "lastUpdated": "2026-12-25T04:49:53Z",
     "stars": 0,
     "minGameVersion": "160.3",
     "hasScripts": false,
