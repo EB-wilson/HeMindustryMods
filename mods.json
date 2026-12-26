@@ -300,7 +300,7 @@
     "version": "30.6",
     "hidden": false,
     "author": "MEEP of Faith (And a bunch of contributors. Load the game with Meepscillaneous Concepts enabled to view them!)",
-    "lastUpdated": "2026-12-25T01:02:41Z",
+    "lastUpdated": "2026-12-26T03:40:12Z",
     "stars": 92,
     "minGameVersion": "158.1",
     "hasScripts": false,
@@ -497,7 +497,7 @@
     "hidden": false,
     "author": "火星人076 & 128_OTEML",
     "lastUpdated": "2026-12-25T11:30:31Z",
-    "stars": 55,
+    "stars": 56,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
@@ -2268,6 +2268,20 @@
     "description": "Для работы на сервере нужен плагин: https://github.com/MindustryInside/JSEval\nи админ"
   },
   {
+    "repo": "sublemon-team/fonticonslib",
+    "internalName": "font-icon-lib",
+    "name": "FICO Lib (Font Icons)",
+    "version": "1.5",
+    "hidden": true,
+    "author": "Sublemon Team",
+    "lastUpdated": "2026-02-07T07:11:24Z",
+    "stars": 9,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A library for adding icons to game font."
+  },
+  {
     "repo": "silinveredno/newhorizonmod-schematics",
     "internalName": "nh-scheme-pack",
     "name": "New Horizon schematics pack",
@@ -2434,20 +2448,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Randomly generate a planet and its sectors.\nIt's a mixtech mod, I myself don't like the idea of \"Oh, you can only use these things here, and you can only use those things there, bruh, bruh, bruh!\", so I make one myself, if you don't like mixtech and think it's \"unbalanced\" and \"boring\", then please go away, much appreciated!"
-  },
-  {
-    "repo": "sublemon-team/fonticonslib",
-    "internalName": "font-icon-lib",
-    "name": "FICO Lib (Font Icons)",
-    "version": "1.5",
-    "hidden": true,
-    "author": "Sublemon Team",
-    "lastUpdated": "2026-02-07T07:11:24Z",
-    "stars": 8,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A library for adding icons to game font."
   },
   {
     "repo": "lefalcon352/frozen-farlands-resprite",
@@ -3408,7 +3408,7 @@
     "version": "0.2.11",
     "hidden": true,
     "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-25T11:55:38Z",
+    "lastUpdated": "2026-12-25T23:47:26Z",
     "stars": 5,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -4914,20 +4914,6 @@
     "description": "RU: Этот мод добавляет бесконечное количество новых заводов, турелей, юнитов и функций, которых вы ещё нигде не видели.\n\nENG: This mod adds an endless stream of new factories, turrets, units and features you've never seen before."
   },
   {
-    "repo": "kjeraganderr/endless-wars",
-    "internalName": "endless wars",
-    "name": "Endless Wars",
-    "version": "0.9.05",
-    "hidden": false,
-    "author": "Gander",
-    "lastUpdated": "2026-12-24T16:29:07Z",
-    "stars": 3,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
-  },
-  {
     "repo": "idupe/delivarica-mod",
     "internalName": "delivarica-mod",
     "name": "Delivarica",
@@ -4942,20 +4928,6 @@
     "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
   },
   {
-    "repo": "penguip/a-mindustry-mod",
-    "internalName": "beepdustry",
-    "name": "BEEPDUSTRY",
-    "version": "0.7",
-    "hidden": false,
-    "author": "DNAlly/penguip\nSound wave sprite from Asthosus\nRho shoot SFX from Napelus\nMelee tree shoot SFX from Exoprosopa",
-    "lastUpdated": "2026-12-25T21:16:40Z",
-    "stars": 3,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
-  },
-  {
     "repo": "logicswarm/xeoionlogicnest",
     "internalName": "axeo-mod",
     "name": "Axeon; Planet Mod",
@@ -4968,6 +4940,34 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
+  },
+  {
+    "repo": "kjeraganderr/endless-wars",
+    "internalName": "endless wars",
+    "name": "Endless Wars",
+    "version": "0.9.05",
+    "hidden": false,
+    "author": "Gander",
+    "lastUpdated": "2026-12-26T02:05:41Z",
+    "stars": 3,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A newly revived mod by my part to execute some very new plans. Made by the same guy who fumbled tantros mod so bad!? YES!!!"
+  },
+  {
+    "repo": "penguip/a-mindustry-mod",
+    "internalName": "beepdustry",
+    "name": "BEEPDUSTRY",
+    "version": "0.7",
+    "hidden": false,
+    "author": "DNAlly/penguip\nSound wave sprite from Asthosus\nRho shoot SFX from Napelus\nMelee tree shoot SFX from Exoprosopa",
+    "lastUpdated": "2026-12-26T02:38:19Z",
+    "stars": 3,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -7309,17 +7309,17 @@
   },
   {
     "repo": "saranekoth/creative-crimes",
-    "internalName": "pvp-helper",
-    "name": "PvP Helper",
-    "version": "0.2.0",
-    "hidden": true,
-    "author": "pproton",
+    "internalName": "creative-crimes",
+    "name": "Creative Crimes",
+    "version": "3.0",
+    "hidden": false,
+    "author": "SaraNekoTH",
     "lastUpdated": "2026-08-07T07:36:18Z",
     "stars": 1,
-    "minGameVersion": "160.3",
+    "minGameVersion": "146",
     "hasScripts": false,
-    "hasJava": true,
-    "description": "A client-side training aid for Mindustry PvP. Helps you learn to read the match, manage your economy and army, and make better decisions under pressure. Works on vanilla servers: it adds no content and only changes what you see."
+    "hasJava": false,
+    "description": "Take Sandbox with you wherever you go. Place Infinite Item Sources, Liquid Sources, and Power Sources on any map or game mode—no Sandbox mode required. Perfect for testing, creative builds, or completely abandoning the idea of resource management.\n\nWhat could possibly go wrong?\nNo..? Okay this is legal then :)\n\n⚠ Warning: using this mod may cause you to lose the intended game experience due to having access to unlimited resources."
   },
   {
     "repo": "saranekoth/naval-arsenal",
@@ -8308,7 +8308,7 @@
     "version": "0.2.2.1",
     "hidden": false,
     "author": "October",
-    "lastUpdated": "2026-12-25T15:04:56Z",
+    "lastUpdated": "2026-12-26T03:43:19Z",
     "stars": 1,
     "minGameVersion": "154",
     "hasScripts": false,
@@ -9926,20 +9926,6 @@
     "description": "Tap the lock key (default L) to lock on to an enemy unit or building and focus fire. Commands selected units via the vanilla network command path. / 按锁定键（默认 L）锁定敌方单位或建筑并集火，选中的指挥单位通过原版网络命令路径集火。"
   },
   {
-    "repo": "mzdsrn/bizarre-things",
-    "internalName": "bizarre-things",
-    "name": "Bizarre Things",
-    "version": "1.0",
-    "hidden": false,
-    "author": "mzdsrn",
-    "lastUpdated": "2026-12-18T12:53:23Z",
-    "stars": 0,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Adds something bizarre to game."
-  },
-  {
     "repo": "keainie77/mindustry-filter-rejoin",
     "internalName": "filter-rejoin",
     "name": "Chat Filter & Rejoin 聊天过滤 & 自动重连",
@@ -9966,6 +9952,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A compact HUD grid with named presets, one-click chat commands and timed switches."
+  },
+  {
+    "repo": "pproton96/pvp-helper",
+    "internalName": "pvp-helper",
+    "name": "PvP Helper",
+    "version": "0.2.0",
+    "hidden": true,
+    "author": "pproton",
+    "lastUpdated": "2026-12-19T09:56:19Z",
+    "stars": 0,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A client-side training aid for Mindustry PvP. Helps you learn to read the match, manage your economy and army, and make better decisions under pressure. Works on vanilla servers: it adds no content and only changes what you see."
   },
   {
     "repo": "watodoto/chat-plus-plus",
@@ -10190,5 +10190,19 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Nothing built lasts forever.\nBut chaos and emptiness doesn't last forever either.\n    Restore peace to [#5c6f68]Ion.[]\n    Restore the [#886fd6]Apex Korra.[]\n        Fend off the [#eab678]Sartrov.[]\n        Fend off the [#5d69c4]Overgrowth.[]\n        Fend off the [#f15454]Tyra.[]\n\nA simple mod that adds a new campaign by getting the most out of HJSON.\nWe aim to have SOLELY unique content, and any overlaping names will have their own unique properties.\nThe basic idea is that there are 4 teams, which each have their set of unique content, and you only play as ONE of them!\n\nInspired by:\nAquarion\n  Asthosus\n    [orange]Echo[] [#5aaabd]Fleet[]\n      [#ea9ad6]Meld[]\n\nCOMPLETED CONTENT:\n1 Campaign Sector, 0 Optional Sectors\n2 Items, 2 Fluids\n3 Korra Cores, 0 Sartrov Cores, 0 Overgrowth Cores, 0 Tyra Cores\nLevel 1 Distribution, Level 1 Fluid Distribution, Level 1 Power Distribution\n1 Ground Drill, 1 Wall Drill, 1 Vent Drill\n0 Factories\n1 Power Producer\n0 Walls, 1 Repair Field\n1 Turret\n0 Units, 1 Core Unit\n3 Biomes, 2 Ores\n3 Research Logs"
+  },
+  {
+    "repo": "mzdsrn/bizarre-things",
+    "internalName": "bizarre-things",
+    "name": "Bizarre Things",
+    "version": "1.0",
+    "hidden": false,
+    "author": "mzdsrn",
+    "lastUpdated": "2026-12-26T04:42:57Z",
+    "stars": 0,
+    "minGameVersion": "158",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds something bizarre to game."
   }
 ]
