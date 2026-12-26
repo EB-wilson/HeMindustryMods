@@ -4088,32 +4088,32 @@
     "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
   },
   {
-    "repo": "logicswarm/xeoionlogicnest",
-    "internalName": "axeo-mod",
-    "name": "Axeon; Planet Mod",
-    "version": "1.6",
-    "hidden": false,
-    "author": "LogicNest",
-    "lastUpdated": "2026-12-26T15:36:04Z",
-    "stars": 4,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
-  },
-  {
     "repo": "oleksiy1409liut/oleksiysstuff",
     "internalName": "oleksiyresprites",
     "name": "Oleksiy's Stuff",
     "version": "0.22",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-26T17:25:49Z",
+    "lastUpdated": "2026-12-26T21:09:28Z",
     "stars": 4,
     "minGameVersion": "160",
     "hasScripts": true,
     "hasJava": false,
     "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\norganic farm may return in pollution library: mobile fix.\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.\nhow to play gerra: its suggested to use a pc or you might envounter file corruption, otherwise you dont need to research anything else. (useless info rn i deleted pollution related code)\nhow to play zemla: beat all of serpulo and maybe mechara too, its an optional planet that is good for its exotic resources.\nhow to use multiblock library on mobile: download multicrafter lib with it, if it forces you to download pollution library, download it and disable it after you got multiblock lib working."
+  },
+  {
+    "repo": "logicswarm/xeoionlogicnest",
+    "internalName": "axeo-mod",
+    "name": "Axeon; Planet Mod",
+    "version": "1.6",
+    "hidden": false,
+    "author": "LogicNest",
+    "lastUpdated": "2026-12-26T22:27:08Z",
+    "stars": 4,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4718,20 +4718,6 @@
     "description": "A custom port of Scheme Size for newer Mindustry builds.\n\nStarted as a schematic size increase, now a set of QoL and admin tools: bigger schematics, building helpers, renderer options, AI, keybinds, CLaJ, and an advanced console.\n\nClient & server:\nSame jar works as a normal client mod and on a dedicated server. On a vanilla server (without this mod) you still get client QoL. If the server also has the jar, admin tools like fill, items, units, teleport and rules sync over the network - even when you are not the local host. Those actions require admin.\n\nRequires Mindustry v160+. One jar for desktop and mobile (v160+). Vanilla recommended.\n\nOriginal mod by xzxADIxzx. Port by Mithra. The original author is not involved in this port.\n\n\n - Schematic size 512\n - Building & renderer tools\n - Admin tools (optional server sync)\n - AI support\n - CLaJ, keybinds, updater\n - Advanced console & rule setter"
   },
   {
-    "repo": "dark-matter-yt/mobile-tools",
-    "internalName": "mobile-tools",
-    "name": "Mobile Tools",
-    "version": "3.2.2",
-    "hidden": true,
-    "author": "Dark_Matter",
-    "lastUpdated": "2026-11-26T14:43:56Z",
-    "stars": 3,
-    "minGameVersion": "146",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Quick bar + tabbed menu: help builders, build planner, auto mine, auto Heal, speed boost, anti-grief with rebuild, overlays, and user detection."
-  },
-  {
     "repo": "xpdustry/kotlin-runtime",
     "internalName": "kotlin-runtime",
     "name": "KotlinRuntime",
@@ -4956,13 +4942,27 @@
     "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
   },
   {
+    "repo": "dark-matter-yt/mobile-tools",
+    "internalName": "mobile-tools",
+    "name": "Mobile Tools",
+    "version": "3.2.2",
+    "hidden": true,
+    "author": "Dark_Matter",
+    "lastUpdated": "2026-12-26T18:44:36Z",
+    "stars": 3,
+    "minGameVersion": "146",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Quick bar + tabbed menu: help builders, build planner, auto mine, auto Heal, speed boost, anti-grief with rebuild, overlays, and user detection."
+  },
+  {
     "repo": "kjeraganderr/endless-wars",
     "internalName": "endless wars",
     "name": "Endless Wars",
     "version": "0.9.05",
     "hidden": false,
     "author": "Gander",
-    "lastUpdated": "2026-12-26T18:23:24Z",
+    "lastUpdated": "2026-12-26T21:51:56Z",
     "stars": 3,
     "minGameVersion": "159",
     "hasScripts": true,
@@ -6208,7 +6208,7 @@
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2026-12-26T17:58:35Z",
+    "lastUpdated": "2026-12-26T23:15:06Z",
     "stars": 2,
     "minGameVersion": "154.1",
     "hasScripts": false,
@@ -8291,15 +8291,29 @@
     "repo": "fifenya/azari",
     "internalName": "azari",
     "name": "Azari",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "hidden": false,
     "author": "Fifenya",
-    "lastUpdated": "2026-12-26T18:20:59Z",
+    "lastUpdated": "2026-12-26T18:49:06Z",
     "stars": 1,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
     "description": "Самообучающийся компаньон: смотрит, как вы играете, и учится помогать. A companion that learns from how you play."
+  },
+  {
+    "repo": "goldencubist/goldensunitrework",
+    "internalName": "unit-rework",
+    "name": "Golden's Unit Rework",
+    "version": "1.1.0",
+    "hidden": false,
+    "author": "GoldenDev12",
+    "lastUpdated": "2026-12-26T19:55:15Z",
+    "stars": 1,
+    "minGameVersion": "160.7",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A rework of units I think are overpowered or underpowered"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10080,6 +10094,20 @@
     "description": "Will you bear witness to my dreams?"
   },
   {
+    "repo": "lexilexa7/evernight",
+    "internalName": "dvizhyha",
+    "name": "Dvizhyha",
+    "version": "1.2.0",
+    "hidden": true,
+    "author": "LexiLexa7",
+    "lastUpdated": "2026-12-24T22:43:22Z",
+    "stars": 0,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Dvizhyha - the movement."
+  },
+  {
     "repo": "acharcheus/dieselgeddon",
     "internalName": "dieselgeddon",
     "name": "Dieselgeddon",
@@ -10218,5 +10246,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds a power sensor block that displays grid stats on HUD."
+  },
+  {
+    "repo": "typedev/mindustry-siege",
+    "internalName": "siege",
+    "name": "Siege Game Mode",
+    "version": "1.0.0",
+    "hidden": true,
+    "author": "typedev",
+    "lastUpdated": "2026-12-26T21:45:46Z",
+    "stars": 0,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A new kind of map. You get some time to build, then enemies keep appearing one by one at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now."
   }
 ]
