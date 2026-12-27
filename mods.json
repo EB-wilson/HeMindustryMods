@@ -202,7 +202,7 @@
     "version": "4.5.1",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2026-12-27T00:37:24Z",
+    "lastUpdated": "2026-12-27T19:46:35Z",
     "stars": 136,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -370,7 +370,7 @@
     "version": "1.1 beta build-2.2",
     "hidden": false,
     "author": "Team Oct",
-    "lastUpdated": "2026-12-27T16:05:03Z",
+    "lastUpdated": "2026-12-27T19:25:01Z",
     "stars": 68,
     "minGameVersion": "145",
     "hasScripts": false,
@@ -980,6 +980,20 @@
     "description": "Adds some new additional classes to help hjson modders. \nNote: this a library. Not playable mod."
   },
   {
+    "repo": "apszoldat/mindustrymappingutilities",
+    "internalName": "mapping-utilities",
+    "name": " Mapping Utilities ",
+    "version": "1.9",
+    "hidden": true,
+    "author": "ApsZoldat",
+    "lastUpdated": "2026-10-12T05:28:27Z",
+    "stars": 27,
+    "minGameVersion": "158",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "[#fed570] The[] [#feba93]Map[] [#fea0b6]Edi[][#ff85d9]tor[] [#ff6afc]mod []\n\n[#fff580] Improves Editor convenience and possibilities[]\n\nMaps created with this mod are [#89ff7a]fully compatible with vanilla []\n\n\n[#fff580] Features:[]\n\n[#efa8ff]- Revealed Hidden Features  -[]\nAbility to draw cliffs, use extra 250 teams, hidden map rules and planet backgrounds\n\n[#efa8ff]- Improved Dialogs  -[]\nBetter banned content dialogs (that's it rn)\n\n[#efa8ff]- Limit Bypasses  -[]\nMap sizes from 1 up to 2147483647\n\n\n[#ff8e82]⚠ In case of some other mods incompatibilities, feel free to open an issue on GitHub []"
+  },
+  {
     "repo": "huanxefh/project-reindustrialization",
     "internalName": "projreind",
     "name": "Project Reindustrialization",
@@ -1034,20 +1048,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "[00ffbf]Project viscott is a mindustry mod that adds a \nnew Planet to the campaign, [f8ff78]Vercilus, and gives the player a new and unique gameplay experience \n\nThis mod is still in development. \n Expect it to have some slight balancing issues"
-  },
-  {
-    "repo": "apszoldat/mindustrymappingutilities",
-    "internalName": "mapping-utilities",
-    "name": " Mapping Utilities ",
-    "version": "1.9",
-    "hidden": true,
-    "author": "ApsZoldat",
-    "lastUpdated": "2026-10-12T05:28:27Z",
-    "stars": 26,
-    "minGameVersion": "158",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "[#fed570] The[] [#feba93]Map[] [#fea0b6]Edi[][#ff85d9]tor[] [#ff6afc]mod []\n\n[#fff580] Improves Editor convenience and possibilities[]\n\nMaps created with this mod are [#89ff7a]fully compatible with vanilla []\n\n\n[#fff580] Features:[]\n\n[#efa8ff]- Revealed Hidden Features  -[]\nAbility to draw cliffs, use extra 250 teams, hidden map rules and planet backgrounds\n\n[#efa8ff]- Improved Dialogs  -[]\nBetter banned content dialogs (that's it rn)\n\n[#efa8ff]- Limit Bypasses  -[]\nMap sizes from 1 up to 2147483647\n\n\n[#ff8e82]⚠ In case of some other mods incompatibilities, feel free to open an issue on GitHub []"
   },
   {
     "repo": "jojofr1/multicrafter",
@@ -3114,7 +3114,7 @@
     "version": "0.22",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-27T14:57:58Z",
+    "lastUpdated": "2026-12-27T20:21:00Z",
     "stars": 6,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -4150,7 +4150,7 @@
     "version": "1.6",
     "hidden": false,
     "author": "LogicNest",
-    "lastUpdated": "2026-12-27T16:49:47Z",
+    "lastUpdated": "2026-12-27T19:41:43Z",
     "stars": 4,
     "minGameVersion": "160.8",
     "hasScripts": false,
@@ -4956,20 +4956,6 @@
     "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
   },
   {
-    "repo": "idupe/delivarica-mod",
-    "internalName": "delivarica-mod",
-    "name": "Delivarica",
-    "version": "v0.1",
-    "hidden": false,
-    "author": "[#e06c4f]Remind[][#fed570]Team[] [#808080][]",
-    "lastUpdated": "2026-12-24T17:00:06Z",
-    "stars": 3,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
-  },
-  {
     "repo": "dark-matter-yt/mobile-tools",
     "internalName": "mobile-tools",
     "name": "Mobile Tools",
@@ -4996,6 +4982,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
+  },
+  {
+    "repo": "idupe/delivarica-mod",
+    "internalName": "delivarica-mod",
+    "name": "Delivarica",
+    "version": "v0.1",
+    "hidden": false,
+    "author": "[#e06c4f]Remind[][#fed570]Team[] [#808080][]",
+    "lastUpdated": "2026-12-27T23:22:05Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6208,7 +6208,7 @@
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2026-12-27T18:40:04Z",
+    "lastUpdated": "2026-12-27T23:04:49Z",
     "stars": 2,
     "minGameVersion": "154.1",
     "hasScripts": false,
@@ -8288,6 +8288,34 @@
     "description": "The Mindustrial Revolution: Helios star system with custom terrain generators, Cryo team, Core: Hydrogen, vaultRange, Fluid Unloader, new ores & alloys, Fuel Mixer, octagonal 7x7 Payload Launch/Landing Pads, Aero logistics, cornerless Hexa turret, unified hitbox-block, Magnetic/Attractor blocks, and Spiked Wall."
   },
   {
+    "repo": "vlad-rgh/con-ffmpeg-library",
+    "internalName": "con-ffmpeg-library",
+    "name": "CON — FFmpeg Library",
+    "version": "0.1.0",
+    "hidden": true,
+    "author": "con",
+    "lastUpdated": "2026-12-27T11:11:43Z",
+    "stars": 1,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Optional MP4 decoder for Creator of Masterpieces 0.5.0+ on Windows x64. Restart Mindustry after import. Only needed for MP4 without system FFmpeg.\nДля видео в CON на Windows x64. После установки перезапусти игру."
+  },
+  {
+    "repo": "vlad-rgh/creatorofmasterpieces",
+    "internalName": "creator-of-masterpieces",
+    "name": "CON — Creator of Masterpieces",
+    "version": "0.5.0",
+    "hidden": true,
+    "author": "con",
+    "lastUpdated": "2026-12-27T11:22:20Z",
+    "stars": 1,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Turn a picture or animation into a Mindustry schematic.\n\n1. Open Create a Masterpiece from the main menu or Schematics.\n2. Choose a PNG, JPEG, GIF or MP4 file.\n3. Start with Balanced, Large Logic Display and Fit to one screen.\n4. Click Create schematic, check the preview and click Save.\n5. On a map, press T, build the entire schematic and unpause.\n\nMP4 requires CON FFmpeg Library (Windows x64) or system FFmpeg. On Windows, put ffmpeg.exe in C:/ffmpeg/ or add its folder to PATH. Import up to 10 seconds without sound. Pictures, GIFs and saved schematics work without FFmpeg."
+  },
+  {
     "repo": "october-maker/tri-mod",
     "internalName": "triangle",
     "name": "triangle-mod",
@@ -8342,6 +8370,20 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Nothing built lasts forever.\nBut chaos and emptiness doesn't last forever either.\n    Restore peace to [#5c6f68]Ion.[]\n    Restore the [#886fd6]Apex Korra.[]\n        Fend off the [#eab678]Sartrov.[]\n        Fend off the [#5d69c4]Overgrowth.[]\n        Fend off the [#f15454]Tyra.[]\n\nA simple mod that adds a new campaign by getting the most out of HJSON.\nWe aim to have SOLELY unique content, and any overlaping names will have their own unique properties.\nThe basic idea is that there are 4 teams, which each have their set of unique content, and you only play as ONE of them!\n\nInspired by:\nAquarion\n  Asthosus\n    [orange]Echo[] [#5aaabd]Fleet[]\n      [#ea9ad6]Meld[]\n\nCOMPLETED CONTENT:\n1 Campaign Sector, 0 Optional Sectors\n2 Items, 2 Fluids\n3 Korra Cores, 0 Sartrov Cores, 0 Overgrowth Cores, 0 Tyra Cores\nLevel 1 Distribution, Level 1 Fluid Distribution, Level 1 Power Distribution\n1 Ground Drill, 1 Wall Drill, 1 Vent Drill\n0 Factories\n1 Power Producer\n0 Walls, 1 Repair Field\n1 Turret\n0 Units, 1 Core Unit\n3 Biomes, 2 Ores\n3 Research Logs"
+  },
+  {
+    "repo": "alexban01/depthustry",
+    "internalName": "depthustry",
+    "name": "Depthustry",
+    "version": "0.1.0",
+    "hidden": true,
+    "author": "ofetios",
+    "lastUpdated": "2026-12-27T18:21:46Z",
+    "stars": 1,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10248,34 +10290,6 @@
     "description": "A new kind of map. You get some time to build, then enemies keep appearing one by one at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now."
   },
   {
-    "repo": "vlad-rgh/con-ffmpeg-library",
-    "internalName": "con-ffmpeg-library",
-    "name": "CON — FFmpeg Library",
-    "version": "0.1.0",
-    "hidden": true,
-    "author": "con",
-    "lastUpdated": "2026-12-27T11:11:43Z",
-    "stars": 0,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Optional MP4 decoder for Creator of Masterpieces 0.5.0+ on Windows x64. Restart Mindustry after import. Only needed for MP4 without system FFmpeg.\nДля видео в CON на Windows x64. После установки перезапусти игру."
-  },
-  {
-    "repo": "vlad-rgh/creatorofmasterpieces",
-    "internalName": "creator-of-masterpieces",
-    "name": "CON — Creator of Masterpieces",
-    "version": "0.5.0",
-    "hidden": true,
-    "author": "con",
-    "lastUpdated": "2026-12-27T11:22:20Z",
-    "stars": 0,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Turn a picture or animation into a Mindustry schematic.\n\n1. Open Create a Masterpiece from the main menu or Schematics.\n2. Choose a PNG, JPEG, GIF or MP4 file.\n3. Start with Balanced, Large Logic Display and Fit to one screen.\n4. Click Create schematic, check the preview and click Save.\n5. On a map, press T, build the entire schematic and unpause.\n\nMP4 requires CON FFmpeg Library (Windows x64) or system FFmpeg. On Windows, put ffmpeg.exe in C:/ffmpeg/ or add its folder to PATH. Import up to 10 seconds without sound. Pictures, GIFs and saved schematics work without FFmpeg."
-  },
-  {
     "repo": "mzdsrn/bizarre-things",
     "internalName": "bizarre-things",
     "name": "Bizarre Things",
@@ -10305,30 +10319,16 @@
   },
   {
     "repo": "lexilexa7/evernight",
-    "internalName": "dvizhyha",
-    "name": "Dvizhyha",
+    "internalName": "evernight",
+    "name": "Evernight",
     "version": "1.2.0",
     "hidden": true,
     "author": "LexiLexa7",
-    "lastUpdated": "2026-12-27T17:02:43Z",
+    "lastUpdated": "2026-12-27T20:58:11Z",
     "stars": 0,
     "minGameVersion": "160.3",
     "hasScripts": false,
     "hasJava": true,
-    "description": "Dvizhyha - the movement."
-  },
-  {
-    "repo": "alexban01/depthustry",
-    "internalName": "depthustry",
-    "name": "Depthustry",
-    "version": "0.1.0",
-    "hidden": true,
-    "author": "ofetios",
-    "lastUpdated": "2026-12-27T18:21:46Z",
-    "stars": 0,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers."
+    "description": "Evernight - the movement."
   }
 ]
