@@ -4990,7 +4990,7 @@
     "version": "v0.1",
     "hidden": false,
     "author": "[#e06c4f]Remind[][#fed570]Team[] [#808080][]",
-    "lastUpdated": "2026-12-27T23:22:05Z",
+    "lastUpdated": "2026-12-28T03:38:27Z",
     "stars": 3,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -8288,34 +8288,6 @@
     "description": "The Mindustrial Revolution: Helios star system with custom terrain generators, Cryo team, Core: Hydrogen, vaultRange, Fluid Unloader, new ores & alloys, Fuel Mixer, octagonal 7x7 Payload Launch/Landing Pads, Aero logistics, cornerless Hexa turret, unified hitbox-block, Magnetic/Attractor blocks, and Spiked Wall."
   },
   {
-    "repo": "vlad-rgh/con-ffmpeg-library",
-    "internalName": "con-ffmpeg-library",
-    "name": "CON — FFmpeg Library",
-    "version": "0.1.0",
-    "hidden": true,
-    "author": "con",
-    "lastUpdated": "2026-12-27T11:11:43Z",
-    "stars": 1,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Optional MP4 decoder for Creator of Masterpieces 0.5.0+ on Windows x64. Restart Mindustry after import. Only needed for MP4 without system FFmpeg.\nДля видео в CON на Windows x64. После установки перезапусти игру."
-  },
-  {
-    "repo": "vlad-rgh/creatorofmasterpieces",
-    "internalName": "creator-of-masterpieces",
-    "name": "CON — Creator of Masterpieces",
-    "version": "0.5.0",
-    "hidden": true,
-    "author": "con",
-    "lastUpdated": "2026-12-27T11:22:20Z",
-    "stars": 1,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Turn a picture or animation into a Mindustry schematic.\n\n1. Open Create a Masterpiece from the main menu or Schematics.\n2. Choose a PNG, JPEG, GIF or MP4 file.\n3. Start with Balanced, Large Logic Display and Fit to one screen.\n4. Click Create schematic, check the preview and click Save.\n5. On a map, press T, build the entire schematic and unpause.\n\nMP4 requires CON FFmpeg Library (Windows x64) or system FFmpeg. On Windows, put ffmpeg.exe in C:/ffmpeg/ or add its folder to PATH. Import up to 10 seconds without sound. Pictures, GIFs and saved schematics work without FFmpeg."
-  },
-  {
     "repo": "october-maker/tri-mod",
     "internalName": "triangle",
     "name": "triangle-mod",
@@ -8384,6 +8356,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers."
+  },
+  {
+    "repo": "vlad-rgh/creatorofmasterpieces",
+    "internalName": "creator-of-masterpieces",
+    "name": "CON — Creator of Masterpieces",
+    "version": "0.7.1",
+    "hidden": true,
+    "author": "con",
+    "lastUpdated": "2026-12-28T00:15:45Z",
+    "stars": 1,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Turn a picture or animation into a Mindustry schematic.\n\n1. Open Create a Masterpiece from the main menu or Schematics.\n2. Choose a PNG, JPEG, GIF or MP4 file.\n3. Start with Balanced, Large Logic Display and Fit to one screen.\n4. Click Create schematic, check the preview and click Save.\n5. On a map, press T, build the entire schematic and unpause.\n\nMP4 requires CON FFmpeg Library (Windows x64) or system FFmpeg. On Windows, put ffmpeg.exe in C:/ffmpeg/ or add its folder to PATH. Import up to 10 seconds without sound. Pictures, GIFs and saved schematics work without FFmpeg."
+  },
+  {
+    "repo": "vlad-rgh/con-ffmpeg-library",
+    "internalName": "con-ffmpeg-library",
+    "name": "CON — FFmpeg Library",
+    "version": "0.1.0",
+    "hidden": true,
+    "author": "con",
+    "lastUpdated": "2026-12-28T00:18:24Z",
+    "stars": 1,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Optional MP4 decoder for Creator of Masterpieces 0.5.0+ on Windows x64. Restart Mindustry after import. Only needed for MP4 without system FFmpeg.\nДля видео в CON на Windows x64. После установки перезапусти игру."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10276,20 +10276,6 @@
     "description": "Adds a power sensor block that displays grid stats on HUD."
   },
   {
-    "repo": "typedev/mindustry-siege",
-    "internalName": "siege",
-    "name": "Siege Game Mode",
-    "version": "1.0.0",
-    "hidden": true,
-    "author": "typedev",
-    "lastUpdated": "2026-12-26T21:45:46Z",
-    "stars": 0,
-    "minGameVersion": "160.3",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A new kind of map. You get some time to build, then enemies keep appearing one by one at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now."
-  },
-  {
     "repo": "mzdsrn/bizarre-things",
     "internalName": "bizarre-things",
     "name": "Bizarre Things",
@@ -10330,5 +10316,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Evernight - the movement."
+  },
+  {
+    "repo": "typedev/mindustry-siege",
+    "internalName": "siege",
+    "name": "Siege Game Mode",
+    "version": "1.1.0",
+    "hidden": true,
+    "author": "typedev",
+    "lastUpdated": "2026-12-28T00:54:15Z",
+    "stars": 0,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A new kind of map. You get some time to build, then enemies keep appearing one by one or in groups at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now."
   }
 ]
