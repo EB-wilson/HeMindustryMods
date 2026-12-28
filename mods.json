@@ -7,7 +7,7 @@
     "hidden": false,
     "author": "Yuria & Lao",
     "lastUpdated": "2026-12-27T11:49:22Z",
-    "stars": 659,
+    "stars": 660,
     "minGameVersion": "159.7",
     "hasScripts": false,
     "hasJava": true,
@@ -35,7 +35,7 @@
     "hidden": false,
     "author": "Catser",
     "lastUpdated": "2026-12-24T21:16:16Z",
-    "stars": 285,
+    "stars": 286,
     "minGameVersion": "156.2",
     "hasScripts": false,
     "hasJava": false,
@@ -370,7 +370,7 @@
     "version": "1.1 beta build-2.2",
     "hidden": false,
     "author": "Team Oct",
-    "lastUpdated": "2026-12-27T19:25:01Z",
+    "lastUpdated": "2026-12-28T15:28:34Z",
     "stars": 68,
     "minGameVersion": "145",
     "hasScripts": false,
@@ -476,20 +476,6 @@
     "description": "[#fadf87]A java mod by [white]ItsKirby69 [gray](thats me!)[#fadf87] which introduces a new [acid]planet[#fadf87], many expansive [acid]biomes[#fadf87], and a wide variety of [acid]plant life!\n\n[#fadf87]Please note that this mod is [red]UNFINISHED[#fadf87]! However, development is active with new updates expanding the mod!"
   },
   {
-    "repo": "martian238/vanilla-expansion-mod",
-    "internalName": "ve",
-    "name": "Vanilla Expansion (VE)",
-    "version": "2.1.3.5",
-    "hidden": false,
-    "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2026-12-27T04:38:54Z",
-    "stars": 56,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "[#90DBFF]原版扩展(VE)\n[#90DBFF]Vanilla Expansion\n\n[white]当前版本：[#FF835E]2.1.3.5 - 区块更新第五部分\n[white]Current version: [#FF835E]2.1.3.5 - Sector Update Part 5.\n\n[green]最新可玩区块：镜林潭、霜金河、暗岩哨站、瓜瓤平原\n[green]Newest playable sector: Mirror Swamp, Metallic Glacier, Slate Guardpost, Fruit Flats\n\n[white]当前开发阶段：第二章 - [#ff835e]玛瑞斯\n[white]Current development phase: Chapter 2 - [#ff835e]Maress\n\n[red]请及时跟进版本。\nThe newer the better.\n\n\n反馈请到QQ群：1036743313(7群)\nAlso discuss everything and report issues on Vanilla Expansion's Discord server!\n\n\n[white]增加了少量原版科技树扩展内容以及塞普罗战役、行星发射终端后的一系列新内容。\n\n\n[white]经过一段时间的战役，塞普罗上的敌军已遭受重创，然而这些敌方炮塔与单位只是按照简单逻辑行事的空壳，敌人的活跃部队早在反击开始之前就已通过行星际加速器抵达并驻扎在另一颗星球了。尽快拿下行星发射终端，做好准备，追击敌人。\n[white]Enemies on Serpulo had been almost eradicated now. But these enemy facilities were just simple, unconscious dummies. The real, active army of Crux had already arrived at another planet far away from Serpulo through the interplanetary accelerator, slowly constructing new, more powerful bases there. Capture planetary launch terminal as soon as possible. And then, chase them.\n\n\n[white]注：新内容剧情时期为终端后，占领行星发射终端才能进行新的战役，即使这些区块的难度并不对应终端后。\n[white]Caution: Serpulo campaign (PLT&pre-PLT) fully completion is required.\n\n\n[accent]特别感谢名单：\n[accent]Special thanks:\n\n[accent]·悠闲的小凡[white]（拉进交流群、参与测试等）\n[accent]·Momiji142857[white]（整理并发布蓝图集、制作模组Java版、参与测试、指出地图错误等）\n[accent]·LS[white]（Java多配方工厂前置库）\n[accent]·CN方柠檬FNM[white]（新建队伍JS）\n[accent]·closesnew[white]（激发模组制作、拉进交流群、制作hc版地图）\n[accent]·pardon[white]（多配方工厂教程）\n[accent]·III_埃米伊斯_III[white]（提供Json星球写法参考）\n[accent]·RC-C814[white]（提供数据库排序JS参考）\n[accent]·€dm align[white]（\n[accent]·桜[white]（提供区块图标文件名参考、指出地图错误等）\n[accent]·⌬⌬苏泽[white]（处理autotile贴图）\n[accent]·miner[white]（PartProgress高级写法、Json列表添加写法）\n[accent]·guiY归某人[white]（提供数据库共享内容思路）\n[accent]·希恩斯[white]（参与测试、指出地图错误等）\n[accent]·裙带菜Undaria[white]（提供替换UI图标方法、制作材质包）\n[accent]·牢迁[white]（建筑连锁特性）\n[accent]·燧影[white]（爆混厂贴图）\n[accent]·屑钍.exe[white]（飞碟压制场）\n[accent]·DeepSeek[white]（单位命名、Bundle批量重排）\n[accent]·刘啊庆云[white]\n[accent]·bro只是喜欢猫猫\n[accent]·水桶\n[accent]·玖撧一壹丨\n[accent]·Jimmy\n[accent]·幽灵\n[accent]·一个双管炮\n[accent]·Editors of Mindustry Unofficial Fandom Wiki[white]（Mindustry Lore）\n[accent]·所有参与测试、提出建议和汇报错误的网友们\n\n\n[accent]模组游玩反馈说明：\n[accent]Feedback instructions:\n\n[white]模组的开发、讨论与反馈集中在小凡群及其分群。模组没有开放专属的群，现有的群不限制交流内容。\n反馈问题前，请检查模组版本、游戏版本、内容描述等信息，不要问已在模组文本中给出方案或新版本中已解决的问题，除非方案不可用、不清晰或问题未完全解决。\n模组在移动端可能有卡顿甚至装上后无法游戏，这类问题暂无法解决，尽量不要混模。\n模组的某些版本可能含有影响体验的错误或者常见问题，这些错误和问题暂时无法解决，是对应版本的正常现象。请耐心等待修复，不要反馈，否则后果自负。\nThe mod might be laggy on phones. Sometimes it may cause crashes when trying to enter the game. So far, such issues have no solutions. Loading VE together with other large mods is not recommended.\nThere might be issues or problems that cannot be resolved right now. Please wait for later solutions patiently."
-  },
-  {
     "repo": "andromeda-galaxy29/psammos-mod",
     "internalName": "psammos",
     "name": "Psammos Mod",
@@ -502,6 +488,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds a new desert planet. Almost all life which once populated this planet was wiped out by a cataclysmic event known as the Incineration. Survive in these harsh conditions and conquer [accent]Psammos[white]\r\n\r\nJoin our discord server: [#5865f2]https://discord.gg/eBzANBKCBA[]\r\n\r\nIf you like the mod, consider giving it a star on GitHub. Thank you\r\n\r\n[#f1c40f]Team members:[]\r\n- [#6e7f96] Andromeda-Galaxy29[]\r\n- [#6e7f96] iRatzeyMezeri[]\r\n\r\n[#31fea7]Contributors:[]\r\n- [#5865f2] thisiscrimsoncheck[] - several maps, suggestions and other contributions\r\n- [#5865f2] tinport[] - various suggestions and maps\r\n- [#5865f2] mrmaplethewolf[] - maps\r\n- [#5865f2] cirrusisakey[] - help with sfx\r\n- [#6e7f96] xhstoyea[] - Chinese translations\r\n\r\n[#9b59b6]Other thanks:[]\r\n- [#5865f2] chozochorizo[] for help with balancing the mod\r\n- [#6e7f96] ThomasThings[] and [#6e7f96] Twcash[] for the main menu title font\r\n\r\n[#abe2ca]Suggestors:[]\r\n- [#5865f2] nekoarkbruhagain_07111[]\r\n- [#5865f2] allayscrafter[]"
+  },
+  {
+    "repo": "martian238/vanilla-expansion-mod",
+    "internalName": "ve",
+    "name": "Vanilla Expansion (VE)",
+    "version": "2.1.3.6",
+    "hidden": false,
+    "author": "火星人076 & 128_OTEML",
+    "lastUpdated": "2026-12-28T14:48:52Z",
+    "stars": 56,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "[#90DBFF]原版扩展(VE)\n[#90DBFF]Vanilla Expansion\n\n[white]当前版本：[#FF835E]2.1.3.6 - 区块更新第五部分\n[white]Current version: [#FF835E]2.1.3.6 - Sector Update Part 5.\n\n[green]最新可玩区块：镜林潭、霜金河、暗岩哨站、瓜瓤平原\n[green]Newest playable sector: Mirror Swamp, Metallic Glacier, Slate Guardpost, Fruit Flats\n\n[white]当前开发阶段：第二章 - [#ff835e]玛瑞斯\n[white]Current development phase: Chapter 2 - [#ff835e]Maress\n\n[red]请及时跟进版本。\nThe newer the better.\n\n\n反馈请到QQ群：1036743313(7群)\nAlso discuss everything and report issues on Vanilla Expansion's Discord server!\n\n\n[white]增加了少量原版科技树扩展内容以及塞普罗战役、行星发射终端后的一系列新内容。\n\n\n[white]经过一段时间的战役，塞普罗上的敌军已遭受重创，然而这些敌方炮塔与单位只是按照简单逻辑行事的空壳，敌人的活跃部队早在反击开始之前就已通过行星际加速器抵达并驻扎在另一颗星球了。尽快拿下行星发射终端，做好准备，追击敌人。\n[white]Enemies on Serpulo had been almost eradicated now. But these enemy facilities were just simple, unconscious dummies. The real, active army of Crux had already arrived at another planet far away from Serpulo through the interplanetary accelerator, slowly constructing new, more powerful bases there. Capture planetary launch terminal as soon as possible. And then, chase them.\n\n\n[white]注：新内容剧情时期为终端后，占领行星发射终端才能进行新的战役，即使这些区块的难度并不对应终端后。\n[white]Caution: Serpulo campaign (PLT&pre-PLT) fully completion is required.\n\n\n[accent]特别感谢名单：\n[accent]Special thanks:\n\n[accent]·悠闲的小凡[white]（拉进交流群、参与测试等）\n[accent]·Momiji142857[white]（整理并发布蓝图集、制作模组Java版、参与测试、指出地图错误等）\n[accent]·LS[white]（Java多配方工厂前置库）\n[accent]·CN方柠檬FNM[white]（新建队伍JS）\n[accent]·closesnew[white]（激发模组制作、拉进交流群、制作hc版地图）\n[accent]·pardon[white]（多配方工厂教程）\n[accent]·III_埃米伊斯_III[white]（提供Json星球写法参考）\n[accent]·RC-C814[white]（提供数据库排序JS参考）\n[accent]·€dm align[white]（\n[accent]·桜[white]（提供区块图标文件名参考、指出地图错误等）\n[accent]·⌬⌬苏泽[white]（处理autotile贴图）\n[accent]·miner[white]（PartProgress高级写法、Json列表添加写法）\n[accent]·guiY归某人[white]（提供数据库共享内容思路）\n[accent]·希恩斯[white]（参与测试、指出地图错误等）\n[accent]·裙带菜Undaria[white]（提供替换UI图标方法、制作材质包）\n[accent]·牢迁[white]（建筑连锁特性）\n[accent]·燧影[white]（爆混厂贴图）\n[accent]·屑钍.exe[white]（飞碟压制场）\n[accent]·DeepSeek[white]（单位命名、Bundle批量重排）\n[accent]·刘啊庆云[white]\n[accent]·bro只是喜欢猫猫\n[accent]·水桶\n[accent]·玖撧一壹丨\n[accent]·Jimmy\n[accent]·幽灵\n[accent]·一个双管炮\n[accent]·Editors of Mindustry Unofficial Fandom Wiki[white]（Mindustry Lore）\n[accent]·所有参与测试、提出建议和汇报错误的网友们\n\n\n[accent]模组游玩反馈说明：\n[accent]Feedback instructions:\n\n[white]模组的开发、讨论与反馈集中在小凡群及其分群。模组没有开放专属的群，现有的群不限制交流内容。\n反馈问题前，请检查模组版本、游戏版本、内容描述等信息，不要问已在模组文本中给出方案或新版本中已解决的问题，除非方案不可用、不清晰或问题未完全解决。\n模组在移动端可能有卡顿甚至装上后无法游戏，这类问题暂无法解决，尽量不要混模。\n模组的某些版本可能含有影响体验的错误或者常见问题，这些错误和问题暂时无法解决，是对应版本的正常现象。请耐心等待修复，不要反馈，否则后果自负。\nThe mod might be laggy on phones. Sometimes it may cause crashes when trying to enter the game. So far, such issues have no solutions. Loading VE together with other large mods is not recommended.\nThere might be issues or problems that cannot be resolved right now. Please wait for later solutions patiently."
   },
   {
     "repo": "nullotte/carpe-diem",
@@ -2086,6 +2086,20 @@
     "description": "[accent]MobileConsole v1.0 - Developer Tools for Mobile Players[]\n[white]📱 Full console access on your phone or tablet![]\n[yellow]⚠️ This mod is specifically designed for mobile devices where console features are normally unavailable.[]\n[red]⚠️ SINGLE-PLAYER ONLY - This mod does not work in multiplayer![]\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[red]⚠️ IMPORTANT DISCLAIMERS:[]\n[yellow]• Not all commands may work on every device or game version[]\n[yellow]• Commands only work in single-player mode[]\n[yellow]• Building commands require appropriate permissions[]\n[yellow]• Use at your own risk - some commands may affect game performance[]\n[yellow]• This mod is in active development - bugs may occur[]\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[gold]📋 What Is This?[]\nMobileConsole brings developer tools to your mobile device. Build, spawn, modify, and control your game with over 20 commands optimized for touch screens.\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[cyan]🎮 How to Access:[]\n[white]In-Game:[]\n• Type [cyan]/customhelp[] in chat to see all commands\n• Type [cyan]/chelp[] for console system help\n[white]Settings Menu:[]\n• Open Settings → Developer Console\n• Tap [cyan]Open Console[] button\n[white]Quick Commands:[]\n• Type any command in chat starting with /\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[lime]🏗️ Building Commands:[]\n[cyan]/wallcore [type][] - Builds walls around your core\n[cyan]/fill     [] - Fill area with blocks\n[cyan]/clear [radius][] - Clear buildings around position\n[cyan]/conveyor    [] - Build conveyor lines\n[cyan]/powerline    [] - Create power connections\n[cyan]/wallline     [type][] - Draw wall lines\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[yellow]🔧 Modification Commands:[]\n[cyan]/upgrade  [] - Upgrade building types\n[cyan]/replace  [] - Replace blocks\n[cyan]/toggle [block][] - Enable/disable buildings\n[cyan]/repair[] - Repair all damaged buildings\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[royal]⚔️ Unit Commands:[]\n[cyan]/spawn   [x] [y][] - Spawn units\n[cyan]/healunits[] - Restore all friendly units to full health\n[cyan]/rally[] - Command units to your position\n[cyan]/killenemies [radius][] - Eliminate enemies\n[cyan]/units[] - Display unit statistics\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[cyan]⚡ Quick Actions:[]\n[cyan]/turrets[] - Toggle all turrets\n[cyan]/power[] - Display power grid statistics\n[cyan]/resources[] - Check core resources\n[cyan]/screenshot[] - Take clean screenshot\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[lime]🖥️ Console System:[]\n[cyan]/chelp[] - Show console help\n[cyan]/clear[] - Clear console logs\n[cyan]/scan[] - Scan for available commands\n[cyan]/stats[] - Show console statistics\n[cyan]/commands[] - List all detected commands\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[gold]🎯 Features:[]\n• Command history (last 50 commands)\n• Favorites system\n• Log management (1,500 entries)\n• Search and filter functionality\n• Touch-optimized interface\n• Color-coded logs\n• Mod management system\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[white]Type [cyan]/customhelp[] in chat or open Settings → Developer Console to start![]\n[yellow]Report issues on GitHub: github.com/SamielXD/MobileConsole[]\n[white]- SamielXD[]"
   },
   {
+    "repo": "mnchetra/mapgenerator",
+    "internalName": "mapgenerator",
+    "name": "MapGenerator",
+    "version": "1.2",
+    "hidden": false,
+    "author": "Seven",
+    "lastUpdated": "2026-08-06T06:04:13Z",
+    "stars": 10,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A mod that adds a procedurally generated map option with adjustable game modes including an expanding Tower Defense mode!"
+  },
+  {
     "repo": "cirrusisakey/arikoth",
     "internalName": "arikoth",
     "name": "Arikoth",
@@ -2294,20 +2308,6 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "\nRU\nМод добавляет Схемы для модификации New Horizon. Тег: +\n\nENG\nThe mod adds Schematics for the New Horizon modification. Tag: +\nMy Discord: silinveredno_edmstep\n"
-  },
-  {
-    "repo": "mnchetra/mapgenerator",
-    "internalName": "mapgenerator",
-    "name": "MapGenerator",
-    "version": "1.2",
-    "hidden": false,
-    "author": "Seven",
-    "lastUpdated": "2026-08-06T06:04:13Z",
-    "stars": 9,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A mod that adds a procedurally generated map option with adjustable game modes including an expanding Tower Defense mode!"
   },
   {
     "repo": "coriummindustry/floodcompat",
@@ -2845,12 +2845,12 @@
     "repo": "ovulam5480/ovulamtools",
     "internalName": "ovulamtools",
     "name": "OvulamTools",
-    "version": "0.10.0",
+    "version": "0.11.1",
     "hidden": true,
     "author": "Ovulam5480",
-    "lastUpdated": "2026-12-27T14:07:03Z",
+    "lastUpdated": "2026-12-28T12:43:02Z",
     "stars": 7,
-    "minGameVersion": "159",
+    "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
     "description": "用于显示子弹溅射范围或者单位坠落伤害半径的辅助模组(起码以前是)"
@@ -3400,6 +3400,20 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Hbm's NTM (by Bobcat) in mindustry!\nMinecraft, Satisfactory, Rust, Day R and other...\n\nOnly decorative blocks.\n\nDisable linear filtering in settings!"
+  },
+  {
+    "repo": "kjeraganderr/endless-wars",
+    "internalName": "endless wars",
+    "name": "Endless Wars",
+    "version": "0.9.15",
+    "hidden": false,
+    "author": "Ganderr",
+    "lastUpdated": "2026-12-27T01:10:54Z",
+    "stars": 5,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A mod focused around [#00ffb2] mixed tech![] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the [#8c6aa8]Dark Moon![]\n\nThe mixed tech part of this mod also rebalances [#a17de5] Serpulo [] contents, like Turrets and Units, to match [#feb380] Erekir's![]\n\nAs for the mod parts of the.. mod, it adds brand new stuff, mostly new units and power generation and factories for Erekir! Such as a Naval , Hovercraft and Support tech tree, focused on more or less hard sci-fi, more militaristic tech for aesthetic and lore reasons... What else to write? Plenty of WIP things, but i plan for the mod to include a wide gamma of scenarios and tilesets in such a way that playing the same schematics or thinking in a linear progress way just won't work. To overcome, you must adapt to the maps by using different blocks, variants, or.. your creativity.\n\n[#ff8e82]⚠ Please note that this mod is NOT for beginners, certain experience with the base game is required, such as pathfinding knowledge and tech trees. Also note, that this mod's planet, the Dark Moon, unlocks all Erekir and Serpulo tech for it's joint use with the mod's blocks, so if you wish to know the game to it's fullest, it's advised you stay in vanilla first.[]\n\n[#6e7080] Also note as a last warning that i, Gander, the mod author, for sections like JavaScript code and HJSON documentation, uses AI. However, for map design, concepts, units, balancing and the mod's art, I've done it all myself. If you don't like AI assisted mods, this is your chance to exit. If you don't mind.. Welcome![]"
   },
   {
     "repo": "redeagle0705/shinny-dustry",
@@ -4102,20 +4116,6 @@
     "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
   },
   {
-    "repo": "kjeraganderr/endless-wars",
-    "internalName": "endless wars",
-    "name": "Endless Wars",
-    "version": "0.9.15",
-    "hidden": false,
-    "author": "Ganderr",
-    "lastUpdated": "2026-12-27T01:10:54Z",
-    "stars": 4,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "A mod focused around [#00ffb2] mixed tech![] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the [#8c6aa8]Dark Moon![]\n\nThe mixed tech part of this mod also rebalances [#a17de5] Serpulo [] contents, like Turrets and Units, to match [#feb380] Erekir's![]\n\nAs for the mod parts of the.. mod, it adds brand new stuff, mostly new units and power generation and factories for Erekir! Such as a Naval , Hovercraft and Support tech tree, focused on more or less hard sci-fi, more militaristic tech for aesthetic and lore reasons... What else to write? Plenty of WIP things, but i plan for the mod to include a wide gamma of scenarios and tilesets in such a way that playing the same schematics or thinking in a linear progress way just won't work. To overcome, you must adapt to the maps by using different blocks, variants, or.. your creativity.\n\n[#ff8e82]⚠ Please note that this mod is NOT for beginners, certain experience with the base game is required, such as pathfinding knowledge and tech trees. Also note, that this mod's planet, the Dark Moon, unlocks all Erekir and Serpulo tech for it's joint use with the mod's blocks, so if you wish to know the game to it's fullest, it's advised you stay in vanilla first.[]\n\n[#6e7080] Also note as a last warning that i, Gander, the mod author, for sections like JavaScript code and HJSON documentation, uses AI. However, for map design, concepts, units, balancing and the mod's art, I've done it all myself. If you don't like AI assisted mods, this is your chance to exit. If you don't mind.. Welcome![]"
-  },
-  {
     "repo": "determination-wind/patchviewer",
     "internalName": "patchviewer",
     "name": "PatchViewer / 补丁查看器",
@@ -4130,20 +4130,6 @@
     "description": "Native database and quick before/after diff viewer for Mindustry datapatches. / 保持原版数据库显示的数据补丁与快捷差异查看器。"
   },
   {
-    "repo": "sonip362/endustry",
-    "internalName": "endustry",
-    "name": "Endustry",
-    "version": "0.1.2",
-    "hidden": false,
-    "author": "Endustry Team",
-    "lastUpdated": "2026-12-27T10:03:50Z",
-    "stars": 4,
-    "minGameVersion": "136",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Endustry brings Minecraft's End dimension into Mindustry with natural Endore and Cyllium ores, Endoflurin pools, custom logistics, turrets, generators, and the playable Endreospore core unit."
-  },
-  {
     "repo": "logicswarm/xeoionlogicnest",
     "internalName": "axeo-mod",
     "name": "Axeon; Planet Mod",
@@ -4156,6 +4142,34 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
+  },
+  {
+    "repo": "sonip362/endustry",
+    "internalName": "endustry",
+    "name": "Endustry",
+    "version": "0.1.3",
+    "hidden": false,
+    "author": "sonip362",
+    "lastUpdated": "2026-12-28T07:46:17Z",
+    "stars": 4,
+    "minGameVersion": "136",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Endustry brings Minecraft's End dimension into Mindustry with natural Endore and Cyllium ores, Endoflurin pools, custom logistics, turrets, generators, and the playable Endreospore core unit."
+  },
+  {
+    "repo": "pavlikx2chok/virtualscreener",
+    "internalName": "virtual-screener",
+    "name": "Virtual Screener",
+    "version": "1.2.3",
+    "hidden": true,
+    "author": "pavlo",
+    "lastUpdated": "2026-12-28T14:56:37Z",
+    "stars": 4,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds up to 4 live camera windows, so you can keep an eye on a factory, a front line or a build while you play somewhere else.\n\nWorks on desktop and Android. Android support is made for tablets; phones are experimental. iOS cannot load Java mods.\n\nControls on desktop\nF4 adds a camera at your current view, F2 hides or shows them all. Both keys can be changed in the mod's settings or the controls settings.\nRight-drag inside a window to move the camera and scroll to zoom. Drag the title bar to move the window and its corner to resize it.\n\nControls on Android\nUse the small bar on the left of the screen to add cameras and to hide or show them.\nDrag inside a window with one finger to move the camera and pinch to zoom. Drag the title bar to move the window and its corner to resize it.\n\nFeatures\nDrag a window to an edge of the screen for a split screen, or to a corner to snap it there, pin it in place, or move cameras to separate desktop windows (experimental, desktop only).\nRefresh rate, opacity and the look of the windows can be changed in the settings: pick the New or Legacy style, or make your own.\n\nClient-side only: servers do not need the mod, and cameras never show anything hidden by fog of war."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4816,20 +4830,6 @@
     "description": "osu in mindustry"
   },
   {
-    "repo": "trmuhittin/mindtranslator",
-    "internalName": "mindtranslator",
-    "name": "MindTranslator",
-    "version": "2.4",
-    "hidden": true,
-    "author": "LunarNetwork",
-    "lastUpdated": "2026-12-05T18:07:59Z",
-    "stars": 3,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the gear button in the top-left corner."
-  },
-  {
     "repo": "r112007/combine",
     "internalName": "combine",
     "name": "组合工厂",
@@ -4996,6 +4996,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
+  },
+  {
+    "repo": "trmuhittin/mindtranslator",
+    "internalName": "mindtranslator",
+    "name": "MindTranslator",
+    "version": "2.4",
+    "hidden": true,
+    "author": "LunarNetwork",
+    "lastUpdated": "2026-12-28T14:20:03Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the gear button in the top-left corner."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6188,18 +6202,18 @@
     "description": "3D visualizer of 2D space"
   },
   {
-    "repo": "anstar263/galaxy",
-    "internalName": "galaxy",
-    "name": "星系Galaxy",
-    "version": "2.2.0",
-    "hidden": false,
-    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "lastUpdated": "2026-12-27T10:55:21Z",
+    "repo": "alexban01/depthustry",
+    "internalName": "depthustry",
+    "name": "Depthustry",
+    "version": "0.1.0",
+    "hidden": true,
+    "author": "ofetios",
+    "lastUpdated": "2026-12-27T18:21:46Z",
     "stars": 2,
-    "minGameVersion": "160.0",
+    "minGameVersion": "160.8",
     "hasScripts": false,
     "hasJava": true,
-    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
+    "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers."
   },
   {
     "repo": "akilis81x/fenadi",
@@ -6214,6 +6228,34 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
+  },
+  {
+    "repo": "kapebara07/voice-chat",
+    "internalName": "voice chat",
+    "name": "Voice chat",
+    "version": "1.1",
+    "hidden": true,
+    "author": "Kapebara",
+    "lastUpdated": "2026-12-28T07:24:07Z",
+    "stars": 2,
+    "minGameVersion": "146",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Голосовой чат для сетевой игры. Удерживайте ~ (Ё), чтобы говорить. Кнопка меняется в настройках. Услышат только игроки, у которых тоже стоит этот мод.\n\nОбщий канал слышат все игроки сервера с этим модом, он открытый. Частный канал работает по коду: игроки с одним кодом соединяются напрямую и могут узнать IP друг друга.\n\nVoice chat for multiplayer. Hold ~ to talk. Only players who have this mod can hear you. The public channel is open to everyone on the server with this mod. The private channel uses a shared code; its members connect directly and can learn each other's IP."
+  },
+  {
+    "repo": "anstar263/galaxy",
+    "internalName": "galaxy",
+    "name": "星系Galaxy",
+    "version": "2.2.0",
+    "hidden": false,
+    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
+    "lastUpdated": "2026-12-28T14:58:39Z",
+    "stars": 2,
+    "minGameVersion": "160.0",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -7770,20 +7812,6 @@
     "description": "A planet shrouded in arcane mystery."
   },
   {
-    "repo": "lebrops/sporbels-inventions",
-    "internalName": "sporbel's inventions",
-    "name": "SporBel's Inventions",
-    "version": "1.2.1",
-    "hidden": false,
-    "author": "SporBel (aka. leBropS)",
-    "lastUpdated": "2026-11-22T08:09:25Z",
-    "stars": 1,
-    "minGameVersion": "152",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "Adds many things to Mindustry for example aircraft or nuclear technology! Highly ambitious project."
-  },
-  {
     "repo": "dokmimn/nuclear-power-plant",
     "internalName": "acid-factory",
     "name": "Nuclear Power Plant",
@@ -8274,48 +8302,6 @@
     "description": "A rework of units I think are overpowered or underpowered"
   },
   {
-    "repo": "jonathandacube/themindustrialrevolution",
-    "internalName": "mindustrial-revolution",
-    "name": "The Mindustrial Revolution",
-    "version": "1.1.3",
-    "hidden": false,
-    "author": "JonathanDaCube",
-    "lastUpdated": "2026-12-27T07:36:59Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "The Mindustrial Revolution: Helios star system with custom terrain generators, Cryo team, Core: Hydrogen, vaultRange, Fluid Unloader, new ores & alloys, Fuel Mixer, octagonal 7x7 Payload Launch/Landing Pads, Aero logistics, cornerless Hexa turret, unified hitbox-block, Magnetic/Attractor blocks, and Spiked Wall."
-  },
-  {
-    "repo": "october-maker/tri-mod",
-    "internalName": "triangle",
-    "name": "triangle-mod",
-    "version": "0.2.2.1",
-    "hidden": false,
-    "author": "October",
-    "lastUpdated": "2026-12-27T15:02:59Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
-  },
-  {
-    "repo": "fifenya/azari",
-    "internalName": "azari",
-    "name": "Azari",
-    "version": "1.7.0",
-    "hidden": false,
-    "author": "Fifenya",
-    "lastUpdated": "2026-12-27T15:20:43Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Самообучающийся компаньон: смотрит, как вы играете, и учится помогать. A companion that learns from how you play."
-  },
-  {
     "repo": "tech-5d/payload_catapult.not_balanced",
     "internalName": "payload-catapults",
     "name": "Payload Catapults(disbalance)",
@@ -8344,20 +8330,6 @@
     "description": "Nothing built lasts forever.\nBut chaos and emptiness doesn't last forever either.\n    Restore peace to [#5c6f68]Ion.[]\n    Restore the [#886fd6]Apex Korra.[]\n        Fend off the [#eab678]Sartrov.[]\n        Fend off the [#5d69c4]Overgrowth.[]\n        Fend off the [#f15454]Tyra.[]\n\nA simple mod that adds a new campaign by getting the most out of HJSON.\nWe aim to have SOLELY unique content, and any overlaping names will have their own unique properties.\nThe basic idea is that there are 4 teams, which each have their set of unique content, and you only play as ONE of them!\n\nInspired by:\nAquarion\n  Asthosus\n    [orange]Echo[] [#5aaabd]Fleet[]\n      [#ea9ad6]Meld[]\n\nCOMPLETED CONTENT:\n1 Campaign Sector, 0 Optional Sectors\n2 Items, 2 Fluids\n3 Korra Cores, 0 Sartrov Cores, 0 Overgrowth Cores, 0 Tyra Cores\nLevel 1 Distribution, Level 1 Fluid Distribution, Level 1 Power Distribution\n1 Ground Drill, 1 Wall Drill, 1 Vent Drill\n0 Factories\n1 Power Producer\n0 Walls, 1 Repair Field\n1 Turret\n0 Units, 1 Core Unit\n3 Biomes, 2 Ores\n3 Research Logs"
   },
   {
-    "repo": "alexban01/depthustry",
-    "internalName": "depthustry",
-    "name": "Depthustry",
-    "version": "0.1.0",
-    "hidden": true,
-    "author": "ofetios",
-    "lastUpdated": "2026-12-27T18:21:46Z",
-    "stars": 1,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers."
-  },
-  {
     "repo": "vlad-rgh/creatorofmasterpieces",
     "internalName": "creator-of-masterpieces",
     "name": "CON — Creator of Masterpieces",
@@ -8384,6 +8356,48 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Optional MP4 decoder for Creator of Masterpieces 0.5.0+ on Windows x64. Restart Mindustry after import. Only needed for MP4 without system FFmpeg.\nДля видео в CON на Windows x64. После установки перезапусти игру."
+  },
+  {
+    "repo": "october-maker/tri-mod",
+    "internalName": "triangle",
+    "name": "triangle-mod",
+    "version": "0.2.2.1",
+    "hidden": false,
+    "author": "October",
+    "lastUpdated": "2026-12-28T09:16:22Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
+  },
+  {
+    "repo": "lebrops/sporbels-inventions",
+    "internalName": "sporbel's inventions",
+    "name": "SporBel's Inventions",
+    "version": "1.2.1",
+    "hidden": false,
+    "author": "SporBel (aka. leBropS)",
+    "lastUpdated": "2026-12-28T11:46:56Z",
+    "stars": 1,
+    "minGameVersion": "152",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Adds many things to Mindustry for example aircraft or nuclear technology! Highly ambitious project."
+  },
+  {
+    "repo": "fifenya/azari",
+    "internalName": "azari",
+    "name": "Azari",
+    "version": "1.8.0",
+    "hidden": false,
+    "author": "Fifenya",
+    "lastUpdated": "2026-12-28T11:54:03Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Самообучающийся компаньон: смотрит, как вы играете, и учится помогать. A companion that learns from how you play."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10330,5 +10344,33 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A new kind of map. You get some time to build, then enemies keep appearing one by one or in groups at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now."
+  },
+  {
+    "repo": "observer-shi/industrial.logistics",
+    "internalName": "industrial.logistics",
+    "name": "工业·物流",
+    "version": "0.19",
+    "hidden": false,
+    "author": "诗染星宇",
+    "lastUpdated": "2026-12-28T06:40:02Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "工业系列的物流系统，2026.12.14\n0.8版本成功实现基本逻辑\n0.17版本成功找出了核心自动吸附挖矿单位的源码并修复\n0.18版本添加贴图\n0.19版本添加语言文件"
+  },
+  {
+    "repo": "issenxiao/mindustry-mobile-tweaks",
+    "internalName": "mobile-tweaks",
+    "name": "Mobile Tweaks",
+    "version": "0.1.0",
+    "hidden": false,
+    "author": "issenxiao",
+    "lastUpdated": "2026-12-28T09:51:19Z",
+    "stars": 0,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "移动端操作优化：单击建筑打开对应建造菜单（不自动选中方块）；长按拖动摆放传送带时沿手指折线自动转向。"
   }
 ]
