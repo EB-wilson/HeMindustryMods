@@ -59,10 +59,10 @@
     "repo": "mindustrytool/mindustrytoolmod",
     "internalName": "mindustry-tool",
     "name": "Mindustry Tool",
-    "version": "v5.5.32-v8",
+    "version": "v5.5.35-v8",
     "hidden": true,
     "author": "[#FFC2D1]S[#FFADC2]h[#FF97B3]a[#FF81A3]r[#FF6C94]l[#F45885]o[#E84375]t[#DD2F67]t[#D11A58]e[]",
-    "lastUpdated": "2026-11-15T20:09:54Z",
+    "lastUpdated": "2026-12-29T07:47:57Z",
     "stars": 267,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -496,7 +496,7 @@
     "version": "2.1.3.6",
     "hidden": false,
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2026-12-28T16:29:18Z",
+    "lastUpdated": "2026-12-29T03:23:54Z",
     "stars": 56,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -871,29 +871,15 @@
     "repo": "dustdustry/patcheditor",
     "internalName": "patch-editor",
     "name": "PatchEditor",
-    "version": "1.19",
+    "version": "1.2",
     "hidden": true,
     "author": "minRi2",
-    "lastUpdated": "2026-12-22T15:51:24Z",
+    "lastUpdated": "2026-12-29T01:44:20Z",
     "stars": 30,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
     "description": "Provide an in-game GUI for DataPatcher."
-  },
-  {
-    "repo": "mindustrydesignit/schematic-browser-mod",
-    "internalName": "schematic-browser",
-    "name": "Schematic Browser",
-    "version": "1.2",
-    "hidden": true,
-    "author": "SByte, Eeve-lyn, zxtej",
-    "lastUpdated": "2025-12-18T12:25:30Z",
-    "stars": 28,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A mod for browsing schematic repositories."
   },
   {
     "repo": "dustdustry/itembridgex",
@@ -950,6 +936,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "OBJECTIVE: Retrieve the forgotten technology.\n\n\nA mod inspired by Greg's Tech and Factorio that makes manufacturing realistic and even harder.\nRemade and improved version of Reindustrialization.\n\nMod features:\n- Distinct style of gameplay with realistic and hardcore production.\n- Peaceful sectors focused on mass production.\n- A separate and complex tech tree.\n- Tons of multi-crafters and intermediates.\n- Pipe corrosion and more mechanics stolen from Greg's Tech.\n\n\nRequired mods:\n- Lovecraftian Library\n- Lovecraftian Laboratory\n- Fluid Cells\n\n\nOptional mods:\n- TooManyItems\n\n\nWARNING: RECIPE HELL AHEAD!\n\n\nDo not directly download ProjReind and its dependencies in mod browser. The game chooses latest version differently for Java mods and JS/JSON mods, which can lead to unmatched version or even crash.\n\nDownload every single mod from \"View Releases\" manually. Do not rely on any means of auto-download or auto-update.\n\nVersion number including a date number (xxx.x.xxxxxxxx) is for unstable test versions. Normally you shouldn't download them, do not try test versions unless you're ready."
+  },
+  {
+    "repo": "mindustrydesignit/schematic-browser-mod",
+    "internalName": "schematic-browser",
+    "name": "Schematic Browser",
+    "version": "1.2",
+    "hidden": true,
+    "author": "SByte, Eeve-lyn, zxtej",
+    "lastUpdated": "2026-12-29T08:57:04Z",
+    "stars": 28,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A mod for browsing schematic repositories."
   },
   {
     "repo": "laohuajiofficial/multiblocklib",
@@ -1050,20 +1050,6 @@
     "description": "[00ffbf]Project viscott is a mindustry mod that adds a \nnew Planet to the campaign, [f8ff78]Vercilus, and gives the player a new and unique gameplay experience \n\nThis mod is still in development. \n Expect it to have some slight balancing issues"
   },
   {
-    "repo": "determination-wind/logicsugar",
-    "internalName": "logicsugar",
-    "name": "Logic Sugar",
-    "version": "6.6.1",
-    "hidden": true,
-    "author": "DeterMination-Wind",
-    "lastUpdated": "2026-12-27T04:17:42Z",
-    "stars": 26,
-    "minGameVersion": "160.1",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog."
-  },
-  {
     "repo": "jojofr1/multicrafter",
     "internalName": "multicrafter",
     "name": "MultiCrafter",
@@ -1076,6 +1062,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A library for mods that allows you to create factories with [yellow]multiple recipes[] in a single block.\n\n[lightgray]Official port and rewrite of the original library [gray]MutliCrafterLib[].[]\n\n[red]⚠[] Does [red]NOT[] add any content on its own, but is [gold]required[] for mods that want to use the library."
+  },
+  {
+    "repo": "determination-wind/logicsugar",
+    "internalName": "logicsugar",
+    "name": "Logic Sugar",
+    "version": "6.7.0",
+    "hidden": true,
+    "author": "DeterMination-Wind",
+    "lastUpdated": "2026-12-29T01:30:53Z",
+    "stars": 26,
+    "minGameVersion": "160.1",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Adds structured for, while, switch, and function blocks to the logic editor while storing vanilla-compatible mlog."
   },
   {
     "repo": "arktcode/dynamic-shadows",
@@ -3114,7 +3114,7 @@
     "version": "0.23",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-28T23:20:55Z",
+    "lastUpdated": "2026-12-29T08:56:28Z",
     "stars": 6,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -3416,20 +3416,6 @@
     "description": "A mod focused around [#00ffb2] mixed tech![] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the [#8c6aa8]Dark Moon![]\n\nThe mixed tech part of this mod also rebalances [#a17de5] Serpulo [] contents, like Turrets and Units, to match [#feb380] Erekir's![]\n\nAs for the mod parts of the.. mod, it adds brand new stuff, mostly new units and power generation and factories for Erekir! Such as a Naval , Hovercraft and Support tech tree, focused on more or less hard sci-fi, more militaristic tech for aesthetic and lore reasons... What else to write? Plenty of WIP things, but i plan for the mod to include a wide gamma of scenarios and tilesets in such a way that playing the same schematics or thinking in a linear progress way just won't work. To overcome, you must adapt to the maps by using different blocks, variants, or.. your creativity.\n\n[#ff8e82]⚠ Please note that this mod is NOT for beginners, certain experience with the base game is required, such as pathfinding knowledge and tech trees. Also note, that this mod's planet, the Dark Moon, unlocks all Erekir and Serpulo tech for it's joint use with the mod's blocks, so if you wish to know the game to it's fullest, it's advised you stay in vanilla first.[]\n\n[#6e7080] Also note as a last warning that i, Gander, the mod author, for sections like JavaScript code and HJSON documentation, uses AI. However, for map design, concepts, units, balancing and the mod's art, I've done it all myself. If you don't like AI assisted mods, this is your chance to exit. If you don't mind.. Welcome![]"
   },
   {
-    "repo": "redeagle0705/shinny-dustry",
-    "internalName": "mshaders",
-    "name": "Mindustry Shaders",
-    "version": "0.2.12",
-    "hidden": true,
-    "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-27T11:46:13Z",
-    "stars": 5,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8 and v160.9."
-  },
-  {
     "repo": "rodrigoasfr24022003/rodrigonia-mod",
     "internalName": "rodrigonia",
     "name": "Rodrigonia",
@@ -3442,6 +3428,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "My planet mod for Mindustry. Heavily unfinished.\nMindustry V8 is required for the mod to work.\nMeowkitty contributed with sprites and maps for this mod.\n\nCredits go the the rest of the MoreDefences team for their code, LixieWulf for Allure's planet code (which I modified to make the planet) and Catana791 for some bits of code from Asthosus used in my crafting blocks."
+  },
+  {
+    "repo": "redeagle0705/shinny-dustry",
+    "internalName": "mshaders",
+    "name": "Mindustry Shaders",
+    "version": "0.2.13",
+    "hidden": true,
+    "author": "REDEagle0705, Claude",
+    "lastUpdated": "2026-12-29T09:04:17Z",
+    "stars": 5,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8 and v160.9."
   },
   {
     "repo": "koctz34/canvases",
@@ -4116,20 +4116,6 @@
     "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
   },
   {
-    "repo": "sonip362/endustry",
-    "internalName": "endustry",
-    "name": "Endustry",
-    "version": "0.1.3",
-    "hidden": false,
-    "author": "sonip362",
-    "lastUpdated": "2026-12-28T07:46:17Z",
-    "stars": 4,
-    "minGameVersion": "136",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Endustry brings Minecraft's End dimension into Mindustry with natural Endore and Cyllium ores, Endoflurin pools, custom logistics, turrets, generators, and the playable Endreospore core unit."
-  },
-  {
     "repo": "pavlikx2chok/virtualscreener",
     "internalName": "virtual-screener",
     "name": "Virtual Screener",
@@ -4170,6 +4156,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\nDark V（贴图）\n"
+  },
+  {
+    "repo": "sonip362/endustry",
+    "internalName": "endustry",
+    "name": "Endustry",
+    "version": "0.1.4",
+    "hidden": false,
+    "author": "sonip362",
+    "lastUpdated": "2026-12-29T08:56:43Z",
+    "stars": 4,
+    "minGameVersion": "136",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Endustry brings Minecraft's End dimension into Mindustry with natural Endore and Cyllium ores, Endoflurin pools, custom logistics, turrets, generators, and the playable Endreospore core unit."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -6216,20 +6216,6 @@
     "description": "3D visualizer of 2D space"
   },
   {
-    "repo": "akilis81x/fenadi",
-    "internalName": "fenadi",
-    "name": "Fenadi",
-    "version": "0.1",
-    "hidden": false,
-    "author": "Akilis81",
-    "lastUpdated": "2026-12-27T23:04:49Z",
-    "stars": 2,
-    "minGameVersion": "154.1",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
-  },
-  {
     "repo": "anstar263/galaxy",
     "internalName": "galaxy",
     "name": "星系Galaxy",
@@ -6258,18 +6244,18 @@
     "description": "Голосовой чат для сетевой игры. Удерживайте ~ (Ё), чтобы говорить. Кнопка меняется в настройках. Услышат только игроки, у которых тоже стоит этот мод.\n\nОбщий канал слышат все игроки сервера с этим модом, он открытый. Частный канал работает по коду: игроки с одним кодом соединяются напрямую и могут узнать IP друг друга.\n\nVoice chat for multiplayer. Hold ~ to talk. Only players who have this mod can hear you. The public channel is open to everyone on the server with this mod. The private channel uses a shared code; its members connect directly and can learn each other's IP."
   },
   {
-    "repo": "zeta-gl1tch-eatsuranium/proj-overthrow",
-    "internalName": "pot",
-    "name": "Project: Overthrow",
-    "version": "Alpha 0.0.1",
+    "repo": "akilis81x/fenadi",
+    "internalName": "fenadi",
+    "name": "Fenadi",
+    "version": "0.1",
     "hidden": false,
-    "author": "CODERS & DESIGNERS:\n[#3eb489]Zeta-Gl1tch,[] [#b15f39]Sh1penfire.[]\n  PLAYTESTERS:\n[#444444]Noobtech[] [#bbbbbb]Corporation,[] [#00ffff]Andrei.[]\n    OTHER THANKS:\n[#f15454]ProtoN[] - Un-dumbing [#3eb489]Zeta-Gl1tch.[]",
-    "lastUpdated": "2026-12-29T00:23:26Z",
+    "author": "Akilis81",
+    "lastUpdated": "2026-12-29T02:42:28Z",
     "stars": 2,
-    "minGameVersion": "160",
+    "minGameVersion": "154.1",
     "hasScripts": false,
     "hasJava": false,
-    "description": "Nothing built lasts forever.\nBut chaos and emptiness doesn't last forever either.\n    Restore peace to [#5c6f68]Ion.[]\n    Restore the [#886fd6]Apex Korra.[]\n        Fend off the [#eab678]Sartrov.[]\n        Fend off the [#5d69c4]Overgrowth.[]\n        Fend off the [#f15454]Tyra.[]\n\nA simple mod that adds a new campaign by getting the most out of HJSON.\nWe aim to have SOLELY unique content, and any overlaping names will have their own unique properties.\nThe basic idea is that there are 4 teams, which each have their set of unique content, and you only play as ONE of them!\n\nInspired by:\nAquarion\n  Asthosus\n    [orange]Echo[] [#5aaabd]Fleet[]\n      [#ea9ad6]Meld[]\n\nCOMPLETED CONTENT:\n1 Campaign Sector, 0 Optional Sectors\n2 Items, 2 Fluids\n3 Korra Cores, 0 Sartrov Cores, 0 Overgrowth Cores, 0 Tyra Cores\nLevel 1 Distribution, Level 1 Fluid Distribution, Level 1 Power Distribution\n1 Ground Drill, 1 Wall Drill, 1 Vent Drill\n0 Factories\n1 Power Producer\n0 Walls, 1 Repair Field\n1 Turret\n0 Units, 1 Core Unit\n3 Biomes, 2 Ores\n3 Research Logs"
+    "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -10346,20 +10332,6 @@
     "description": "工业系列的物流系统，2026.12.14\n0.8版本成功实现基本逻辑\n0.17版本成功找出了核心自动吸附挖矿单位的源码并修复\n0.18版本添加贴图\n0.19版本添加语言文件"
   },
   {
-    "repo": "issenxiao/mindustry-mobile-tweaks",
-    "internalName": "mobile-tweaks",
-    "name": "Mobile Tweaks",
-    "version": "0.1.0",
-    "hidden": false,
-    "author": "issenxiao",
-    "lastUpdated": "2026-12-28T09:51:19Z",
-    "stars": 0,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "移动端操作优化：单击建筑打开对应建造菜单（不自动选中方块）；长按拖动摆放传送带时沿手指折线自动转向。"
-  },
-  {
     "repo": "ffw-99/notva",
     "internalName": "notva",
     "name": "Notva",
@@ -10372,5 +10344,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
+  },
+  {
+    "repo": "issenxiao/mindustry-mobile-tweaks",
+    "internalName": "mobile-tweaks",
+    "name": "Mobile Tweaks",
+    "version": "0.1.7",
+    "hidden": false,
+    "author": "issenxiao",
+    "lastUpdated": "2026-12-29T05:55:20Z",
+    "stars": 0,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "移动端操作优化：单击建筑打开对应建造菜单；传送带折线拖动自动转向与遇障碍自动架桥；确认建造/拆除后退出对应模式；常驻修复按钮自动重建附近建筑。"
   }
 ]
