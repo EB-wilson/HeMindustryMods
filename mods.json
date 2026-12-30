@@ -776,7 +776,7 @@
     "version": "200000",
     "hidden": true,
     "author": "DeterMination (BEK)",
-    "lastUpdated": "2026-12-29T16:03:16Z",
+    "lastUpdated": "2026-12-30T13:05:49Z",
     "stars": 35,
     "minGameVersion": "160.1",
     "hasScripts": false,
@@ -1067,10 +1067,10 @@
     "repo": "determination-wind/logicsugar",
     "internalName": "logicsugar",
     "name": "Logic Sugar",
-    "version": "6.7.2",
+    "version": "6.7.3",
     "hidden": true,
     "author": "DeterMination-Wind",
-    "lastUpdated": "2026-12-29T16:03:12Z",
+    "lastUpdated": "2026-12-30T12:50:47Z",
     "stars": 26,
     "minGameVersion": "160.1",
     "hasScripts": false,
@@ -1140,7 +1140,7 @@
     "version": "2.0.1",
     "hidden": false,
     "author": " ;3\nFounded by:RushieWashie, NightmarishWolf\n With massive help and thanks to: Ethanol10, Siede, WMF Industries, MrApple, Kapzduke, Otamamori, Catana, ItsKirby69, slario&asterisk.txt",
-    "lastUpdated": "2026-12-25T16:00:14Z",
+    "lastUpdated": "2026-12-30T12:56:20Z",
     "stars": 23,
     "minGameVersion": "154.3",
     "hasScripts": false,
@@ -1280,7 +1280,7 @@
     "version": "",
     "hidden": false,
     "author": "bttodi",
-    "lastUpdated": "2026-09-17T03:46:21Z",
+    "lastUpdated": "2026-12-30T12:41:02Z",
     "stars": 19,
     "minGameVersion": "146",
     "hasScripts": false,
@@ -1358,20 +1358,6 @@
     "description": "A lot of useful & QoL features\n\nyou can add your mlog codes in Mindustry directory /files/qol/mlog/ to use them with !mlog\n\nyou can add your regex in Mindustry directory /files/qol/mlog/regex.json to use it in !detector\n\nmore detailed mod info on github page, please give me a star :>\n\ndiscord: @tytxexebe"
   },
   {
-    "repo": "lu69159/morecustomsettings",
-    "internalName": "mcs",
-    "name": "More Custom Settings",
-    "version": "1.13.5",
-    "hidden": true,
-    "author": "Space",
-    "lastUpdated": "2026-12-06T08:44:37Z",
-    "stars": 17,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A mod which allows players to customize campaign difficulty, music and so on.\n一个允许玩家自定义战役难度，音乐等选项的模组。"
-  },
-  {
     "repo": "otamamori917/axthrix-modded-java",
     "internalName": "aj",
     "name": "Axthrix",
@@ -1384,6 +1370,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "BETA sandbox only! requires blackhole render by meep of faith"
+  },
+  {
+    "repo": "lu69159/morecustomsettings",
+    "internalName": "mcs",
+    "name": "More Custom Settings",
+    "version": "1.13.6",
+    "hidden": true,
+    "author": "Space",
+    "lastUpdated": "2026-12-30T05:52:46Z",
+    "stars": 17,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A mod which allows players to customize campaign difficulty, music and so on.\n一个允许玩家自定义战役难度，音乐等选项的模组。"
   },
   {
     "repo": "namakayo/astheriveregenesis",
@@ -1708,20 +1708,6 @@
     "description": "The mod is about underwater campaign and more. \n[#4b457a]You're going TOO DEEP to come back[white] \n\nSpecial thanks to: \n [#ef75ff]Cirrusisakey (c4anide) - for many things[white] \n [#ffb969]AnDashik - some help[white] \n [#ff3d61]Skifor - some sounds[white] \n [#d488db]Scp Solverion - music[white]"
   },
   {
-    "repo": "palle00/eclipse-build",
-    "internalName": "eclipse",
-    "name": "ECLIPSE",
-    "version": "2.1.0",
-    "hidden": false,
-    "author": "palle00",
-    "lastUpdated": "2026-12-26T09:00:27Z",
-    "stars": 13,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
-  },
-  {
     "repo": "huanxefh/lovecraftian-library-java",
     "internalName": "lovec",
     "name": "Lovecraftian Library",
@@ -1748,6 +1734,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A Mindustry greatest mod ever made!"
+  },
+  {
+    "repo": "palle00/eclipse-build",
+    "internalName": "eclipse",
+    "name": "ECLIPSE",
+    "version": "2.1.0",
+    "hidden": false,
+    "author": "palle00",
+    "lastUpdated": "2026-12-30T11:45:16Z",
+    "stars": 13,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
   },
   {
     "repo": "bloody-ocean/bloodyvisual",
@@ -2310,6 +2310,20 @@
     "description": "\nRU\nМод добавляет Схемы для модификации New Horizon. Тег: +\n\nENG\nThe mod adds Schematics for the New Horizon modification. Tag: +\nMy Discord: silinveredno_edmstep\n"
   },
   {
+    "repo": "a-r-k-n-e-t/extended-erekir-campaign",
+    "internalName": "eec",
+    "name": "Extended Erekir Campaign",
+    "version": "[red]1.0",
+    "hidden": false,
+    "author": "ARKNET, iqtik123",
+    "lastUpdated": "2026-10-28T20:26:03Z",
+    "stars": 9,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Значительно расширяет кампанию Эрекира. Мод добавляет исключительно новые сектора в кампанию."
+  },
+  {
     "repo": "coriummindustry/floodcompat",
     "internalName": "floodcompat",
     "name": "FloodCompat",
@@ -2546,20 +2560,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "The watcher mod for Mlog (Mindustry Logic) programming. Provides a WebSockets API for compilers to write or read mlog code stored in processors and schematics in the schematic library. Supports updating selected processor and schematic library when a file in a local directory changes."
-  },
-  {
-    "repo": "a-r-k-n-e-t/extended-erekir-campaign",
-    "internalName": "eec",
-    "name": "Extended Erekir Campaign",
-    "version": "[red]1.0",
-    "hidden": false,
-    "author": "ARKNET, iqtik123",
-    "lastUpdated": "2026-10-28T20:26:03Z",
-    "stars": 8,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Значительно расширяет кампанию Эрекира. Мод добавляет исключительно новые сектора в кампанию."
   },
   {
     "repo": "frilofril/cobatstry",
@@ -3080,20 +3080,6 @@
     "description": "This mod aims to make debugging in Mindustry Logic a bit easier:[lightgray]\n\nEnhanced [accent]Vars[] screen: full precision values, sorting, filtering and searching variables, copying variables to the clipboard.\n\n[accent]Memory[]/[accent]Properties[] screen for inspecting contents of memory blocks or general blocks/units, using the same interface as the [accent]Vars[] screen.\n\n[accent]Watch Window[] for displaying live variable/memory/property values on the map.\n\nSettings for overriding instruction limit, by up to 1000 instructions, to make space for additional debugging code.\n\n[accent]Snapshots[] allow saving, reviewing and restoring the state of logic processors, memory blocks and other entities.\n\nA [accent]profiler[] for gathering statistics about program execution.\n\n[accent]Logging[]: a custom [accent]log[] instruction creates logging messages that can be inspected from the UI.\n\nCustom mlog instructions for performing runtime checks, logging messages, reporting errors, triggering a breakpoint, taking snapshots and managing profiling.\n\nVisual indication of stopped processors, processors executing a [accent]wait[] instruction, and failed runtime checks, directly on the map.\n\n[white]Using this mod on maps with lots of processors may impact the game's performance.[]\n\nSee the [accent]README.md[] file in the mod's GitHub repository for more information."
   },
   {
-    "repo": "newxaky/neowex",
-    "internalName": "newex",
-    "name": "NeoWex v1.0.58 T",
-    "version": "v1.0.58",
-    "hidden": false,
-    "author": "XakyW56",
-    "lastUpdated": "2026-12-27T11:34:25Z",
-    "stars": 6,
-    "minGameVersion": "157",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
-  },
-  {
     "repo": "roman859/mindustry-better-vanilla",
     "internalName": "bettervanilla",
     "name": "Better Vanilla+",
@@ -3108,18 +3094,46 @@
     "description": "Better Vanilla New content.\nLanguages:\n        - English\n        - Ukrainian coming soon!"
   },
   {
+    "repo": "kjeraganderr/endless-wars",
+    "internalName": "endless wars",
+    "name": "Endless Wars",
+    "version": "0.9.15",
+    "hidden": false,
+    "author": "Ganderr",
+    "lastUpdated": "2026-12-29T13:10:47Z",
+    "stars": 6,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A mod focused around [#00ffb2] mixed tech![] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the [#8c6aa8]Dark Moon![]\n\nThe mixed tech part of this mod also rebalances [#a17de5] Serpulo [] contents, like Turrets and Units, to match [#feb380] Erekir's![]\n\nAs for the mod parts of the.. mod, it adds brand new stuff, mostly new units and power generation and factories for Erekir! Such as a Naval , Hovercraft and Support tech tree, focused on more or less hard sci-fi, more militaristic tech for aesthetic and lore reasons... What else to write? Plenty of WIP things, but i plan for the mod to include a wide gamma of scenarios and tilesets in such a way that playing the same schematics or thinking in a linear progress way just won't work. To overcome, you must adapt to the maps by using different blocks, variants, or.. your creativity.\n\n[#ff8e82]⚠ Please note that this mod is NOT for beginners, certain experience with the base game is required, such as pathfinding knowledge and tech trees. Also note, that this mod's planet, the Dark Moon, unlocks all Erekir and Serpulo tech for it's joint use with the mod's blocks, so if you wish to know the game to it's fullest, it's advised you stay in vanilla first.[]\n\n[#6e7080] Also note as a last warning that i, Gander, the mod author, for sections like JavaScript code and HJSON documentation, uses AI. However, for map design, concepts, units, balancing and the mod's art, I've done it all myself. If you don't like AI assisted mods, this is your chance to exit. If you don't mind.. Welcome![]"
+  },
+  {
     "repo": "oleksiy1409liut/oleksiysstuff",
     "internalName": "oleksiyresprites",
     "name": "Oleksiy's Stuff",
     "version": "0.23",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-29T21:35:01Z",
+    "lastUpdated": "2026-12-30T10:08:52Z",
     "stars": 6,
     "minGameVersion": "160",
     "hasScripts": true,
     "hasJava": false,
     "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\norganic farm may return in pollution library: mobile fix.\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.\nhow to play gerra: its suggested to use a pc or you might envounter file corruption, otherwise you dont need to research anything else. (useless info rn i deleted pollution related code)\nhow to play zemla: beat all of serpulo and maybe mechara too, its an optional planet that is good for its exotic resources.\nhow to use library of oleksia library on mobile: download multicrafter lib with it, if it forces you to download pollution library, download it and disable it after you got multiblock lib working."
+  },
+  {
+    "repo": "newxaky/neowex",
+    "internalName": "newex",
+    "name": "NeoWex v1.0.58 T",
+    "version": "v1.0.58",
+    "hidden": false,
+    "author": "XakyW56",
+    "lastUpdated": "2026-12-30T12:36:22Z",
+    "stars": 6,
+    "minGameVersion": "157",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
   },
   {
     "repo": "redstonneur1256/mindustry-modlib",
@@ -3416,27 +3430,13 @@
     "description": "My planet mod for Mindustry. Heavily unfinished.\nMindustry V8 is required for the mod to work.\nMeowkitty contributed with sprites and maps for this mod.\n\nCredits go the the rest of the MoreDefences team for their code, LixieWulf for Allure's planet code (which I modified to make the planet) and Catana791 for some bits of code from Asthosus used in my crafting blocks."
   },
   {
-    "repo": "kjeraganderr/endless-wars",
-    "internalName": "endless wars",
-    "name": "Endless Wars",
-    "version": "0.9.15",
-    "hidden": false,
-    "author": "Ganderr",
-    "lastUpdated": "2026-12-29T13:10:47Z",
-    "stars": 5,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "A mod focused around [#00ffb2] mixed tech![] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the [#8c6aa8]Dark Moon![]\n\nThe mixed tech part of this mod also rebalances [#a17de5] Serpulo [] contents, like Turrets and Units, to match [#feb380] Erekir's![]\n\nAs for the mod parts of the.. mod, it adds brand new stuff, mostly new units and power generation and factories for Erekir! Such as a Naval , Hovercraft and Support tech tree, focused on more or less hard sci-fi, more militaristic tech for aesthetic and lore reasons... What else to write? Plenty of WIP things, but i plan for the mod to include a wide gamma of scenarios and tilesets in such a way that playing the same schematics or thinking in a linear progress way just won't work. To overcome, you must adapt to the maps by using different blocks, variants, or.. your creativity.\n\n[#ff8e82]⚠ Please note that this mod is NOT for beginners, certain experience with the base game is required, such as pathfinding knowledge and tech trees. Also note, that this mod's planet, the Dark Moon, unlocks all Erekir and Serpulo tech for it's joint use with the mod's blocks, so if you wish to know the game to it's fullest, it's advised you stay in vanilla first.[]\n\n[#6e7080] Also note as a last warning that i, Gander, the mod author, for sections like JavaScript code and HJSON documentation, uses AI. However, for map design, concepts, units, balancing and the mod's art, I've done it all myself. If you don't like AI assisted mods, this is your chance to exit. If you don't mind.. Welcome![]"
-  },
-  {
     "repo": "redeagle0705/shinny-dustry",
     "internalName": "mshaders",
     "name": "Mindustry Shaders",
-    "version": "0.2.14",
+    "version": "0.2.15",
     "hidden": true,
     "author": "REDEagle0705, Claude",
-    "lastUpdated": "2026-12-29T16:06:02Z",
+    "lastUpdated": "2026-12-30T10:00:47Z",
     "stars": 5,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -4060,20 +4060,6 @@
     "description": "RU: Этот мод добавляет бесконечное количество новых заводов, турелей, юнитов и функций, которых вы ещё нигде не видели.\n\nENG: This mod adds an endless stream of new factories, turrets, units and features you've never seen before."
   },
   {
-    "repo": "justsharga/modar-sharga",
-    "internalName": "mod-ar",
-    "name": "Ark of Rebirth",
-    "version": "1.0",
-    "hidden": false,
-    "author": "sharga",
-    "lastUpdated": "2026-12-25T04:00:18Z",
-    "stars": 4,
-    "minGameVersion": "146",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
-  },
-  {
     "repo": "determination-wind/patchviewer",
     "internalName": "patchviewer",
     "name": "PatchViewer / 补丁查看器",
@@ -4150,12 +4136,26 @@
     "version": "0.1.4",
     "hidden": false,
     "author": "sonip362",
-    "lastUpdated": "2026-12-30T05:07:06Z",
+    "lastUpdated": "2026-12-30T09:55:35Z",
     "stars": 4,
     "minGameVersion": "136",
     "hasScripts": true,
     "hasJava": false,
     "description": "Endustry brings Minecraft's End dimension into Mindustry with natural Endore and Cyllium ores, Endoflurin pools, custom logistics, turrets, generators, and the playable Endreospore core unit."
+  },
+  {
+    "repo": "justsharga/modar-sharga",
+    "internalName": "mod-ar",
+    "name": "Ark of Rebirth",
+    "version": "1.0",
+    "hidden": false,
+    "author": "sharga",
+    "lastUpdated": "2026-12-30T10:16:47Z",
+    "stars": 4,
+    "minGameVersion": "146",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4914,20 +4914,6 @@
     "description": "Client-side translator for marked foreign-language Mindustry servers. / 标记外语服务器后自动翻译聊天的 Mindustry 客户端模组。"
   },
   {
-    "repo": "determination-wind/pinyinsearchsupport",
-    "internalName": "pinyinsearchsupport-dev",
-    "name": "PinyinSearchSupport / 拼音搜索支持",
-    "version": "2.3.2",
-    "hidden": true,
-    "author": "DeterMination",
-    "lastUpdated": "2026-12-18T12:19:13Z",
-    "stars": 3,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
-  },
-  {
     "repo": "idupe/delivarica-mod",
     "internalName": "delivarica-mod",
     "name": "Delivarica",
@@ -5024,6 +5010,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Quick bar + tabbed menu: help builders, build planner, auto mine, auto Heal, speed boost, anti-grief with rebuild, overlays, and user detection."
+  },
+  {
+    "repo": "determination-wind/pinyinsearchsupport",
+    "internalName": "pinyinsearchsupport-dev",
+    "name": "PinyinSearchSupport / 拼音搜索支持",
+    "version": "2.3.3",
+    "hidden": true,
+    "author": "DeterMination",
+    "lastUpdated": "2026-12-30T13:04:00Z",
+    "stars": 3,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6244,13 +6244,27 @@
     "description": "Голосовой чат для сетевой игры. Удерживайте ~ (Ё), чтобы говорить. Кнопка меняется в настройках. Услышат только игроки, у которых тоже стоит этот мод.\n\nОбщий канал слышат все игроки сервера с этим модом, он открытый. Частный канал работает по коду: игроки с одним кодом соединяются напрямую и могут узнать IP друг друга.\n\nVoice chat for multiplayer. Hold ~ to talk. Only players who have this mod can hear you. The public channel is open to everyone on the server with this mod. The private channel uses a shared code; its members connect directly and can learn each other's IP."
   },
   {
+    "repo": "meleych/modding-tools-melu",
+    "internalName": "modding-tools-melu",
+    "name": "Mod editor",
+    "version": "Build 5",
+    "hidden": false,
+    "author": "@Melushka_frr & Claude",
+    "lastUpdated": "2026-12-30T10:56:47Z",
+    "stars": 2,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "(Vibecoded)\nThis mod adds few tools what can help with modding"
+  },
+  {
     "repo": "akilis81x/fenadi",
     "internalName": "fenadi",
     "name": "Fenadi",
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2026-12-30T03:04:49Z",
+    "lastUpdated": "2026-12-30T13:05:04Z",
     "stars": 2,
     "minGameVersion": "154.1",
     "hasScripts": false,
@@ -8406,12 +8420,26 @@
     "version": "1.1",
     "hidden": true,
     "author": "Hy",
-    "lastUpdated": "2026-12-30T05:11:31Z",
+    "lastUpdated": "2026-12-30T07:58:33Z",
     "stars": 1,
     "minGameVersion": "160",
     "hasScripts": true,
     "hasJava": false,
     "description": "Hide duplicate schematics and empty tags in the schematics dialog. Display only, never deletes files."
+  },
+  {
+    "repo": "lainoy/erekir_fracture",
+    "internalName": "erekir-fracture",
+    "name": "Erekir Fracture",
+    "version": "1.1",
+    "hidden": true,
+    "author": "Lainoy",
+    "lastUpdated": "2026-12-30T11:15:01Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Bring back Fracture turret to the game"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10332,20 +10360,6 @@
     "description": "Will you bear witness to my dreams?"
   },
   {
-    "repo": "lainoy/erekir_fracture",
-    "internalName": "erekir-fracture",
-    "name": "Erekir Fracture",
-    "version": "1.0",
-    "hidden": true,
-    "author": "Lainoy",
-    "lastUpdated": "2026-12-29T10:52:25Z",
-    "stars": 0,
-    "minGameVersion": "154",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Bring back Fracture turret to the game"
-  },
-  {
     "repo": "slainecat/violas-assistant",
     "internalName": "violas-assistant",
     "name": "Viola's Assistant",
@@ -10374,20 +10388,6 @@
     "description": "names come later, please work for the love of god"
   },
   {
-    "repo": "ffw-99/notva",
-    "internalName": "notva",
-    "name": "Notva",
-    "version": "0.2",
-    "hidden": false,
-    "author": "FFW",
-    "lastUpdated": "2026-12-29T23:21:57Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
-  },
-  {
     "repo": "issenxiao/mindustry-mobile-tweaks",
     "internalName": "mobile-tweaks",
     "name": "Mobile Tweaks",
@@ -10400,5 +10400,47 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "移动端操作优化：单击建筑打开对应建造菜单；传送带折线拖动自动转向与遇障碍自动架桥；确认建造/拆除后退出对应模式；常驻修复按钮自动重建附近建筑；蓝图/待建任务长按拖拽。"
+  },
+  {
+    "repo": "ffw-99/notva",
+    "internalName": "notva",
+    "name": "Notva",
+    "version": "0.2",
+    "hidden": false,
+    "author": "FFW",
+    "lastUpdated": "2026-12-30T10:38:03Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
+  },
+  {
+    "repo": "foxitos/orbit-pvp",
+    "internalName": "orbit-pvp",
+    "name": "Orbit PvP",
+    "version": "1.1.2",
+    "hidden": false,
+    "author": "Orbit PvP",
+    "lastUpdated": "2026-12-30T11:16:02Z",
+    "stars": 0,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Host a persistent PvP planet in Mindustry. Travel between sectors, defend borders and supply your team. Invite Steam friends or join by IPv4."
+  },
+  {
+    "repo": "yanix48/erekir-assistant",
+    "internalName": "erekir-assistant",
+    "name": "Erekir Assistant",
+    "version": "1.0.0",
+    "hidden": false,
+    "author": "yanix48",
+    "lastUpdated": "2026-12-30T12:03:10Z",
+    "stars": 0,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A planning and construction assistant for Erekir."
   }
 ]
