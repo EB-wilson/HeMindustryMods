@@ -7,7 +7,7 @@
     "hidden": false,
     "author": "Yuria & Lao",
     "lastUpdated": "2026-12-27T11:49:22Z",
-    "stars": 662,
+    "stars": 663,
     "minGameVersion": "159.7",
     "hasScripts": false,
     "hasJava": true,
@@ -35,7 +35,7 @@
     "hidden": false,
     "author": "Catser",
     "lastUpdated": "2026-12-24T21:16:16Z",
-    "stars": 286,
+    "stars": 287,
     "minGameVersion": "156.2",
     "hasScripts": false,
     "hasJava": false,
@@ -202,7 +202,7 @@
     "version": "4.5.1",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2026-12-27T19:46:35Z",
+    "lastUpdated": "2026-12-30T19:03:07Z",
     "stars": 136,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -420,6 +420,20 @@
     "description": "A mod provide optimized ui and more utilities.\nMajor features:\n- ***In-Game Entity Information Components***: Provides various UI elements for game entities including units and blocks\n- ***Health & Status Indicators***: Displays real-time status (health, shields) above units and entities. When shield stacks exceed max health, multi-layer shields with stack counters are shown.\n- ***Attack Range Indicators***: Units and turrets now visualize their attack ranges as translucent areas. Processed boundaries emphasize combined team range contours to prevent visual clutter, with subtle pulsating animations and chromatic borders.\n- ***Functional Block Effect Range Indicators***: Devices like Mend Projectors, Overdrive Projectors, and unit repair stations display effect ranges with distinctive colors.\n- ***Enhanced Block Placement Panel***: A refined block selection panel integrating a quick item bar and standardized tool buttons.\n- ***The better Mod Manager and Mod Browser***: Reworked the Mods Manager and Mods Browser, now they looks more aesthetically pleasing and functional"
   },
   {
+    "repo": "mindustry-antigrief/installer",
+    "internalName": "fooinstaller",
+    "name": "Foo's Client Installer",
+    "version": "1.2.5",
+    "hidden": true,
+    "author": "foo, buthed010203",
+    "lastUpdated": "2026-03-12T20:50:04Z",
+    "stars": 62,
+    "minGameVersion": "136",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Simple mod to install Foo's client. Foo's client features hundreds of quality of life improvements to the mindustry experience while making as few compromises as possible."
+  },
+  {
     "repo": "liplum/multicrafterlib",
     "internalName": "multi-crafter",
     "name": "MultiCrafter Lib",
@@ -432,20 +446,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A Mindustry mod library for JSON and Javascript mods,\nincluding A crafter that supporting multiple recipes for items, fluids, power, and heat production.\nPlease check the repository below to learn more.\nWork on both v136 and v137."
-  },
-  {
-    "repo": "mindustry-antigrief/installer",
-    "internalName": "fooinstaller",
-    "name": "Foo's Client Installer",
-    "version": "1.2.5",
-    "hidden": true,
-    "author": "foo, buthed010203",
-    "lastUpdated": "2026-03-12T20:50:04Z",
-    "stars": 61,
-    "minGameVersion": "136",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Simple mod to install Foo's client. Foo's client features hundreds of quality of life improvements to the mindustry experience while making as few compromises as possible."
   },
   {
     "repo": "eyeofdarkness/flameout",
@@ -1011,10 +1011,10 @@
     "repo": "jojofr1/multicrafter",
     "internalName": "multicrafter",
     "name": "MultiCrafter",
-    "version": "1.5.4",
-    "hidden": true,
+    "version": "1.6.0",
+    "hidden": false,
     "author": "Jojo\n[gray]Original Author:[]\nLiplum\n[gray]Icon:[]\nPatou",
-    "lastUpdated": "2026-12-30T02:31:47Z",
+    "lastUpdated": "2026-12-30T19:19:33Z",
     "stars": 27,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -1568,6 +1568,20 @@
     "description": "Add wonderful contents for vanilla experience. For more info, please visit github page of this mod!\nVersion: 1.12.3\n\nDUE TO GAME VERSION MISMATCH, This version is using for v157!\nYou can get a older (v147 version) of this mod from github release."
   },
   {
+    "repo": "wantechfan/mindustry-cursed-bundles",
+    "internalName": "cursed-bundles",
+    "name": "Cursed Bundles",
+    "version": "1.13",
+    "hidden": true,
+    "author": "WantechFan",
+    "lastUpdated": "2026-11-19T15:58:02Z",
+    "stars": 14,
+    "minGameVersion": "136",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Changes every text ingame with cursed ones. Hand made by me. Please leave a star in my repository (by clicking the repo button) if you like the mod.\n\nThis mod also modifies ID bundle. If you want to make a cursed bundles on your language, [accent]click repo and start a pull request\n\nNote: If you're using iPhone or smth like that, download the mod from https://github.com/Wantechfan/mindustry-cursed-bundles/tree/usable-for-apple as the main mod uses scripts to modify other mod's texts.[]."
+  },
+  {
     "repo": "falkowitz/medieval-mindustry",
     "internalName": "mm",
     "name": "Medieval Mindustry",
@@ -1650,20 +1664,6 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Replaces every single musics ingame with some musics I (And the community) got.\nRequest your musics on discord.gg/rjQndaHGFu and let the community decide if it's good or not to be added."
-  },
-  {
-    "repo": "wantechfan/mindustry-cursed-bundles",
-    "internalName": "cursed-bundles",
-    "name": "Cursed Bundles",
-    "version": "1.13",
-    "hidden": true,
-    "author": "WantechFan",
-    "lastUpdated": "2026-11-19T15:58:02Z",
-    "stars": 13,
-    "minGameVersion": "136",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Changes every text ingame with cursed ones. Hand made by me. Please leave a star in my repository (by clicking the repo button) if you like the mod.\n\nThis mod also modifies ID bundle. If you want to make a cursed bundles on your language, [accent]click repo and start a pull request\n\nNote: If you're using iPhone or smth like that, download the mod from https://github.com/Wantechfan/mindustry-cursed-bundles/tree/usable-for-apple as the main mod uses scripts to modify other mod's texts.[]."
   },
   {
     "repo": "smolkeys/new-console-hardline",
@@ -2254,6 +2254,20 @@
     "description": "莉可丽丝的弹弹弹\n有点上头就做了，之前一直忘了"
   },
   {
+    "repo": "p101q/snowdustry",
+    "internalName": "snow",
+    "name": "Snowydustry",
+    "version": "2.0",
+    "hidden": false,
+    "author": "Mindustry [RU] inc.",
+    "lastUpdated": "2024-11-11T17:39:55Z",
+    "stars": 9,
+    "minGameVersion": "146",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "A fun mod for a fun New Year's event"
+  },
+  {
     "repo": "theserjio/advanceddatabase",
     "internalName": "advanced-database",
     "name": "Advanced DataBase",
@@ -2408,20 +2422,6 @@
     "description": "A to be produced mod"
   },
   {
-    "repo": "p101q/snowdustry",
-    "internalName": "snow",
-    "name": "Snowydustry",
-    "version": "2.0",
-    "hidden": false,
-    "author": "Mindustry [RU] inc.",
-    "lastUpdated": "2024-11-11T17:39:55Z",
-    "stars": 8,
-    "minGameVersion": "146",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "A fun mod for a fun New Year's event"
-  },
-  {
     "repo": "mythril382/thisthing",
     "internalName": "this-thing",
     "name": "This Thing",
@@ -2448,6 +2448,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A mod that adds logic components to the game, such as logic gates, wires and more."
+  },
+  {
+    "repo": "slava0135/seadustry",
+    "internalName": "seadustry",
+    "name": "Seadustry",
+    "version": "2.0",
+    "hidden": false,
+    "author": "Slava0135",
+    "lastUpdated": "2025-07-09T08:59:52Z",
+    "stars": 8,
+    "minGameVersion": "147",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Survive on sand island and expand by placing land on water around "
   },
   {
     "repo": "piggychu620/mindustryrandomplanet",
@@ -2658,20 +2672,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Explore a new planet, Keslomin, research new technology and master exotic forms of energy."
-  },
-  {
-    "repo": "slava0135/seadustry",
-    "internalName": "seadustry",
-    "name": "Seadustry",
-    "version": "2.0",
-    "hidden": false,
-    "author": "Slava0135",
-    "lastUpdated": "2025-07-09T08:59:52Z",
-    "stars": 7,
-    "minGameVersion": "147",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Survive on sand island and expand by placing land on water around "
   },
   {
     "repo": "samielxd/unitnamermod",
@@ -3108,20 +3108,6 @@
     "description": "A mod focused around [#00ffb2] mixed tech![] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the [#8c6aa8]Dark Moon![]\n\nThe mixed tech part of this mod also rebalances [#a17de5] Serpulo [] contents, like Turrets and Units, to match [#feb380] Erekir's![]\n\nAs for the mod parts of the.. mod, it adds brand new stuff, mostly new units and power generation and factories for Erekir! Such as a Naval , Hovercraft and Support tech tree, focused on more or less hard sci-fi, more militaristic tech for aesthetic and lore reasons... What else to write? Plenty of WIP things, but i plan for the mod to include a wide gamma of scenarios and tilesets in such a way that playing the same schematics or thinking in a linear progress way just won't work. To overcome, you must adapt to the maps by using different blocks, variants, or.. your creativity.\n\n[#ff8e82]⚠ Please note that this mod is NOT for beginners, certain experience with the base game is required, such as pathfinding knowledge and tech trees. Also note, that this mod's planet, the Dark Moon, unlocks all Erekir and Serpulo tech for it's joint use with the mod's blocks, so if you wish to know the game to it's fullest, it's advised you stay in vanilla first.[]\n\n[#6e7080] Also note as a last warning that i, Gander, the mod author, for sections like JavaScript code and HJSON documentation, uses AI. However, for map design, concepts, units, balancing and the mod's art, I've done it all myself. If you don't like AI assisted mods, this is your chance to exit. If you don't mind.. Welcome![]"
   },
   {
-    "repo": "oleksiy1409liut/oleksiysstuff",
-    "internalName": "oleksiyresprites",
-    "name": "Oleksiy's Stuff",
-    "version": "0.23",
-    "hidden": false,
-    "author": "oleskiy",
-    "lastUpdated": "2026-12-30T10:08:52Z",
-    "stars": 6,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\norganic farm may return in pollution library: mobile fix.\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.\nhow to play gerra: its suggested to use a pc or you might envounter file corruption, otherwise you dont need to research anything else. (useless info rn i deleted pollution related code)\nhow to play zemla: beat all of serpulo and maybe mechara too, its an optional planet that is good for its exotic resources.\nhow to use library of oleksia library on mobile: download multicrafter lib with it, if it forces you to download pollution library, download it and disable it after you got multiblock lib working."
-  },
-  {
     "repo": "newxaky/neowex",
     "internalName": "newex",
     "name": "NeoWex v1.0.58 T",
@@ -3134,6 +3120,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
+  },
+  {
+    "repo": "oleksiy1409liut/oleksiysstuff",
+    "internalName": "oleksiyresprites",
+    "name": "Oleksiy's Stuff",
+    "version": "0.23",
+    "hidden": false,
+    "author": "oleskiy",
+    "lastUpdated": "2026-12-30T18:15:00Z",
+    "stars": 6,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\norganic farm may return in pollution library: mobile fix.\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.\nhow to play gerra: its suggested to use a pc or you might envounter file corruption, otherwise you dont need to research anything else. (useless info rn i deleted pollution related code)\nhow to play zemla: beat all of serpulo and maybe mechara too, its an optional planet that is good for its exotic resources.\nhow to use library of oleksia library on mobile: download multicrafter lib with it, if it forces you to download pollution library, download it and disable it after you got multiblock lib working."
   },
   {
     "repo": "redstonneur1256/mindustry-modlib",
@@ -4074,34 +4074,6 @@
     "description": "Native database and quick before/after diff viewer for Mindustry datapatches. / 保持原版数据库显示的数据补丁与快捷差异查看器。"
   },
   {
-    "repo": "oleksiy1409liut/periodic-overhaul",
-    "internalName": "periodic",
-    "name": "[P]eri[O]di[C] [O]verh[Au]l",
-    "version": "0.14",
-    "hidden": false,
-    "author": "oleksiy, credits to polish subfarm for some sprites",
-    "lastUpdated": "2026-12-28T19:46:21Z",
-    "stars": 4,
-    "minGameVersion": "150",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
-  },
-  {
-    "repo": "bowen-h0/mindustry-mod-cryon",
-    "internalName": "cryon",
-    "name": "Project Farstar (Cryon)",
-    "version": "28.0.0",
-    "hidden": false,
-    "author": "Bowen-H0",
-    "lastUpdated": "2026-12-28T23:05:35Z",
-    "stars": 4,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Project Farstar (formerly Cryon Mod) is an expansion that takes you to brand new planets.\n\nThe first planet, Cryon, is a frozen world. You can carry resources to other sectors, just like in Serpulo.\n\nOver 100+ new pieces of content! Including new ores, new machines, and new units.\n\nDevelopment progress:\n- Cryon: main campaign is complete, and more content is still in development.\n- Aravis: new planet, in development.\n\n\nThanks for playing this mod!\nFeel free to report issues or suggest ideas: github bowen-H0\n\nSupported languages: English / 中文\n\nNote: This mod was renamed from \"Cryon Mod\" to \"Project Farstar\". Your saves are safe.\n\n远星计划（原名 Cryon Mod）是一个带你前往全新星球的拓展模组。\n\n第一颗星球 Cryon 是一个冰封世界。和 塞普罗 一样,你可以把资源带到其他区块。\n\n超过 100+ 种全新内容!包括新的矿石、新的机器和新的单位。\n\n开发进度:\n- Cryon:主线战役已完成,更多内容仍在开发中。\n- Aravis:全新星球,开发中。\n\n\n感谢你游玩本模组!\n欢迎反馈问题或提出建议:github bowen-H0\n\n支持语言:English / 中文\n\n注意:本模组已从 \"Cryon Mod\" 更名为 \"Project Farstar\"。你的存档不会受到影响。\n\n\nContributors:\nLSK133\nGary\nDark V（贴图）\n"
-  },
-  {
     "repo": "pavlikx2chok/virtualscreener",
     "internalName": "virtual-screener",
     "name": "Virtual Screener",
@@ -4130,20 +4102,6 @@
     "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
   },
   {
-    "repo": "sonip362/endustry",
-    "internalName": "endustry",
-    "name": "Endustry",
-    "version": "0.1.4",
-    "hidden": false,
-    "author": "sonip362",
-    "lastUpdated": "2026-12-30T09:55:35Z",
-    "stars": 4,
-    "minGameVersion": "136",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Endustry brings Minecraft's End dimension into Mindustry with natural Endore and Cyllium ores, Endoflurin pools, custom logistics, turrets, generators, and the playable Endreospore core unit."
-  },
-  {
     "repo": "justsharga/modar-sharga",
     "internalName": "mod-ar",
     "name": "Ark of Rebirth",
@@ -4156,6 +4114,48 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
+  },
+  {
+    "repo": "sonip362/endustry",
+    "internalName": "endustry",
+    "name": "Endustry",
+    "version": "0.1.4",
+    "hidden": false,
+    "author": "sonip362",
+    "lastUpdated": "2026-12-30T17:21:01Z",
+    "stars": 4,
+    "minGameVersion": "136",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Endustry brings Minecraft's End dimension into Mindustry with natural Endore and Cyllium ores, Endoflurin pools, custom logistics, turrets, generators, and the playable Endreospore core unit."
+  },
+  {
+    "repo": "bowen-h0/mindustry-mod-cryon",
+    "internalName": "cryon",
+    "name": "Cryon'Sun",
+    "version": "40.0.0",
+    "hidden": false,
+    "author": "Bowen-H0",
+    "lastUpdated": "2026-12-30T18:58:39Z",
+    "stars": 4,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Development status: Development stopped\nContributors:\nLSK133\nGary\nDark V\n"
+  },
+  {
+    "repo": "oleksiy1409liut/periodic-overhaul",
+    "internalName": "periodic",
+    "name": "[P]eri[O]di[C] [O]verh[Au]l",
+    "version": "0.14",
+    "hidden": false,
+    "author": "oleksiy, credits to polish subfarm for some sprites",
+    "lastUpdated": "2026-12-30T20:28:37Z",
+    "stars": 4,
+    "minGameVersion": "150",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4928,20 +4928,6 @@
     "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
   },
   {
-    "repo": "momiji142857/momijicrafterlib",
-    "internalName": "momiji-lib",
-    "name": "MomijiLib",
-    "version": "1.7.3",
-    "hidden": false,
-    "author": "[sky]Momiji142857[white]",
-    "lastUpdated": "2026-12-28T16:54:31Z",
-    "stars": 3,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "磨米机库.\n2026-11-02"
-  },
-  {
     "repo": "penguip/a-mindustry-mod",
     "internalName": "beepdustry",
     "name": "BEEPDUSTRY",
@@ -4954,20 +4940,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
-  },
-  {
-    "repo": "trmuhittin/mindtranslator",
-    "internalName": "mindtranslator",
-    "name": "MindTranslator",
-    "version": "2.5.1",
-    "hidden": true,
-    "author": "LunarNetwork",
-    "lastUpdated": "2026-12-29T20:22:59Z",
-    "stars": 3,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the draggable logo button."
   },
   {
     "repo": "alexban01/depthustry",
@@ -5024,6 +4996,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Type pinyin in search fields to match Chinese names. / 在搜索框输入拼音匹配中文项。"
+  },
+  {
+    "repo": "momiji142857/momijicrafterlib",
+    "internalName": "momiji-lib",
+    "name": "MomijiLib",
+    "version": "2.0.0",
+    "hidden": false,
+    "author": "[sky]Momiji142857[white]",
+    "lastUpdated": "2026-12-30T16:59:02Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "磨米机库.\n2026-12-28"
+  },
+  {
+    "repo": "trmuhittin/mindtranslator",
+    "internalName": "mindtranslator",
+    "name": "MindTranslator",
+    "version": "2.5.4",
+    "hidden": true,
+    "author": "LunarNetwork",
+    "lastUpdated": "2026-12-30T19:30:15Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the draggable logo button."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6264,7 +6264,7 @@
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2026-12-30T13:05:04Z",
+    "lastUpdated": "2026-12-30T14:22:26Z",
     "stars": 2,
     "minGameVersion": "154.1",
     "hasScripts": false,
@@ -8428,18 +8428,46 @@
     "description": "Hide duplicate schematics and empty tags in the schematics dialog. Display only, never deletes files."
   },
   {
+    "repo": "foxitos/orbit-pvp",
+    "internalName": "orbit-pvp",
+    "name": "Orbit PvP",
+    "version": "1.1.2",
+    "hidden": false,
+    "author": "Orbit PvP",
+    "lastUpdated": "2026-12-30T11:16:02Z",
+    "stars": 1,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Host a persistent PvP planet in Mindustry. Travel between sectors, defend borders and supply your team. Invite Steam friends or join by IPv4."
+  },
+  {
     "repo": "lainoy/erekir_fracture",
     "internalName": "erekir-fracture",
     "name": "Erekir Fracture",
     "version": "1.1",
     "hidden": true,
     "author": "Lainoy",
-    "lastUpdated": "2026-12-30T11:15:01Z",
+    "lastUpdated": "2026-12-30T16:53:41Z",
     "stars": 1,
     "minGameVersion": "154",
     "hasScripts": true,
     "hasJava": false,
     "description": "Bring back Fracture turret to the game"
+  },
+  {
+    "repo": "lainoy/erekir_processor",
+    "internalName": "advanced-processor",
+    "name": "Erekir Processor",
+    "version": "1.0",
+    "hidden": false,
+    "author": "Lainoy",
+    "lastUpdated": "2026-12-30T18:30:44Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Adds a processor to erekir."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10416,20 +10444,6 @@
     "description": "Ru: Новая планета, придуманная моим другом :) \nЭта планета богата ресурсами, но вам придётся постараться, чтобы их добыть.\n\nEng: A new planet, invented by my friend :)\nThis planet is rich in resources, but you will have to work hard to get them."
   },
   {
-    "repo": "foxitos/orbit-pvp",
-    "internalName": "orbit-pvp",
-    "name": "Orbit PvP",
-    "version": "1.1.2",
-    "hidden": false,
-    "author": "Orbit PvP",
-    "lastUpdated": "2026-12-30T11:16:02Z",
-    "stars": 0,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Host a persistent PvP planet in Mindustry. Travel between sectors, defend borders and supply your team. Invite Steam friends or join by IPv4."
-  },
-  {
     "repo": "yanix48/erekir-assistant",
     "internalName": "erekir-assistant",
     "name": "Erekir Assistant",
@@ -10442,5 +10456,33 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A planning and construction assistant for Erekir."
+  },
+  {
+    "repo": "teku-191/eactorio",
+    "internalName": "ei-core",
+    "name": "E星工厂-Eactorio",
+    "version": "EI0.8.6",
+    "hidden": false,
+    "author": "teku191-佰玖拾壹(主要)",
+    "lastUpdated": "2026-12-30T20:01:30Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "模组兼容性警告：本模组对于混合模组的兼容性较差，很可能与大部分主流模组都不兼容，非常不建议同时开启其他模组(尤其是修改过原版数据的模组，如饱和火力)，在你打算混合多模组游玩之前，请务必先备份好你的存档！我们不对因此行为而发生的任何问题承担任何责任。\n“哎呀我去这个苏醒怎么这么坏啊”\n模组版本:开放测试版\n当前适配游戏版本：160~160.7\n\n本模组让原版战役中两颗星球的科技互相兼容了，你可以在赛普罗游玩埃里克尔的内容，也可以反过来在埃里克尔游玩赛普罗的内容，并且添加了一些工厂来让玩家可以在所在星球上生产另一星球的物品\n模组还修改，优化了大量原版的数值与机制，同时加入了一些新内容\n注意：因为模组修改了大量原版数据，所以大部分原版的蓝图可能无法在启用模组后正常工作\n还有就是 不要混淆模组数据与原版数据！！！也不要去其他模组群等地方跳脸！！！我们不对你的跳脸行为造成的后果承担任何责任\n模组直流群：866394576\n加群可第一时间获得模组最新版以及未来的更新计划等，还有群u可以陪你联机打游戏\n模组更新日志会发布在https://b23.tv/7dwNwzv 的Eactorio E星工厂 合集，你可以在那里了解到最新版本更新了什么内容(以及作者怎么发癫)\n\n部分Java功能来自大佬Momiji142857，详情见github上的Momiji142857/MomijiCrafterLib\n如果可以的话就去github上给ta点几个star叭\n\n捐赠致谢名单:Redstone Flux-捐赠30\n刘某-捐赠27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头-捐赠10\n玄猫-捐赠60\n\n致谢名单：\nMomiji142857-提供部分Java技术支持-“在幻想乡也能写Java吗？”\nguiY某人-提供自定义核心数据库前置模组-“故事要从这里说起”\n刘某-在提出大量平衡性建议与bug反馈的同时还制作了许多模组蓝图-“真正的模组玩家”\n玄猫-为本模组开发了扩展模组-“子程序了”\nDeepSeek-V4.1-帮助开发Java内容-“AI太好用了你知道吗”\n\n以及屏幕前的你\n\n\nCan't understand Chinese? Then look below!\nMod Compatibility Warning: This mod has poor compatibility with mixed mod setups and is very likely incompatible with most mainstream mods. We strongly advise against enabling other mods at the same time (especially mods that modify vanilla data, such as SaturationFirepower). Before you plan to play with multiple mods together, be sure to back up your saves! We accept no responsibility for any issues caused by doing so.\nMod Version: Open Beta\nCurrently compatible game version: 160~160.7\nThis mod makes the technologies of the two planets in the vanilla campaign compatible with each other. You can play erekir content on serpulo, and vice versa — play serpulo content on erekir. It also adds some factories so that players can produce items from the other planet on their current planet.\nThe mod also modifies and optimizes a large amount of vanilla stats and mechanics, while adding some new content.\nNote: Because the mod modifies a large amount of vanilla data, most vanilla blueprints may not work properly after enabling the mod.\nMod ''DC'' Group(There was supposed to be a Chinese pun joke here, but... you know.): 866394576 (Honestly, I'm not even sure if you can join this QQ group)\nJoining the group lets you get the latest version of the mod and future update plans first, and group members can also play multiplayer games with you.\nThe mod changelog will be posted in the ' Eactorio E星工厂 ' collection at https://b23.tv/7dwNwzv, where you can learn what's new in the latest version.\n\nSome Java features come from another developer, Momiji142857; see Momiji142857/MomijiCrafterLib on GitHub for details.\nIf you can, go give him a few stars on GitHub.\n\nDonation Acknowledgments: Redstone Flux - donated 30\n刘某 - donated 27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头 - donated 10\n玄猫 - donated 60\n\nAcknowledgments:\nMomiji142857 - provided some Java technical support - Can you even write Java in Gensokyo?\nguiY某人 - provided the prerequisite mod AdaptiveCoreDatabase - The story starts here\n刘某 - while providing a large number of balance suggestions and bug reports, also created many mod blueprints - A true mod player\n玄猫 - developed an expansion mod for this mod - Subroutine\nDeepSeek-V4.1 - helped develop Java content - AI is so useful, you know?\n\nAnd you, the one looking at the screen."
+  },
+  {
+    "repo": "toiter120-hash/client-arf",
+    "internalName": "client-arf",
+    "name": "Client-Arf",
+    "version": "1.6.0",
+    "hidden": true,
+    "author": "Client-Arf",
+    "lastUpdated": "2026-12-30T20:18:21Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Клиентский Java-мод для Mindustry v8 с оверлеями, автоматизацией, антигрифом, поиском логики и переводчиком чата по мотивам AbyssOfStarlight/mindustry-client."
   }
 ]
