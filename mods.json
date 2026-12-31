@@ -510,7 +510,7 @@
     "version": "2.1.3.6",
     "hidden": false,
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2026-12-29T13:42:47Z",
+    "lastUpdated": "2026-12-31T07:07:55Z",
     "stars": 56,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -1708,20 +1708,6 @@
     "description": "The mod is about underwater campaign and more. \n[#4b457a]You're going TOO DEEP to come back[white] \n\nSpecial thanks to: \n [#ef75ff]Cirrusisakey (c4anide) - for many things[white] \n [#ffb969]AnDashik - some help[white] \n [#ff3d61]Skifor - some sounds[white] \n [#d488db]Scp Solverion - music[white]"
   },
   {
-    "repo": "huanxefh/lovecraftian-library-java",
-    "internalName": "lovec",
-    "name": "Lovecraftian Library",
-    "version": "101.6",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-26T16:49:40Z",
-    "stars": 13,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
-    "hasJava": true,
-    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
-  },
-  {
     "repo": "jababadev/jababarium",
     "internalName": "jababarium",
     "name": "Jababarium",
@@ -1748,6 +1734,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A new era of industry: deep chemical engineering, advanced materials and expanded warfare."
+  },
+  {
+    "repo": "huanxefh/lovecraftian-library-java",
+    "internalName": "lovec",
+    "name": "Lovecraftian Library",
+    "version": "101.6",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2026-12-31T04:41:31Z",
+    "stars": 13,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": true,
+    "description": "A JavaScript-based library for my other mods.\n\nMain features:\n- JS approach to class and interface.\n- Content template for method inheritance and mixing, along with more powerful `extend` methods.\n- Multi-crafters.\n- QOL functionalities like recipe dictionary, health bar and damage splash text."
   },
   {
     "repo": "bloody-ocean/bloodyvisual",
@@ -3108,20 +3108,6 @@
     "description": "A mod focused around [#00ffb2] mixed tech![] Currently WIP, this mod puts you in the shoes of Malis after the Erekir defeat to explore and uncover the old ruins of the unnamed world, the [#8c6aa8]Dark Moon![]\n\nThe mixed tech part of this mod also rebalances [#a17de5] Serpulo [] contents, like Turrets and Units, to match [#feb380] Erekir's![]\n\nAs for the mod parts of the.. mod, it adds brand new stuff, mostly new units and power generation and factories for Erekir! Such as a Naval , Hovercraft and Support tech tree, focused on more or less hard sci-fi, more militaristic tech for aesthetic and lore reasons... What else to write? Plenty of WIP things, but i plan for the mod to include a wide gamma of scenarios and tilesets in such a way that playing the same schematics or thinking in a linear progress way just won't work. To overcome, you must adapt to the maps by using different blocks, variants, or.. your creativity.\n\n[#ff8e82]⚠ Please note that this mod is NOT for beginners, certain experience with the base game is required, such as pathfinding knowledge and tech trees. Also note, that this mod's planet, the Dark Moon, unlocks all Erekir and Serpulo tech for it's joint use with the mod's blocks, so if you wish to know the game to it's fullest, it's advised you stay in vanilla first.[]\n\n[#6e7080] Also note as a last warning that i, Gander, the mod author, for sections like JavaScript code and HJSON documentation, uses AI. However, for map design, concepts, units, balancing and the mod's art, I've done it all myself. If you don't like AI assisted mods, this is your chance to exit. If you don't mind.. Welcome![]"
   },
   {
-    "repo": "newxaky/neowex",
-    "internalName": "newex",
-    "name": "NeoWex v1.0.58 T",
-    "version": "v1.0.58",
-    "hidden": false,
-    "author": "XakyW56",
-    "lastUpdated": "2026-12-30T12:36:22Z",
-    "stars": 6,
-    "minGameVersion": "157",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
-  },
-  {
     "repo": "oleksiy1409liut/oleksiysstuff",
     "internalName": "oleksiyresprites",
     "name": "Oleksiy's Stuff",
@@ -3134,6 +3120,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "random additional stuff in the game, beta versions only, credits: nadir(twcash), small gubby(wolfsplays), gander(ganderr)\norganic farm may return in pollution library: mobile fix.\nhow to play mechara: you should atleats beat frozen forest or craters in serpulo and research everything there, without that a lot of progression will be hard and impossible.\nhow to play gerra: its suggested to use a pc or you might envounter file corruption, otherwise you dont need to research anything else. (useless info rn i deleted pollution related code)\nhow to play zemla: beat all of serpulo and maybe mechara too, its an optional planet that is good for its exotic resources.\nhow to use library of oleksia library on mobile: download multicrafter lib with it, if it forces you to download pollution library, download it and disable it after you got multiblock lib working."
+  },
+  {
+    "repo": "newxaky/neowex",
+    "internalName": "newex",
+    "name": "NeoWex v1.0.58 T",
+    "version": "v1.0.58",
+    "hidden": false,
+    "author": "XakyW56",
+    "lastUpdated": "2026-12-31T04:49:13Z",
+    "stars": 6,
+    "minGameVersion": "157",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "...\nÝ tưởng xây dựng 1 thế lực nhỏ ngoài không gian vũ trụ xa xôi.>> Các thành viên đội viễn chinh vô tình trôi dạt tới vũ trụ Mindustry này :o<<\n...\n    >>> Xem các thông tin chỉnh sửa cân bằng tại trang Github của tôi bằng cách nhấn vào nút >Repo<>Kho lưu trữ< bên dưới <<<"
   },
   {
     "repo": "redstonneur1256/mindustry-modlib",
@@ -3360,20 +3360,6 @@
     "description": "Aming to make the client a bit better for casting! with ease of use, simplicity and elegance in mind \n \n Java rewrite of 'JiroCab/Caster-Ui' which was based off 'Ferlern/extended-UI' \nconflicts with 'Ferlern/extended-UI'  \n\nPLEASE DON'T THIS FOR AN ADVANTAGE IN PVP THANKS"
   },
   {
-    "repo": "youming66681/magic",
-    "internalName": "magic",
-    "name": "幻境/magical",
-    "version": "0.21",
-    "hidden": false,
-    "author": "幻境模组制作团队",
-    "lastUpdated": "2026-12-02T12:24:40Z",
-    "stars": 5,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "幻境永无止境\n模组交流群：470748556\n密码：2023730\n服务器:103.40.14.91:42275\n备用:114.66.28.186:45689"
-  },
-  {
     "repo": "nosbhghggg/jump-line-color",
     "internalName": "logic-assist",
     "name": "Logic Assist",
@@ -3388,18 +3374,18 @@
     "description": "Logic editor enhancements: jump-line coloring, box select and batch editing, colored scrollbar navigation, JUMP navigation, label copy, and a responsive variable panel with ellipsis and click-to-copy. 逻辑编辑器增强：按目标为跳转线着色、框选与批量编辑、彩色滚动条导航、JUMP 快速定位、标签复制，以及支持省略显示和点击复制的自适应变量面板。"
   },
   {
-    "repo": "pil1234567890987654321-prog/erekir-unknown-signal",
-    "internalName": "erekir-lost-sectors",
-    "name": "Erekir: Unknown Signal",
-    "version": "v1.1",
-    "hidden": false,
-    "author": "Retro_Seek & Zyruh",
-    "lastUpdated": "2026-12-14T18:34:42Z",
+    "repo": "colorgarden/campaignserverside",
+    "internalName": "campaign server side",
+    "name": "Campaign Server Side",
+    "version": "1.0.0",
+    "hidden": true,
+    "author": "CampaignServerSide",
+    "lastUpdated": "2026-12-11T17:25:39Z",
     "stars": 5,
     "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "[#ff3030]// SIGNAL LOG //[]\n\n[#9b9b9b]Origin:[] [#ff0000]UNDETERMINED[]\n[#9b9b9b]Source:[] [#ff3030]UNKNOWN[]\n[#9b9b9b]Classification:[] [#ff8a24]UNIDENTIFIED[]\n\n[#e0e0e0]Something has appeared beyond the known territories of Erekir.[]\n\n[#ff8a24]New sectors have been discovered.[]\n[#00d9ff]Unfamiliar environments have been recorded.[]\n[#00d9ff]Unknown anomalies have been detected.[]\n\n[#e0e0e0]Explore the forgotten regions of [#ff8a24]Erekir[],\nuncover the secrets hidden within its uncharted sectors,\nand follow the signal to discover what lies beyond the known frontier.[]\n\n[#ff8a24]NEW TECHNOLOGIES DETECTED[]\n\n[#00d9ff]• New blocks[]\n[#00d9ff]• New turrets[]\n[#00d9ff]• New resources and technologies[]\n[#00d9ff]• New sectors to explore[]\n[#00d9ff]• New units to create[]\n\n[#ff3030]WARNING:[]\n[#cfcfcf]The source remains unidentified.[]\n[#cfcfcf]The signal is still active.[]\n\n[#777777]Proceed with caution.[]\n\n\n[#8a8a8a]Languages:[] [#00d9ff]English[], [#ff8a24]Russian[]"
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands."
   },
   {
     "repo": "ion7274/minduntm",
@@ -3456,6 +3442,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the draggable logo button."
+  },
+  {
+    "repo": "pil1234567890987654321-prog/erekir-unknown-signal",
+    "internalName": "erekir-lost-sectors",
+    "name": "Erekir: Unknown Signal",
+    "version": "v1.2",
+    "hidden": false,
+    "author": "Retro_Seek & Zykuh",
+    "lastUpdated": "2026-12-31T09:04:47Z",
+    "stars": 5,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "[#ff3030]// SIGNAL LOG //[]\n\n[#9b9b9b]Origin:[] [#ff0000]UNDETERMINED[]\n[#9b9b9b]Source:[] [#ff3030]UNKNOWN[]\n[#9b9b9b]Classification:[] [#ff8a24]UNIDENTIFIED[]\n\n[#e0e0e0]Something has appeared beyond the known territories of Erekir.[]\n\n[#ff8a24]New sectors have been discovered.[]\n[#00d9ff]Unfamiliar environments have been recorded.[]\n[#00d9ff]Unknown anomalies have been detected.[]\n\n[#e0e0e0]Explore the forgotten regions of [#ff8a24]Erekir[],\nuncover the secrets hidden within its uncharted sectors,\nand follow the signal to discover what lies beyond the known frontier.[]\n\n[#ff8a24]NEW TECHNOLOGIES DETECTED[]\n\n[#00d9ff]• New blocks[]\n[#00d9ff]• New turrets[]\n[#00d9ff]• New resources and technologies[]\n[#00d9ff]• New sectors and planet to explore[]\n\n[#ff3030]WARNING:[]\n[#cfcfcf]The source remains unidentified.[]\n[#cfcfcf]The signal is still active.[]\n\n[#777777]Proceed with caution.[]\n\n\n[#8a8a8a]Languages:[] [#00d9ff]English[], [#ff8a24]Russian[]"
+  },
+  {
+    "repo": "youming66681/magic",
+    "internalName": "magic",
+    "name": "幻境/magical",
+    "version": "0.21",
+    "hidden": false,
+    "author": "幻境模组制作团队",
+    "lastUpdated": "2026-12-31T09:39:40Z",
+    "stars": 5,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "幻境永无止境\n模组交流群：470748556\n密码：2023730\n服务器:103.40.14.91:42275\n备用:114.66.28.186:45689"
   },
   {
     "repo": "koctz34/canvases",
@@ -3990,20 +4004,6 @@
     "description": "[#ffffff] Sta[][#e6e6e6]rlight[] [#b3b3b3]Hybrid Mapmaking Toolkit[] []\n\n[#cccccc]A hybrid editor combining advanced map generators, terrain editing utilities, visual tools, and workflow features inspired by Map Filter Ext, Testing Utilities, and Better Terrain Gen v2.[]\n\n[#ffffff]Maps made with Starlight remain[] [#b3b3b3]compatible with the original game.[]\n\n[#ffffff] Fea[][#cccccc]tures[]:[]\n\n[#ffffff]- Adv[][#e6e6e6]anced[] [#808080]Generators[] [#666666] -[]\n\n[#b3b3b3]Procedural terrain tools with noise, octaves, falloff, tilt, and distortion controls; water generation with shallow-water, shoal, and depth-warp options; ruin scatter and structured ruins with rooms, corridors, and step controls; and block rotation tools.[]\n\n[#ffffff]- Ter[][#e6e6e6]rain[] [#808080]Editing and Clipboard[] [#666666] -[]\n\n[#b3b3b3]Select, copy, cut, paste, rotate, and flip terrain regions. Save and reuse terrain schemes, use rectangular or shaped brushes, edit cliffs, draw strict 45-degree lines, and work with terrain-focused erase and editing tools.[]\n\n[#ffffff]- Map[][#e6e6e6]Art[], [#808080]Stencils and Image Tools[] [#666666] -[]\n\n[#b3b3b3]Convert images into map terrain or colored-block structures. Place translucent reference stencils over the map to trace or recreate artwork with precision.[]\n\n[#ffffff]- Map[][#e6e6e6]Utilities[] and Editor Workflow[] [#666666] -[]\n\n[#b3b3b3]Additional map-editor utilities and workflow enhancements, including extended editing controls and tools adapted from the UpperUi and Testing Utilities concepts.[]\n\n[#ffffff]- Map[][#e6e6e6]Filter Tools[] [#666666] -[]\n\n[#b3b3b3]Filter and map inspection features based on the Map Filter Ext concept, integrated into the hybrid toolkit.[]\n\n[#ffffff]- Rem[][#e6e6e6]oved Size Limits[] [#666666] -[]\n\n[#b3b3b3]The built-in map-size unlocker removes standard minimum and maximum size restrictions when creating maps.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] Гиб[][#e6e6e6]ридный[] [#b3b3b3]Инструментарий Карт[] []\n\n[#cccccc]Starlight объединяет генераторы карт, инструменты редактирования рельефа, визуальные утилиты и функции рабочего процесса. Вдохновлён и объединяет идеи Map Filter Ext, Testing Utilities и Better Terrain Gen v2.[]\n\n[#ffffff]Карты Starlight[] [#b3b3b3]совместимы с оригинальной игрой.[]\n\n[#ffffff] Возможности:[]\n\n[#ffffff]- Про[][#e6e6e6]двинутые генераторы[] [#808080] -[]\n\n[#b3b3b3]Процедурная генерация рельефа с настройками шума, октав, спада, наклона и искажения; генерация воды с мелководьем, отмелями и искривлением глубины; разброс руин и создание структур с комнатами, коридорами и настройкой шагов; инструменты вращения блоков.[]\n\n[#ffffff]- Ред[][#e6e6e6]актирование рельефа и буфер[] [#808080] -[]\n\n[#b3b3b3]Выделение, копирование, вырезание, вставка, поворот и отражение участков рельефа. Сохранение и повторное использование схем рельефа, прямоугольные и фигурные кисти, редактор скал, линии строго под 45 градусов и инструменты работы с рельефом.[]\n\n[#ffffff]- Мап[][#e6e6e6] арты, трафареты и изображения[] [#808080] -[]\n\n[#b3b3b3]Преобразование изображений в рельеф карты или структуры из цветных блоков. Полупрозрачные трафареты поверх карты помогают точно переносить и обводить изображения.[]\n\n[#ffffff]- Ут[][#e6e6e6]илиты и улучшения редактора[] [#808080] -[]\n\n[#b3b3b3]Дополнительные инструменты и улучшения рабочего процесса редактора карт, включая функции на основе идей UpperUi и Testing Utilities.[]\n\n[#ffffff]- Фи[][#e6e6e6]льтры карты[] [#808080] -[]\n\n[#b3b3b3]Инструменты фильтрации и анализа карты на основе концепции Map Filter Ext, интегрированные в общий гибридный набор инструментов.[]\n\n[#ffffff]- Сня[][#e6e6e6]тие ограничений размера[] [#808080] -[]\n\n[#b3b3b3]Встроенный модуль разблокировки снимает стандартные ограничения минимального и максимального размера создаваемых карт.[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff] 高级[][#e6e6e6]地图编辑器[] [#b3b3b3]混合工具集[] []\n\n[#cccccc]Starlight 是一款混合地图编辑工具，整合高级地图生成器、地形编辑、视觉工具与编辑流程功能。灵感及部分功能概念来自 Map Filter Ext、Testing Utilities 和 Better Terrain Gen v2。[]\n\n[#ffffff]使用 Starlight 创建的地图[] [#b3b3b3]与原版游戏兼容。[]\n\n[#ffffff] 功能介绍：[]\n\n[#ffffff]- 高级生成器[] [#808080] -[]\n\n[#b3b3b3]程序化地形生成，提供噪声、八度、衰减、倾斜和扭曲参数；水域生成支持浅水、浅滩和深度扭曲；废墟散布与带房间、走廊及步进参数的结构生成；方块旋转工具。[]\n\n[#ffffff]- 地形编辑与剪贴板[] [#808080] -[]\n\n[#b3b3b3]支持地形区域选择、复制、剪切、粘贴、旋转和翻转。可保存并复用地形方案，使用矩形及形状画笔、悬崖编辑器、严格45度直线和专用地形编辑工具。[]\n\n[#ffffff]- 地图绘图、模板与图像工具[] [#808080] -[]\n\n[#b3b3b3]将图像转换为地图地形或彩色方块结构，并通过半透明参考模板辅助精准绘制。[]\n\n[#ffffff]- 编辑器扩展工具[] [#808080] -[]\n\n[#b3b3b3]整合额外地图编辑工具与流程优化功能，包含基于 UpperUi 和 Testing Utilities 概念的扩展能力。[]\n\n[#ffffff]- 地图过滤工具[] [#808080] -[]\n\n[#b3b3b3]整合基于 Map Filter Ext 概念的地图过滤及检查功能，融入统一的混合工具集。[]\n\n[#ffffff]- 解除地图尺寸限制[] [#808080] -[]\n\n[#b3b3b3]内置解锁功能移除创建地图时的标准最小与最大尺寸限制。[]\n\n[#ffffff]───────[][#e6e6e6]───────[][#b3b3b3]───  ───[][#808080]───────[][#4d4d4d]───────[]\n\n[#ffffff]⚠ Glory to VI — Brothers and Sisters! []"
   },
   {
-    "repo": "colorgarden/campaignserverside",
-    "internalName": "campaign server side",
-    "name": "Campaign Server Side",
-    "version": "1.0.0",
-    "hidden": true,
-    "author": "CampaignServerSide",
-    "lastUpdated": "2026-12-11T17:25:39Z",
-    "stars": 4,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Runs the Mindustry campaign on a dedicated server: sector loading/saving, admin sector switching and admin research commands."
-  },
-  {
     "repo": "florfir/md-proxy",
     "internalName": "md-proxy",
     "name": "Proxy Mod",
@@ -4130,20 +4130,6 @@
     "description": "Ark Of Rebirth or mod-AR is a mod that aim to extend the campaign by adding two more additional planets,now with comete reworks and resprites. Please note that the campaign is not tested yet after the rework and may not be playable."
   },
   {
-    "repo": "sonip362/endustry",
-    "internalName": "endustry",
-    "name": "Endustry",
-    "version": "0.1.4",
-    "hidden": false,
-    "author": "sonip362",
-    "lastUpdated": "2026-12-30T17:21:01Z",
-    "stars": 4,
-    "minGameVersion": "136",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Endustry brings Minecraft's End dimension into Mindustry with natural Endore and Cyllium ores, Endoflurin pools, custom logistics, turrets, generators, and the playable Endreospore core unit."
-  },
-  {
     "repo": "bowen-h0/mindustry-mod-cryon",
     "internalName": "cryon",
     "name": "Cryon'Sun",
@@ -4170,6 +4156,20 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
+  },
+  {
+    "repo": "sonip362/endustry",
+    "internalName": "endustry",
+    "name": "Endustry",
+    "version": "0.1.5",
+    "hidden": false,
+    "author": "sonip362",
+    "lastUpdated": "2026-12-31T07:35:55Z",
+    "stars": 4,
+    "minGameVersion": "136",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Endustry brings Minecraft's End dimension into Mindustry with Planet Enderia, Endore/Cyllium/Amberite ores, Endoflurin pools, Endapult island launchers, flying Endermites, turrets, reactors, and custom background music."
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4926,6 +4926,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Client-side translator for marked foreign-language Mindustry servers. / 标记外语服务器后自动翻译聊天的 Mindustry 客户端模组。"
+  },
+  {
+    "repo": "skyeboxuwu/erekir-092",
+    "internalName": "erekir092",
+    "name": "Erekir-092",
+    "version": "0.2",
+    "hidden": true,
+    "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
+    "lastUpdated": "2026-12-23T14:10:04Z",
+    "stars": 3,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n27/92 (10/75 maps complete)[]\n\n[#808080]Map credits:\nolek - Rampart\nComi - Scarps"
+  },
+  {
+    "repo": "sadnexz/dimension",
+    "internalName": "dimension-view",
+    "name": "Dimension",
+    "version": "beta 1.0",
+    "hidden": true,
+    "author": "SadNix",
+    "lastUpdated": "2026-12-26T11:46:55Z",
+    "stars": 3,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "3D visualizer of 2D space"
   },
   {
     "repo": "idupe/delivarica-mod",
@@ -6174,20 +6202,6 @@
     "description": "Sectors, Planets, And biomes will be added here"
   },
   {
-    "repo": "skyeboxuwu/erekir-092",
-    "internalName": "erekir092",
-    "name": "Erekir-092",
-    "version": "0.2",
-    "hidden": true,
-    "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
-    "lastUpdated": "2026-12-23T14:10:04Z",
-    "stars": 2,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Mindustry mod that adds to the Erekir campaign to (eventually) make all 92 sectors of Erekir playable\n\n[#ff0000]!!MOD STILL WORK IN PROGRESS!![]\n[#ffd37f]More sectors will be coming soon\n27/92 (10/75 maps complete)[]\n\n[#808080]Map credits:\nolek - Rampart\nComi - Scarps"
-  },
-  {
     "repo": "determination-wind/ra2announcer",
     "internalName": "ra2-announcer",
     "name": "RA2 Announcer 索菲亚战场播报",
@@ -6214,34 +6228,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Timing-only mod for Mindustry speedruns. Shows RTA and IGT on screen and controls LiveSplit automatically. Does not change gameplay."
-  },
-  {
-    "repo": "sadnexz/dimension",
-    "internalName": "dimension-view",
-    "name": "Dimension",
-    "version": "beta 1.0",
-    "hidden": true,
-    "author": "SadNix",
-    "lastUpdated": "2026-12-26T11:46:55Z",
-    "stars": 2,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "3D visualizer of 2D space"
-  },
-  {
-    "repo": "anstar263/galaxy",
-    "internalName": "galaxy",
-    "name": "星系Galaxy",
-    "version": "2.2.0",
-    "hidden": false,
-    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "lastUpdated": "2026-12-28T14:58:39Z",
-    "stars": 2,
-    "minGameVersion": "160.0",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
   },
   {
     "repo": "kapebara07/voice-chat",
@@ -6284,6 +6270,20 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "Меняет текстуры мода NewHorizon."
+  },
+  {
+    "repo": "anstar263/galaxy",
+    "internalName": "galaxy",
+    "name": "星系Galaxy",
+    "version": "2.2.0",
+    "hidden": false,
+    "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
+    "lastUpdated": "2026-12-31T11:08:05Z",
+    "stars": 2,
+    "minGameVersion": "160.0",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -8414,20 +8414,6 @@
     "description": "Turn a picture or animation into a Mindustry schematic.\n\n1. Open Create a Masterpiece from the main menu or Schematics.\n2. Choose a PNG, JPEG, GIF or MP4 file.\n3. Start with Balanced, Large Logic Display and Fit to one screen.\n4. Click Create schematic, check the preview and click Save.\n5. On a map, press T, build the entire schematic and unpause.\n\nMP4 requires CON FFmpeg Library (Windows x64) or system FFmpeg. On Windows, put ffmpeg.exe in C:/ffmpeg/ or add its folder to PATH. Import up to 10 seconds without sound. Pictures, GIFs and saved schematics work without FFmpeg."
   },
   {
-    "repo": "713712/schematictidy",
-    "internalName": "schematic-tidy",
-    "name": "Schematic Tidy",
-    "version": "1.1",
-    "hidden": true,
-    "author": "Hy",
-    "lastUpdated": "2026-12-30T07:58:33Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Hide duplicate schematics and empty tags in the schematics dialog. Display only, never deletes files."
-  },
-  {
     "repo": "foxitos/orbit-pvp",
     "internalName": "orbit-pvp",
     "name": "Orbit PvP",
@@ -8468,6 +8454,34 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Adds a processor to erekir."
+  },
+  {
+    "repo": "omega-233/too-many-schem",
+    "internalName": "schematic-library",
+    "name": "Too Many Schem · 蓝图库增强",
+    "version": "1.0",
+    "hidden": true,
+    "author": "oMega · 欧米茄",
+    "lastUpdated": "2026-12-31T01:37:16Z",
+    "stars": 1,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Search and edit schematics in the existing library. Review duplicates, merge folders and undo file operations from Database. Includes optional clipboard and save-name retry actions."
+  },
+  {
+    "repo": "713712/schematictidy",
+    "internalName": "schematic-tidy",
+    "name": "Schematic Tidy",
+    "version": "1.1",
+    "hidden": true,
+    "author": "Hy",
+    "lastUpdated": "2026-12-31T02:59:35Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Hide duplicate schematics and empty tags in the schematics dialog. Display only, never deletes files."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -9252,6 +9266,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Provides custom mlog instructions for managing sector exports and imports in Serpulo campaign."
+  },
+  {
+    "repo": "mohamedgonem/tiered-blocks",
+    "internalName": "mindustry-extended",
+    "name": "MindustryExtended",
+    "version": "1.0",
+    "hidden": false,
+    "author": "Mohamed Gonem",
+    "lastUpdated": "2026-09-15T09:52:17Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Adds Tier II and Tier III variants of all core vanilla blocks with scaled stats and costs."
   },
   {
     "repo": "mohamedgonem/core-expander",
@@ -10388,20 +10416,6 @@
     "description": "names come later, please work for the love of god"
   },
   {
-    "repo": "issenxiao/mindustry-mobile-tweaks",
-    "internalName": "mobile-tweaks",
-    "name": "Mobile Tweaks",
-    "version": "0.1.8",
-    "hidden": false,
-    "author": "issenxiao",
-    "lastUpdated": "2026-12-30T01:51:59Z",
-    "stars": 0,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "移动端操作优化：单击建筑打开对应建造菜单；传送带折线拖动自动转向与遇障碍自动架桥；确认建造/拆除后退出对应模式；常驻修复按钮自动重建附近建筑；蓝图/待建任务长按拖拽。"
-  },
-  {
     "repo": "ffw-99/notva",
     "internalName": "notva",
     "name": "Notva",
@@ -10444,20 +10458,6 @@
     "description": "模组兼容性警告：本模组对于混合模组的兼容性较差，很可能与大部分主流模组都不兼容，非常不建议同时开启其他模组(尤其是修改过原版数据的模组，如饱和火力)，在你打算混合多模组游玩之前，请务必先备份好你的存档！我们不对因此行为而发生的任何问题承担任何责任。\n“哎呀我去这个苏醒怎么这么坏啊”\n模组版本:开放测试版\n当前适配游戏版本：160~160.7\n\n本模组让原版战役中两颗星球的科技互相兼容了，你可以在赛普罗游玩埃里克尔的内容，也可以反过来在埃里克尔游玩赛普罗的内容，并且添加了一些工厂来让玩家可以在所在星球上生产另一星球的物品\n模组还修改，优化了大量原版的数值与机制，同时加入了一些新内容\n注意：因为模组修改了大量原版数据，所以大部分原版的蓝图可能无法在启用模组后正常工作\n还有就是 不要混淆模组数据与原版数据！！！也不要去其他模组群等地方跳脸！！！我们不对你的跳脸行为造成的后果承担任何责任\n模组直流群：866394576\n加群可第一时间获得模组最新版以及未来的更新计划等，还有群u可以陪你联机打游戏\n模组更新日志会发布在https://b23.tv/7dwNwzv 的Eactorio E星工厂 合集，你可以在那里了解到最新版本更新了什么内容(以及作者怎么发癫)\n\n部分Java功能来自大佬Momiji142857，详情见github上的Momiji142857/MomijiCrafterLib\n如果可以的话就去github上给ta点几个star叭\n\n捐赠致谢名单:Redstone Flux-捐赠30\n刘某-捐赠27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头-捐赠10\n玄猫-捐赠60\n\n致谢名单：\nMomiji142857-提供部分Java技术支持-“在幻想乡也能写Java吗？”\nguiY某人-提供自定义核心数据库前置模组-“故事要从这里说起”\n刘某-在提出大量平衡性建议与bug反馈的同时还制作了许多模组蓝图-“真正的模组玩家”\n玄猫-为本模组开发了扩展模组-“子程序了”\nDeepSeek-V4.1-帮助开发Java内容-“AI太好用了你知道吗”\n\n以及屏幕前的你\n\n\nCan't understand Chinese? Then look below!\nMod Compatibility Warning: This mod has poor compatibility with mixed mod setups and is very likely incompatible with most mainstream mods. We strongly advise against enabling other mods at the same time (especially mods that modify vanilla data, such as SaturationFirepower). Before you plan to play with multiple mods together, be sure to back up your saves! We accept no responsibility for any issues caused by doing so.\nMod Version: Open Beta\nCurrently compatible game version: 160~160.7\nThis mod makes the technologies of the two planets in the vanilla campaign compatible with each other. You can play erekir content on serpulo, and vice versa — play serpulo content on erekir. It also adds some factories so that players can produce items from the other planet on their current planet.\nThe mod also modifies and optimizes a large amount of vanilla stats and mechanics, while adding some new content.\nNote: Because the mod modifies a large amount of vanilla data, most vanilla blueprints may not work properly after enabling the mod.\nMod ''DC'' Group(There was supposed to be a Chinese pun joke here, but... you know.): 866394576 (Honestly, I'm not even sure if you can join this QQ group)\nJoining the group lets you get the latest version of the mod and future update plans first, and group members can also play multiplayer games with you.\nThe mod changelog will be posted in the ' Eactorio E星工厂 ' collection at https://b23.tv/7dwNwzv, where you can learn what's new in the latest version.\n\nSome Java features come from another developer, Momiji142857; see Momiji142857/MomijiCrafterLib on GitHub for details.\nIf you can, go give him a few stars on GitHub.\n\nDonation Acknowledgments: Redstone Flux - donated 30\n刘某 - donated 27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头 - donated 10\n玄猫 - donated 60\n\nAcknowledgments:\nMomiji142857 - provided some Java technical support - Can you even write Java in Gensokyo?\nguiY某人 - provided the prerequisite mod AdaptiveCoreDatabase - The story starts here\n刘某 - while providing a large number of balance suggestions and bug reports, also created many mod blueprints - A true mod player\n玄猫 - developed an expansion mod for this mod - Subroutine\nDeepSeek-V4.1 - helped develop Java content - AI is so useful, you know?\n\nAnd you, the one looking at the screen."
   },
   {
-    "repo": "god3532/new-era",
-    "internalName": "new_era",
-    "name": "New Era",
-    "version": "1.2.0",
-    "hidden": false,
-    "author": "god353",
-    "lastUpdated": "2026-12-30T21:34:14Z",
-    "stars": 0,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Новая эра индустрии и войны.\nДобавляет уникальные сплавы, вооружение и логистику.\n➤ Новые патроны, жидкости и производственные цепочки.\n➤ Сверхпрочные стены и мощные турели.\n➤ Улучшенные юниты и энергосистемы.\nВерсия 1.2 | Автор: god353"
-  },
-  {
     "repo": "toiter120-hash/client-arf",
     "internalName": "client-arf",
     "name": "Client-Arf",
@@ -10486,17 +10486,45 @@
     "description": "A new kind of map. You get some time to build, then enemies keep appearing one by one or in groups at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now."
   },
   {
-    "repo": "omega-233/too-many-schem",
-    "internalName": "schematic-library",
-    "name": "Too Many Schem · 蓝图库增强",
-    "version": "1.0",
-    "hidden": true,
-    "author": "oMega · 欧米茄",
-    "lastUpdated": "2026-12-31T01:37:16Z",
+    "repo": "accollide/minecraftdustryjson",
+    "internalName": "minecraftdustry",
+    "name": "Minecraftdustry",
+    "version": "0.1",
+    "hidden": false,
+    "author": "EchoSlayer",
+    "lastUpdated": "2026-12-31T05:21:26Z",
     "stars": 0,
-    "minGameVersion": "160.9",
+    "minGameVersion": "136",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Minecraft mod content release. 2/13 maps done. I have a forum for this on the mindustry discord if you want to check it out and see what im working on, suggest features or changes, help with mapping (please), see what I have planned, give feedback or just chill. \n Note existing some existing content WILL break when I switch dependencies from hjson++ to multicrafter for several reasons. \n https://discord.com/channels/391020510269669376/1583721832463470722 \n"
+  },
+  {
+    "repo": "issenxiao/mindustry-mobile-tweaks",
+    "internalName": "mobile-tweaks",
+    "name": "Mobile Tweaks",
+    "version": "0.2.0",
+    "hidden": false,
+    "author": "issenxiao",
+    "lastUpdated": "2026-12-31T09:50:40Z",
+    "stars": 0,
+    "minGameVersion": "154",
     "hasScripts": false,
     "hasJava": true,
-    "description": "Search and edit schematics in the existing library. Review duplicates, merge folders and undo file operations from Database. Includes optional clipboard and save-name retry actions."
+    "description": "移动端操作优化：单击建筑打开对应建造菜单；传送带折线拖动自动转向与遇障碍自动架桥；确认建造/拆除后退出对应模式；常驻修复按钮自动重建附近建筑；蓝图/待建任务长按拖拽；核心点击保留库存显示。"
+  },
+  {
+    "repo": "god3532/new-era",
+    "internalName": "new_era",
+    "name": "New Era",
+    "version": "1.2.0",
+    "hidden": false,
+    "author": "god353",
+    "lastUpdated": "2026-12-31T11:03:52Z",
+    "stars": 0,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Новая эра индустрии и войны.\nДобавляет уникальные сплавы, вооружение и логистику.\n➤ Новые патроны, жидкости и производственные цепочки.\n➤ Сверхпрочные стены и мощные турели.\n➤ Улучшенные юниты и энергосистемы.\nВерсия 1.2 | Автор: god353"
   }
 ]
