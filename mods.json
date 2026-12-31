@@ -7,7 +7,7 @@
     "hidden": false,
     "author": "Yuria & Lao",
     "lastUpdated": "2026-12-27T11:49:22Z",
-    "stars": 663,
+    "stars": 665,
     "minGameVersion": "159.7",
     "hasScripts": false,
     "hasJava": true,
@@ -21,7 +21,7 @@
     "hidden": false,
     "author": "sk7725",
     "lastUpdated": "2026-08-16T10:44:50Z",
-    "stars": 379,
+    "stars": 380,
     "minGameVersion": "159",
     "hasScripts": false,
     "hasJava": true,
@@ -35,7 +35,7 @@
     "hidden": false,
     "author": "Catser",
     "lastUpdated": "2026-12-24T21:16:16Z",
-    "stars": 287,
+    "stars": 288,
     "minGameVersion": "156.2",
     "hasScripts": false,
     "hasJava": false,
@@ -49,7 +49,7 @@
     "hidden": false,
     "author": "guiY",
     "lastUpdated": "2026-08-10T09:26:52Z",
-    "stars": 280,
+    "stars": 281,
     "minGameVersion": "155",
     "hasScripts": false,
     "hasJava": true,
@@ -63,7 +63,7 @@
     "hidden": true,
     "author": "[#FFC2D1]S[#FFADC2]h[#FF97B3]a[#FF81A3]r[#FF6C94]l[#F45885]o[#E84375]t[#DD2F67]t[#D11A58]e[]",
     "lastUpdated": "2026-12-29T10:35:39Z",
-    "stars": 267,
+    "stars": 268,
     "minGameVersion": "160.7",
     "hasScripts": false,
     "hasJava": true,
@@ -91,7 +91,7 @@
     "hidden": false,
     "author": "Avant Team",
     "lastUpdated": "2024-05-22T16:28:59Z",
-    "stars": 193,
+    "stars": 194,
     "minGameVersion": "146",
     "hasScripts": false,
     "hasJava": true,
@@ -385,7 +385,7 @@
     "hidden": false,
     "author": "DeerCarbonate",
     "lastUpdated": "2026-12-28T18:05:08Z",
-    "stars": 65,
+    "stars": 66,
     "minGameVersion": "160",
     "hasScripts": true,
     "hasJava": false,
@@ -398,7 +398,7 @@
     "version": "69.1",
     "hidden": true,
     "author": "MEEP of Faith",
-    "lastUpdated": "2026-07-14T04:26:59Z",
+    "lastUpdated": "2026-12-31T00:34:24Z",
     "stars": 64,
     "minGameVersion": "158.1",
     "hasScripts": false,
@@ -1498,6 +1498,20 @@
     "description": "Your schemes and saves are prone to corruption. Export your data before updating.\n\nAn extremely large mod solely dedicated for mindustry roleplaying and builds alike.\n\nQRM V7.1 aims to fix most of the bugs found after v7's release.\nQRM v7 Changelog:\nAdded\n- Beveled sorters, Highlighted sorters, and Unloader Two chiseled sets\n- Way, way more chiseled diagonal variants \n- Chiseled diagonal duct router and bezeled sets\n- Hazel, Tyrian, Royal, Terracotta, Pale, Graphene Walls\n- Ash and Alternate sand and red sand env walls \n- RGBCMY + White, Black Overlay floors\n- CMY, Sorter gray + Source yellow floors\n- Thunder, Windstorm, Thunderstorm, Rain and Ping SFX blocks\n- Void messages\n- Vials readded\n- Message blocks that look like RP books\n- [WIP] Particle gen with changeable colours via ammo\n- Powerline Blockers (invisible plast walls)\n- Arrow block that looks like a logic block (Path Cell)\n- Ritual circles\n\nFixed\n- Large slate message being omega\n- Flat surge router is flat unloader\n- Stone colour walls being named snow\n- Cruiser being implemented\n- Slower emanates\n- All unit building\n- Rocky en stairs being offset\n- Config mender now a unloader\n- Config nodes having glow\n- Unloader two a sorter now\n- Revert noise sorter changes, now unlegacy'd\n\nQRM v7.1 Changelog\nFixed\n- Bezeled chiseled side-line being offset\n- Transperant, white, black item source having the wrong name\n- Liquid router source not having a texture\n- Particle generators not being invisible \n- Normal, inverted, highlight, bezel, spectral, source centered corners, diagonal router corner 3 being offset\n- Config stuff not being flat\n- Sorter gray colour 5 being olive\n- Open Item Vial not being able to rotate\n- Full liquid vials being able to rotate, even they can't visually\n- Books resprite\n\nAdded\n- Borderless item source (for SFX turrets)\n- Flat beveled, highlight sorters\n- More books\n- Duct router catears\n\nRemoved\n- Extra surge router slope corner\n\nVersion v7.1 "
   },
   {
+    "repo": "hao-1337/mindustry-better-vanilla",
+    "internalName": "hao1337-mod",
+    "name": "[ Better Vanilla ]",
+    "version": "1.10.2",
+    "hidden": true,
+    "author": "Hao1337",
+    "lastUpdated": "2026-11-12T09:17:42Z",
+    "stars": 15,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Add wonderful contents for vanilla experience. For more info, please visit github page of this mod!\nVersion: 1.12.3\n\nDUE TO GAME VERSION MISMATCH, This version is using for v157!\nYou can get a older (v147 version) of this mod from github release."
+  },
+  {
     "repo": "namakayo/kratha",
     "internalName": "kratha",
     "name": "KRATHA",
@@ -1552,20 +1566,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "[gray]Under scattered gloomy sunlight in the shimmering seas, within the shifting sanctuary, Strata awoke.\n\nNo mouth to scream with, no skin to feel with, yet one sense remained.\n\nA great longing of meaning.\n\n[accent]Only has custom game content! (play the info map to understand)[]"
-  },
-  {
-    "repo": "hao-1337/mindustry-better-vanilla",
-    "internalName": "hao1337-mod",
-    "name": "[ Better Vanilla ]",
-    "version": "1.10.2",
-    "hidden": true,
-    "author": "Hao1337",
-    "lastUpdated": "2026-11-12T09:17:42Z",
-    "stars": 14,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Add wonderful contents for vanilla experience. For more info, please visit github page of this mod!\nVersion: 1.12.3\n\nDUE TO GAME VERSION MISMATCH, This version is using for v157!\nYou can get a older (v147 version) of this mod from github release."
   },
   {
     "repo": "wantechfan/mindustry-cursed-bundles",
@@ -3128,7 +3128,7 @@
     "version": "0.23",
     "hidden": false,
     "author": "oleskiy",
-    "lastUpdated": "2026-12-30T18:15:00Z",
+    "lastUpdated": "2026-12-30T21:23:15Z",
     "stars": 6,
     "minGameVersion": "160",
     "hasScripts": true,
@@ -3442,6 +3442,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8 and v160.9."
+  },
+  {
+    "repo": "trmuhittin/mindtranslator",
+    "internalName": "mindtranslator",
+    "name": "MindTranslator",
+    "version": "2.5.4",
+    "hidden": true,
+    "author": "LunarNetwork",
+    "lastUpdated": "2026-12-30T19:30:15Z",
+    "stars": 5,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the draggable logo button."
   },
   {
     "repo": "koctz34/canvases",
@@ -4984,6 +4998,20 @@
     "description": "Quick bar + tabbed menu: help builders, build planner, auto mine, auto Heal, speed boost, anti-grief with rebuild, overlays, and user detection."
   },
   {
+    "repo": "meleych/modding-tools-melu",
+    "internalName": "modding-tools-melu",
+    "name": "Mod editor",
+    "version": "Build 5",
+    "hidden": false,
+    "author": "@Melushka_frr & Claude",
+    "lastUpdated": "2026-12-30T10:56:47Z",
+    "stars": 3,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "(Vibecoded)\nThis mod adds few tools what can help with modding"
+  },
+  {
     "repo": "determination-wind/pinyinsearchsupport",
     "internalName": "pinyinsearchsupport-dev",
     "name": "PinyinSearchSupport / 拼音搜索支持",
@@ -5010,20 +5038,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "磨米机库.\n2026-12-28"
-  },
-  {
-    "repo": "trmuhittin/mindtranslator",
-    "internalName": "mindtranslator",
-    "name": "MindTranslator",
-    "version": "2.5.4",
-    "hidden": true,
-    "author": "LunarNetwork",
-    "lastUpdated": "2026-12-30T19:30:15Z",
-    "stars": 3,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with an invisible marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the draggable logo button."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -5712,20 +5726,6 @@
     "description": "Scheme Plus adds a compact breakdown of every item and liquid the schematic consumes or produces per second."
   },
   {
-    "repo": "t555-837/nh-newhorizon-texture-pack",
-    "internalName": "nh newhorizon texture pack",
-    "name": "Newhorizon Texture Pack",
-    "version": "v1.2",
-    "hidden": true,
-    "author": "T555",
-    "lastUpdated": "2026-09-14T15:27:10Z",
-    "stars": 2,
-    "minGameVersion": "144",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "меняет текстуры мода Newhorizon ."
-  },
-  {
     "repo": "chax0180/mindustry-diesel-generators",
     "internalName": "oil",
     "name": "Mindustry: Diesel Generators",
@@ -5948,6 +5948,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Hiển thị thanh máu cho đơn vị trong 5 giây sau khi bị thương, kèm hiệu ứng vỡ khi chết."
+  },
+  {
+    "repo": "welloty/chichti",
+    "internalName": "chichts-menu",
+    "name": "ЧИЧТЫ",
+    "version": "1.6",
+    "hidden": false,
+    "author": "codex, gpt 6 luna medium",
+    "lastUpdated": "2026-11-17T08:30:40Z",
+    "stars": 2,
+    "minGameVersion": "140",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Рофло мод-меню: настраиваемый спавн Т5, очистка своих юнитов, эффекты и шуточные события."
   },
   {
     "repo": "guritso/michat",
@@ -6244,20 +6258,6 @@
     "description": "Голосовой чат для сетевой игры. Удерживайте ~ (Ё), чтобы говорить. Кнопка меняется в настройках. Услышат только игроки, у которых тоже стоит этот мод.\n\nОбщий канал слышат все игроки сервера с этим модом, он открытый. Частный канал работает по коду: игроки с одним кодом соединяются напрямую и могут узнать IP друг друга.\n\nVoice chat for multiplayer. Hold ~ to talk. Only players who have this mod can hear you. The public channel is open to everyone on the server with this mod. The private channel uses a shared code; its members connect directly and can learn each other's IP."
   },
   {
-    "repo": "meleych/modding-tools-melu",
-    "internalName": "modding-tools-melu",
-    "name": "Mod editor",
-    "version": "Build 5",
-    "hidden": false,
-    "author": "@Melushka_frr & Claude",
-    "lastUpdated": "2026-12-30T10:56:47Z",
-    "stars": 2,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "(Vibecoded)\nThis mod adds few tools what can help with modding"
-  },
-  {
     "repo": "akilis81x/fenadi",
     "internalName": "fenadi",
     "name": "Fenadi",
@@ -6270,6 +6270,20 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
+  },
+  {
+    "repo": "t555-837/nh-newhorizon-texture-pack",
+    "internalName": "new-horizon-texture-pack",
+    "name": "NewHorizon Texture Pack",
+    "version": "1.3",
+    "hidden": true,
+    "author": "T555",
+    "lastUpdated": "2026-12-30T21:10:37Z",
+    "stars": 2,
+    "minGameVersion": "159.7",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Меняет текстуры мода NewHorizon."
   },
   {
     "repo": "lehanchic/factory-units",
@@ -7798,20 +7812,6 @@
     "description": "Domain expansion - Lunarians v3.82.0 (client-only, PC + mobile).\n\nAutomation & Building\n- Auto Fill (beta) - Auto Drill - Auto Connect Conveyor - Conveyor Upgrade - Auto Container - Auto Set (config/slots)\n\nUnits & Combat\n- Auto Unit - Auto Attack (Smart Path: fewer turrets/safer route to core, toggle; layer-by-layer formation with configurable delay) - Formations: Line, Arc, Ring, Triangle, Diamond, Box, Chevron - Auto Defence - Auto Shield - Auto Heal - Auto Unit Heal - Auto Cargo - Auto Dock - Auto Moon - Formations\n\nEconomy & Resources\n- Auto Economy - Resource Loss Warn - Production Alert - Energy Watch - Power Link - Miner Fix/Units - Used Area\n\nQoL & Utilities\n- FreeCam (beta) - Units Follow Camera (beta) - Schematic Placer/Panel - Proton Schematics - Enemy Core Alert - Weather Safe - Server Guard - Chat Commands\n- Unit Conversations (EN, toggle): 5 per unit type (kept, longer) + 5 unique per pair for all combinations, partner variation; T1-T3 playful, T4-T5 serious; square speech bubbles; proximity/crowd/player-aware\n\nSocial/Hub\n- Lunarians Hub: global chat, presence, hub features.\n\nAuthor: Ron | Java mod | minGame 154 | hidden"
   },
   {
-    "repo": "welloty/chichti",
-    "internalName": "chichts-menu",
-    "name": "ЧИЧТЫ",
-    "version": "1.6",
-    "hidden": false,
-    "author": "codex, gpt 6 luna medium",
-    "lastUpdated": "2026-11-17T08:30:40Z",
-    "stars": 1,
-    "minGameVersion": "140",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Рофло мод-меню: настраиваемый спавн Т5, очистка своих юнитов, эффекты и шуточные события."
-  },
-  {
     "repo": "radiancestorm/mindustry-corona-borealis",
     "internalName": "corona-borealis",
     "name": "Corona Borealis",
@@ -9254,20 +9254,6 @@
     "description": "Provides custom mlog instructions for managing sector exports and imports in Serpulo campaign."
   },
   {
-    "repo": "mohamedgonem/tiered-blocks",
-    "internalName": "mindustry-extended",
-    "name": "MindustryExtended",
-    "version": "1.0",
-    "hidden": false,
-    "author": "Mohamed Gonem",
-    "lastUpdated": "2026-09-15T09:52:17Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Adds Tier II and Tier III variants of all core vanilla blocks with scaled stats and costs."
-  },
-  {
     "repo": "mohamedgonem/core-expander",
     "internalName": "core expander",
     "name": "core-expander",
@@ -10346,20 +10332,6 @@
     "description": "Evernight - the movement."
   },
   {
-    "repo": "typedev/mindustry-siege",
-    "internalName": "siege",
-    "name": "Siege Game Mode",
-    "version": "1.1.0",
-    "hidden": true,
-    "author": "typedev",
-    "lastUpdated": "2026-12-28T00:54:15Z",
-    "stars": 0,
-    "minGameVersion": "160.3",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A new kind of map. You get some time to build, then enemies keep appearing one by one or in groups at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now."
-  },
-  {
     "repo": "observer-shi/industrial.logistics",
     "internalName": "industrial.logistics",
     "name": "工业·物流",
@@ -10472,17 +10444,59 @@
     "description": "模组兼容性警告：本模组对于混合模组的兼容性较差，很可能与大部分主流模组都不兼容，非常不建议同时开启其他模组(尤其是修改过原版数据的模组，如饱和火力)，在你打算混合多模组游玩之前，请务必先备份好你的存档！我们不对因此行为而发生的任何问题承担任何责任。\n“哎呀我去这个苏醒怎么这么坏啊”\n模组版本:开放测试版\n当前适配游戏版本：160~160.7\n\n本模组让原版战役中两颗星球的科技互相兼容了，你可以在赛普罗游玩埃里克尔的内容，也可以反过来在埃里克尔游玩赛普罗的内容，并且添加了一些工厂来让玩家可以在所在星球上生产另一星球的物品\n模组还修改，优化了大量原版的数值与机制，同时加入了一些新内容\n注意：因为模组修改了大量原版数据，所以大部分原版的蓝图可能无法在启用模组后正常工作\n还有就是 不要混淆模组数据与原版数据！！！也不要去其他模组群等地方跳脸！！！我们不对你的跳脸行为造成的后果承担任何责任\n模组直流群：866394576\n加群可第一时间获得模组最新版以及未来的更新计划等，还有群u可以陪你联机打游戏\n模组更新日志会发布在https://b23.tv/7dwNwzv 的Eactorio E星工厂 合集，你可以在那里了解到最新版本更新了什么内容(以及作者怎么发癫)\n\n部分Java功能来自大佬Momiji142857，详情见github上的Momiji142857/MomijiCrafterLib\n如果可以的话就去github上给ta点几个star叭\n\n捐赠致谢名单:Redstone Flux-捐赠30\n刘某-捐赠27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头-捐赠10\n玄猫-捐赠60\n\n致谢名单：\nMomiji142857-提供部分Java技术支持-“在幻想乡也能写Java吗？”\nguiY某人-提供自定义核心数据库前置模组-“故事要从这里说起”\n刘某-在提出大量平衡性建议与bug反馈的同时还制作了许多模组蓝图-“真正的模组玩家”\n玄猫-为本模组开发了扩展模组-“子程序了”\nDeepSeek-V4.1-帮助开发Java内容-“AI太好用了你知道吗”\n\n以及屏幕前的你\n\n\nCan't understand Chinese? Then look below!\nMod Compatibility Warning: This mod has poor compatibility with mixed mod setups and is very likely incompatible with most mainstream mods. We strongly advise against enabling other mods at the same time (especially mods that modify vanilla data, such as SaturationFirepower). Before you plan to play with multiple mods together, be sure to back up your saves! We accept no responsibility for any issues caused by doing so.\nMod Version: Open Beta\nCurrently compatible game version: 160~160.7\nThis mod makes the technologies of the two planets in the vanilla campaign compatible with each other. You can play erekir content on serpulo, and vice versa — play serpulo content on erekir. It also adds some factories so that players can produce items from the other planet on their current planet.\nThe mod also modifies and optimizes a large amount of vanilla stats and mechanics, while adding some new content.\nNote: Because the mod modifies a large amount of vanilla data, most vanilla blueprints may not work properly after enabling the mod.\nMod ''DC'' Group(There was supposed to be a Chinese pun joke here, but... you know.): 866394576 (Honestly, I'm not even sure if you can join this QQ group)\nJoining the group lets you get the latest version of the mod and future update plans first, and group members can also play multiplayer games with you.\nThe mod changelog will be posted in the ' Eactorio E星工厂 ' collection at https://b23.tv/7dwNwzv, where you can learn what's new in the latest version.\n\nSome Java features come from another developer, Momiji142857; see Momiji142857/MomijiCrafterLib on GitHub for details.\nIf you can, go give him a few stars on GitHub.\n\nDonation Acknowledgments: Redstone Flux - donated 30\n刘某 - donated 27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头 - donated 10\n玄猫 - donated 60\n\nAcknowledgments:\nMomiji142857 - provided some Java technical support - Can you even write Java in Gensokyo?\nguiY某人 - provided the prerequisite mod AdaptiveCoreDatabase - The story starts here\n刘某 - while providing a large number of balance suggestions and bug reports, also created many mod blueprints - A true mod player\n玄猫 - developed an expansion mod for this mod - Subroutine\nDeepSeek-V4.1 - helped develop Java content - AI is so useful, you know?\n\nAnd you, the one looking at the screen."
   },
   {
+    "repo": "god3532/new-era",
+    "internalName": "new_era",
+    "name": "New Era",
+    "version": "1.2.0",
+    "hidden": false,
+    "author": "god353",
+    "lastUpdated": "2026-12-30T21:34:14Z",
+    "stars": 0,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Новая эра индустрии и войны.\nДобавляет уникальные сплавы, вооружение и логистику.\n➤ Новые патроны, жидкости и производственные цепочки.\n➤ Сверхпрочные стены и мощные турели.\n➤ Улучшенные юниты и энергосистемы.\nВерсия 1.2 | Автор: god353"
+  },
+  {
     "repo": "toiter120-hash/client-arf",
     "internalName": "client-arf",
     "name": "Client-Arf",
-    "version": "1.6.0",
+    "version": "1.7.0",
     "hidden": true,
     "author": "Client-Arf",
-    "lastUpdated": "2026-12-30T20:18:21Z",
+    "lastUpdated": "2026-12-30T22:37:41Z",
     "stars": 0,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
     "description": "Клиентский Java-мод для Mindustry v8 с оверлеями, автоматизацией, антигрифом, поиском логики и переводчиком чата по мотивам AbyssOfStarlight/mindustry-client."
+  },
+  {
+    "repo": "typedev/mindustry-siege",
+    "internalName": "siege",
+    "name": "Siege Game Mode",
+    "version": "1.2.0",
+    "hidden": true,
+    "author": "typedev",
+    "lastUpdated": "2026-12-31T01:19:19Z",
+    "stars": 0,
+    "minGameVersion": "160.3",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A new kind of map. You get some time to build, then enemies keep appearing one by one or in groups at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now."
+  },
+  {
+    "repo": "omega-233/too-many-schem",
+    "internalName": "schematic-library",
+    "name": "Too Many Schem · 蓝图库增强",
+    "version": "1.0",
+    "hidden": true,
+    "author": "oMega · 欧米茄",
+    "lastUpdated": "2026-12-31T01:37:16Z",
+    "stars": 0,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Search and edit schematics in the existing library. Review duplicates, merge folders and undo file operations from Database. Includes optional clipboard and save-name retry actions."
   }
 ]
