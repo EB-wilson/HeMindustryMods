@@ -7,7 +7,7 @@
     "hidden": false,
     "author": "Yuria & Lao",
     "lastUpdated": "2026-12-27T11:49:22Z",
-    "stars": 665,
+    "stars": 668,
     "minGameVersion": "159.7",
     "hasScripts": false,
     "hasJava": true,
@@ -59,10 +59,10 @@
     "repo": "mindustrytool/mindustrytoolmod",
     "internalName": "mindustry-tool",
     "name": "Mindustry Tool",
-    "version": "v5.5.39-v8",
+    "version": "v5.6.1-v8",
     "hidden": true,
     "author": "[#FFC2D1]S[#FFADC2]h[#FF97B3]a[#FF81A3]r[#FF6C94]l[#F45885]o[#E84375]t[#DD2F67]t[#D11A58]e[]",
-    "lastUpdated": "2027-01-01T00:39:41Z",
+    "lastUpdated": "2027-01-01T07:24:30Z",
     "stars": 268,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -188,7 +188,7 @@
     "version": "0.1.2A Indev 8",
     "hidden": false,
     "author": "stabu",
-    "lastUpdated": "2026-12-31T16:46:59Z",
+    "lastUpdated": "2027-01-01T01:19:52Z",
     "stars": 142,
     "minGameVersion": "159.7",
     "hasScripts": false,
@@ -202,7 +202,7 @@
     "version": "4.5.1",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2026-12-31T20:52:51Z",
+    "lastUpdated": "2027-01-01T04:20:46Z",
     "stars": 136,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -244,8 +244,8 @@
     "version": "Alpha-7787",
     "hidden": false,
     "author": "Alon",
-    "lastUpdated": "2026-09-15T10:10:25Z",
-    "stars": 106,
+    "lastUpdated": "2027-01-01T07:19:49Z",
+    "stars": 105,
     "minGameVersion": "158.1",
     "hasScripts": false,
     "hasJava": true,
@@ -314,7 +314,7 @@
     "version": "0.4.0 Beta",
     "hidden": false,
     "author": "VvSeanGtvV",
-    "lastUpdated": "2026-10-05T19:04:11Z",
+    "lastUpdated": "2027-01-01T02:56:00Z",
     "stars": 81,
     "minGameVersion": "146",
     "hasScripts": false,
@@ -510,7 +510,7 @@
     "version": "2.1.3.6",
     "hidden": false,
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2026-12-31T13:19:24Z",
+    "lastUpdated": "2027-01-01T08:03:31Z",
     "stars": 56,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -944,7 +944,7 @@
     "version": "101.6",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-22T06:12:32Z",
+    "lastUpdated": "2027-01-01T08:21:19Z",
     "stars": 28,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -1742,7 +1742,7 @@
     "version": "101.6",
     "hidden": false,
     "author": "MaboroshiX",
-    "lastUpdated": "2026-12-31T04:41:31Z",
+    "lastUpdated": "2027-01-01T08:20:01Z",
     "stars": 13,
     "minGameVersion": "160.1",
     "hasScripts": true,
@@ -2016,20 +2016,6 @@
     "description": "Mod themed around game: Corebound by Overcurve\n\nOriginally supposed to be an april fools version of Buried In Ice but i fucked up with deadlines\n\n\nWARNING: Mod is not going to explain its own mechanics directly so... READ THE DAMN DESCRIPTIONS OF BLOCKS please...\n"
   },
   {
-    "repo": "huanxefh/lovecraftian-laboratory",
-    "internalName": "loveclab",
-    "name": "Lovecraftian Laboratory",
-    "version": "101.6",
-    "hidden": false,
-    "author": "MaboroshiX",
-    "lastUpdated": "2026-12-22T06:11:39Z",
-    "stars": 11,
-    "minGameVersion": "160.1",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
-  },
-  {
     "repo": "slashkig/astranium-mod",
     "internalName": "astramod",
     "name": "Operation: Aziris",
@@ -2042,6 +2028,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "[#ff0000]Aziris[] is a planet of breathtaking beauty and immense value, coveted by many factions for the rare and powerful [#bf2851]Erythronite Crystals[].\nFor centuries, Aziris has remained in the hands of the [blue]Sentinels[]. Now it is up to you to conquer this planet and seize its resources for yourself.\n\n-------\n\nThis is a WIP mod that adds a new planet, Aziris, with plenty of new content to explore.\nThere isn't a campaign yet, but all mod content can be checked out in sandbox, and you can join the discord for custom maps (and more!):\n\n[purple] https://discord.gg/2qc4WaCreP []\n\nCurrently unavailable for mobile platforms, sorry :/"
+  },
+  {
+    "repo": "huanxefh/lovecraftian-laboratory",
+    "internalName": "loveclab",
+    "name": "Lovecraftian Laboratory",
+    "version": "101.6",
+    "hidden": false,
+    "author": "MaboroshiX",
+    "lastUpdated": "2027-01-01T08:20:40Z",
+    "stars": 11,
+    "minGameVersion": "160.1",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "The base mod for Lovecraftian series that adds essential resource, recipe data, chemical reactions, environmental blocks and planets."
   },
   {
     "repo": "koctz34/factor",
@@ -3430,20 +3430,6 @@
     "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8 and v160.9."
   },
   {
-    "repo": "pil1234567890987654321-prog/erekir-unknown-signal",
-    "internalName": "erekir-lost-sectors",
-    "name": "Erekir: Unknown Signal",
-    "version": "v1.2",
-    "hidden": false,
-    "author": "Retro_Seek & Zykuh",
-    "lastUpdated": "2026-12-31T09:04:47Z",
-    "stars": 5,
-    "minGameVersion": "160",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "[#ff3030]// SIGNAL LOG //[]\n\n[#9b9b9b]Origin:[] [#ff0000]UNDETERMINED[]\n[#9b9b9b]Source:[] [#ff3030]UNKNOWN[]\n[#9b9b9b]Classification:[] [#ff8a24]UNIDENTIFIED[]\n\n[#e0e0e0]Something has appeared beyond the known territories of Erekir.[]\n\n[#ff8a24]New sectors have been discovered.[]\n[#00d9ff]Unfamiliar environments have been recorded.[]\n[#00d9ff]Unknown anomalies have been detected.[]\n\n[#e0e0e0]Explore the forgotten regions of [#ff8a24]Erekir[],\nuncover the secrets hidden within its uncharted sectors,\nand follow the signal to discover what lies beyond the known frontier.[]\n\n[#ff8a24]NEW TECHNOLOGIES DETECTED[]\n\n[#00d9ff]• New blocks[]\n[#00d9ff]• New turrets[]\n[#00d9ff]• New resources and technologies[]\n[#00d9ff]• New sectors and planet to explore[]\n\n[#ff3030]WARNING:[]\n[#cfcfcf]The source remains unidentified.[]\n[#cfcfcf]The signal is still active.[]\n\n[#777777]Proceed with caution.[]\n\n\n[#8a8a8a]Languages:[] [#00d9ff]English[], [#ff8a24]Russian[]"
-  },
-  {
     "repo": "youming66681/magic",
     "internalName": "magic",
     "name": "幻境/magical",
@@ -3470,6 +3456,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Translates chat messages in place: pick the language your messages are translated to, the language you write in, and the language incoming messages are translated to. Client-side only; works on any server. Prevents double translation with a verifiable suffix marker protocol, includes a passive mode for servers that already translate (e.g. foo-client servers), and runs alongside Mindustry Tool. Fully configurable in-game via the draggable logo button."
+  },
+  {
+    "repo": "pil1234567890987654321-prog/erekir-unknown-signal",
+    "internalName": "erekir-lost-sectors",
+    "name": "Erekir: Unknown Signal",
+    "version": "v1.2",
+    "hidden": false,
+    "author": "Retro_Seek & Zykuh",
+    "lastUpdated": "2027-01-01T09:21:18Z",
+    "stars": 5,
+    "minGameVersion": "160",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "[#ff3030]// SIGNAL LOG //[]\n\n[#9b9b9b]Origin:[] [#ff0000]UNDETERMINED[]\n[#9b9b9b]Source:[] [#ff3030]UNKNOWN[]\n[#9b9b9b]Classification:[] [#ff8a24]UNIDENTIFIED[]\n\n[#e0e0e0]Something has appeared beyond the known territories of Erekir.[]\n\n[#ff8a24]New sectors have been discovered.[]\n[#00d9ff]Unfamiliar environments have been recorded.[]\n[#00d9ff]Unknown anomalies have been detected.[]\n\n[#e0e0e0]Explore the forgotten regions of [#ff8a24]Erekir[],\nuncover the secrets hidden within its uncharted sectors,\nand follow the signal to discover what lies beyond the known frontier.[]\n\n[#ff8a24]NEW TECHNOLOGIES DETECTED[]\n\n[#00d9ff]• New blocks[]\n[#00d9ff]• New turrets[]\n[#00d9ff]• New resources and technologies[]\n[#00d9ff]• New sectors and planet to explore[]\n\n[#ff3030]WARNING:[]\n[#cfcfcf]The source remains unidentified.[]\n[#cfcfcf]The signal is still active.[]\n\n[#777777]Proceed with caution.[]\n\n\n[#8a8a8a]Languages:[] [#00d9ff]English[], [#ff8a24]Russian[]"
   },
   {
     "repo": "koctz34/canvases",
@@ -4984,20 +4984,6 @@
     "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
   },
   {
-    "repo": "xpdustry/kotlin-runtime",
-    "internalName": "kotlin-runtime",
-    "name": "KotlinRuntime",
-    "version": "4.3.9",
-    "hidden": true,
-    "author": "Xpdustry",
-    "lastUpdated": "2026-12-30T01:51:49Z",
-    "stars": 3,
-    "minGameVersion": "157",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A companion mod for Kotlin based mods and plugins."
-  },
-  {
     "repo": "dark-matter-yt/mobile-tools",
     "internalName": "mobile-tools",
     "name": "Mobile Tools",
@@ -5054,6 +5040,20 @@
     "description": "磨米机库.\n2026-12-28"
   },
   {
+    "repo": "teku-191/eactorio",
+    "internalName": "ei-core",
+    "name": "E星工厂-Eactorio",
+    "version": "EI0.8.6",
+    "hidden": false,
+    "author": "teku191-佰玖拾壹(主要)",
+    "lastUpdated": "2026-12-31T18:36:02Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "模组兼容性警告：本模组对于混合模组的兼容性较差，很可能与大部分主流模组都不兼容，非常不建议同时开启其他模组(尤其是修改过原版数据的模组，如饱和火力)，在你打算混合多模组游玩之前，请务必先备份好你的存档！我们不对因此行为而发生的任何问题承担任何责任。\n“哎呀我去这个苏醒怎么这么坏啊”\n模组版本:开放测试版\n当前适配游戏版本：160~160.7\n\n本模组让原版战役中两颗星球的科技互相兼容了，你可以在赛普罗游玩埃里克尔的内容，也可以反过来在埃里克尔游玩赛普罗的内容，并且添加了一些工厂来让玩家可以在所在星球上生产另一星球的物品\n模组还修改，优化了大量原版的数值与机制，同时加入了一些新内容\n注意：因为模组修改了大量原版数据，所以大部分原版的蓝图可能无法在启用模组后正常工作\n还有就是 不要混淆模组数据与原版数据！！！也不要去其他模组群等地方跳脸！！！我们不对你的跳脸行为造成的后果承担任何责任\n模组直流群：866394576\n加群可第一时间获得模组最新版以及未来的更新计划等，还有群u可以陪你联机打游戏\n模组更新日志会发布在https://b23.tv/7dwNwzv 的Eactorio E星工厂 合集，你可以在那里了解到最新版本更新了什么内容(以及作者怎么发癫)\n\n部分Java功能来自大佬Momiji142857，详情见github上的Momiji142857/MomijiCrafterLib\n如果可以的话就去github上给ta点几个star叭\n\n捐赠致谢名单:Redstone Flux-捐赠30\n刘某-捐赠27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头-捐赠10\n玄猫-捐赠60\n\n致谢名单：\nMomiji142857-提供部分Java技术支持-“在幻想乡也能写Java吗？”\nguiY某人-提供自定义核心数据库前置模组-“故事要从这里说起”\n刘某-在提出大量平衡性建议与bug反馈的同时还制作了许多模组蓝图-“真正的模组玩家”\n玄猫-为本模组开发了扩展模组-“子程序了”\nDeepSeek-V4.1-帮助开发Java内容-“AI太好用了你知道吗”\n\n以及屏幕前的你\n\n\nCan't understand Chinese? Then look below!\nMod Compatibility Warning: This mod has poor compatibility with mixed mod setups and is very likely incompatible with most mainstream mods. We strongly advise against enabling other mods at the same time (especially mods that modify vanilla data, such as SaturationFirepower). Before you plan to play with multiple mods together, be sure to back up your saves! We accept no responsibility for any issues caused by doing so.\nMod Version: Open Beta\nCurrently compatible game version: 160~160.7\nThis mod makes the technologies of the two planets in the vanilla campaign compatible with each other. You can play erekir content on serpulo, and vice versa — play serpulo content on erekir. It also adds some factories so that players can produce items from the other planet on their current planet.\nThe mod also modifies and optimizes a large amount of vanilla stats and mechanics, while adding some new content.\nNote: Because the mod modifies a large amount of vanilla data, most vanilla blueprints may not work properly after enabling the mod.\nMod ''DC'' Group(There was supposed to be a Chinese pun joke here, but... you know.): 866394576 (Honestly, I'm not even sure if you can join this QQ group)\nJoining the group lets you get the latest version of the mod and future update plans first, and group members can also play multiplayer games with you.\nThe mod changelog will be posted in the ' Eactorio E星工厂 ' collection at https://b23.tv/7dwNwzv, where you can learn what's new in the latest version.\n\nSome Java features come from another developer, Momiji142857; see Momiji142857/MomijiCrafterLib on GitHub for details.\nIf you can, go give him a few stars on GitHub.\n\nDonation Acknowledgments: Redstone Flux - donated 30\n刘某 - donated 27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头 - donated 10\n玄猫 - donated 60\n\nAcknowledgments:\nMomiji142857 - provided some Java technical support - Can you even write Java in Gensokyo?\nguiY某人 - provided the prerequisite mod AdaptiveCoreDatabase - The story starts here\n刘某 - while providing a large number of balance suggestions and bug reports, also created many mod blueprints - A true mod player\n玄猫 - developed an expansion mod for this mod - Subroutine\nDeepSeek-V4.1 - helped develop Java content - AI is so useful, you know?\n\nAnd you, the one looking at the screen."
+  },
+  {
     "repo": "alexban01/depthustry",
     "internalName": "depthustry",
     "name": "Depthustry",
@@ -5066,6 +5066,34 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers.\n\nThis is still an alpha. It doesn't work with every other mod yet, and some can break the game while both are on. If that happens, turn one of them off and tell me which mod it was."
+  },
+  {
+    "repo": "xpdustry/kotlin-runtime",
+    "internalName": "kotlin-runtime",
+    "name": "KotlinRuntime",
+    "version": "4.3.9",
+    "hidden": true,
+    "author": "Xpdustry",
+    "lastUpdated": "2027-01-01T02:06:28Z",
+    "stars": 3,
+    "minGameVersion": "157",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A companion mod for Kotlin based mods and plugins."
+  },
+  {
+    "repo": "lethyle/mindustry-coach",
+    "internalName": "mindustry-coach",
+    "name": "Mindustry Coach [WIP]",
+    "version": "1.0.0.beta.1",
+    "hidden": true,
+    "author": "Lethyle",
+    "lastUpdated": "2027-01-01T08:16:30Z",
+    "stars": 3,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Place drills and edit conveyor routes before building. Press Ctrl+P to select a vein, compare drill layouts and check delivery rates. Drag conveyors to move them or Ctrl+drag to add a branch. Queue the full plan or build it in stages. Desktop only. Disabled in PvP."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6312,34 +6340,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Adds a processor to erekir."
-  },
-  {
-    "repo": "lethyle/mindustry-coach",
-    "internalName": "mindustry-coach",
-    "name": "Mindustry Coach [WIP]",
-    "version": "1.0.0.beta.1",
-    "hidden": true,
-    "author": "Lethyle",
-    "lastUpdated": "2026-12-31T18:01:49Z",
-    "stars": 2,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Place drills and edit conveyor routes before building. Press Ctrl+P to select a vein, compare drill layouts and check delivery rates. Drag conveyors to move them or Ctrl+drag to add a branch. Queue the full plan or build it in stages. Desktop only. Disabled in PvP."
-  },
-  {
-    "repo": "teku-191/eactorio",
-    "internalName": "ei-core",
-    "name": "E星工厂-Eactorio",
-    "version": "EI0.8.6",
-    "hidden": false,
-    "author": "teku191-佰玖拾壹(主要)",
-    "lastUpdated": "2026-12-31T18:36:02Z",
-    "stars": 2,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "模组兼容性警告：本模组对于混合模组的兼容性较差，很可能与大部分主流模组都不兼容，非常不建议同时开启其他模组(尤其是修改过原版数据的模组，如饱和火力)，在你打算混合多模组游玩之前，请务必先备份好你的存档！我们不对因此行为而发生的任何问题承担任何责任。\n“哎呀我去这个苏醒怎么这么坏啊”\n模组版本:开放测试版\n当前适配游戏版本：160~160.7\n\n本模组让原版战役中两颗星球的科技互相兼容了，你可以在赛普罗游玩埃里克尔的内容，也可以反过来在埃里克尔游玩赛普罗的内容，并且添加了一些工厂来让玩家可以在所在星球上生产另一星球的物品\n模组还修改，优化了大量原版的数值与机制，同时加入了一些新内容\n注意：因为模组修改了大量原版数据，所以大部分原版的蓝图可能无法在启用模组后正常工作\n还有就是 不要混淆模组数据与原版数据！！！也不要去其他模组群等地方跳脸！！！我们不对你的跳脸行为造成的后果承担任何责任\n模组直流群：866394576\n加群可第一时间获得模组最新版以及未来的更新计划等，还有群u可以陪你联机打游戏\n模组更新日志会发布在https://b23.tv/7dwNwzv 的Eactorio E星工厂 合集，你可以在那里了解到最新版本更新了什么内容(以及作者怎么发癫)\n\n部分Java功能来自大佬Momiji142857，详情见github上的Momiji142857/MomijiCrafterLib\n如果可以的话就去github上给ta点几个star叭\n\n捐赠致谢名单:Redstone Flux-捐赠30\n刘某-捐赠27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头-捐赠10\n玄猫-捐赠60\n\n致谢名单：\nMomiji142857-提供部分Java技术支持-“在幻想乡也能写Java吗？”\nguiY某人-提供自定义核心数据库前置模组-“故事要从这里说起”\n刘某-在提出大量平衡性建议与bug反馈的同时还制作了许多模组蓝图-“真正的模组玩家”\n玄猫-为本模组开发了扩展模组-“子程序了”\nDeepSeek-V4.1-帮助开发Java内容-“AI太好用了你知道吗”\n\n以及屏幕前的你\n\n\nCan't understand Chinese? Then look below!\nMod Compatibility Warning: This mod has poor compatibility with mixed mod setups and is very likely incompatible with most mainstream mods. We strongly advise against enabling other mods at the same time (especially mods that modify vanilla data, such as SaturationFirepower). Before you plan to play with multiple mods together, be sure to back up your saves! We accept no responsibility for any issues caused by doing so.\nMod Version: Open Beta\nCurrently compatible game version: 160~160.7\nThis mod makes the technologies of the two planets in the vanilla campaign compatible with each other. You can play erekir content on serpulo, and vice versa — play serpulo content on erekir. It also adds some factories so that players can produce items from the other planet on their current planet.\nThe mod also modifies and optimizes a large amount of vanilla stats and mechanics, while adding some new content.\nNote: Because the mod modifies a large amount of vanilla data, most vanilla blueprints may not work properly after enabling the mod.\nMod ''DC'' Group(There was supposed to be a Chinese pun joke here, but... you know.): 866394576 (Honestly, I'm not even sure if you can join this QQ group)\nJoining the group lets you get the latest version of the mod and future update plans first, and group members can also play multiplayer games with you.\nThe mod changelog will be posted in the ' Eactorio E星工厂 ' collection at https://b23.tv/7dwNwzv, where you can learn what's new in the latest version.\n\nSome Java features come from another developer, Momiji142857; see Momiji142857/MomijiCrafterLib on GitHub for details.\nIf you can, go give him a few stars on GitHub.\n\nDonation Acknowledgments: Redstone Flux - donated 30\n刘某 - donated 27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头 - donated 10\n玄猫 - donated 60\n\nAcknowledgments:\nMomiji142857 - provided some Java technical support - Can you even write Java in Gensokyo?\nguiY某人 - provided the prerequisite mod AdaptiveCoreDatabase - The story starts here\n刘某 - while providing a large number of balance suggestions and bug reports, also created many mod blueprints - A true mod player\n玄猫 - developed an expansion mod for this mod - Subroutine\nDeepSeek-V4.1 - helped develop Java content - AI is so useful, you know?\n\nAnd you, the one looking at the screen."
   },
   {
     "repo": "lainoy/achievements_tab",
@@ -8400,20 +8400,6 @@
     "description": "Optional MP4 decoder for Creator of Masterpieces 0.5.0+ on Windows x64. Restart Mindustry after import. Only needed for MP4 without system FFmpeg.\nДля видео в CON на Windows x64. После установки перезапусти игру."
   },
   {
-    "repo": "october-maker/tri-mod",
-    "internalName": "triangle",
-    "name": "triangle-mod",
-    "version": "0.2.2.1",
-    "hidden": false,
-    "author": "October",
-    "lastUpdated": "2026-12-28T09:16:22Z",
-    "stars": 1,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
-  },
-  {
     "repo": "lebrops/sporbels-inventions",
     "internalName": "sporbel's inventions",
     "name": "SporBel's Inventions",
@@ -8510,6 +8496,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Search and edit schematics in the existing library. Review duplicates, merge libraries and undo file operations. Includes optional clipboard and save-name retry actions."
+  },
+  {
+    "repo": "october-maker/tri-mod",
+    "internalName": "triangle",
+    "name": "triangle-mod",
+    "version": "0.2.2.1",
+    "hidden": false,
+    "author": "October",
+    "lastUpdated": "2027-01-01T05:31:52Z",
+    "stars": 1,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "这是一个基于原版赛普罗拓展而成的模组，其创作理由只是因为作者打不过主线战役"
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10554,5 +10554,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Клиентский Java-мод для Mindustry v8 с оверлеями, автоматизацией, антигрифом, поиском логики и переводчиком чата по мотивам AbyssOfStarlight/mindustry-client."
+  },
+  {
+    "repo": "molianzheshazuce/dsh-planet",
+    "internalName": "dsh-planet",
+    "name": "自定义工坊",
+    "version": "1.47.82",
+    "hidden": true,
+    "author": "DeepSeek / 调试员：陌璃荌",
+    "lastUpdated": "2027-01-01T06:00:19Z",
+    "stars": 0,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "ZIP 模式模组：在赛普罗与埃里克尔的原始星系中加入可自由编辑的星球；支持每颗星球独立的科技树、区块地图、星球导出/导入、按区块的生存/沙盒/进攻规则与难度，以及自定义山峰/大气层/星环与地表绘制。\n\n新增内容工坊：自定义建筑（炮塔/钻机/传送带/管道/电力/防御/工厂/兵种建筑/其他）、自定义兵种与其他自定义类型（状态/天气/物资/液体/游戏机制），可编辑原版与 MOD 的全部属性、弹药/子弹；炮塔支持全新的层级贴图、弹药发射点与关键帧运动编辑。\n\n把 zip 放入 mods 目录即可安装；在地图列表底部点击「星球自定义 / 自定义建筑 / 自定义兵种 / 其他自定义」打开。"
   }
 ]
