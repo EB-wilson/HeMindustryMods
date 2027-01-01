@@ -202,7 +202,7 @@
     "version": "4.5.1",
     "hidden": false,
     "author": "twcash",
-    "lastUpdated": "2027-01-01T17:12:14Z",
+    "lastUpdated": "2027-01-01T18:52:12Z",
     "stars": 137,
     "minGameVersion": "160.7",
     "hasScripts": false,
@@ -2100,6 +2100,20 @@
     "description": "[accent]MobileConsole v1.0 - Developer Tools for Mobile Players[]\n[white]📱 Full console access on your phone or tablet![]\n[yellow]⚠️ This mod is specifically designed for mobile devices where console features are normally unavailable.[]\n[red]⚠️ SINGLE-PLAYER ONLY - This mod does not work in multiplayer![]\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[red]⚠️ IMPORTANT DISCLAIMERS:[]\n[yellow]• Not all commands may work on every device or game version[]\n[yellow]• Commands only work in single-player mode[]\n[yellow]• Building commands require appropriate permissions[]\n[yellow]• Use at your own risk - some commands may affect game performance[]\n[yellow]• This mod is in active development - bugs may occur[]\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[gold]📋 What Is This?[]\nMobileConsole brings developer tools to your mobile device. Build, spawn, modify, and control your game with over 20 commands optimized for touch screens.\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[cyan]🎮 How to Access:[]\n[white]In-Game:[]\n• Type [cyan]/customhelp[] in chat to see all commands\n• Type [cyan]/chelp[] for console system help\n[white]Settings Menu:[]\n• Open Settings → Developer Console\n• Tap [cyan]Open Console[] button\n[white]Quick Commands:[]\n• Type any command in chat starting with /\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[lime]🏗️ Building Commands:[]\n[cyan]/wallcore [type][] - Builds walls around your core\n[cyan]/fill     [] - Fill area with blocks\n[cyan]/clear [radius][] - Clear buildings around position\n[cyan]/conveyor    [] - Build conveyor lines\n[cyan]/powerline    [] - Create power connections\n[cyan]/wallline     [type][] - Draw wall lines\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[yellow]🔧 Modification Commands:[]\n[cyan]/upgrade  [] - Upgrade building types\n[cyan]/replace  [] - Replace blocks\n[cyan]/toggle [block][] - Enable/disable buildings\n[cyan]/repair[] - Repair all damaged buildings\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[royal]⚔️ Unit Commands:[]\n[cyan]/spawn   [x] [y][] - Spawn units\n[cyan]/healunits[] - Restore all friendly units to full health\n[cyan]/rally[] - Command units to your position\n[cyan]/killenemies [radius][] - Eliminate enemies\n[cyan]/units[] - Display unit statistics\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[cyan]⚡ Quick Actions:[]\n[cyan]/turrets[] - Toggle all turrets\n[cyan]/power[] - Display power grid statistics\n[cyan]/resources[] - Check core resources\n[cyan]/screenshot[] - Take clean screenshot\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[lime]🖥️ Console System:[]\n[cyan]/chelp[] - Show console help\n[cyan]/clear[] - Clear console logs\n[cyan]/scan[] - Scan for available commands\n[cyan]/stats[] - Show console statistics\n[cyan]/commands[] - List all detected commands\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[gold]🎯 Features:[]\n• Command history (last 50 commands)\n• Favorites system\n• Log management (1,500 entries)\n• Search and filter functionality\n• Touch-optimized interface\n• Color-coded logs\n• Mod management system\n[accent]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[]\n[white]Type [cyan]/customhelp[] in chat or open Settings → Developer Console to start![]\n[yellow]Report issues on GitHub: github.com/SamielXD/MobileConsole[]\n[white]- SamielXD[]"
   },
   {
+    "repo": "silinveredno/newhorizonmod-schematics",
+    "internalName": "nh-scheme-pack",
+    "name": "New Horizon schematics pack",
+    "version": "0.5.1",
+    "hidden": true,
+    "author": "Silin Veredno",
+    "lastUpdated": "2026-07-04T19:46:32Z",
+    "stars": 10,
+    "minGameVersion": "146",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "\nRU\nМод добавляет Схемы для модификации New Horizon. Тег: +\n\nENG\nThe mod adds Schematics for the New Horizon modification. Tag: +\nMy Discord: silinveredno_edmstep\n"
+  },
+  {
     "repo": "mnchetra/mapgenerator",
     "internalName": "mapgenerator",
     "name": "MapGenerator",
@@ -2308,20 +2322,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A library for adding icons to game font."
-  },
-  {
-    "repo": "silinveredno/newhorizonmod-schematics",
-    "internalName": "nh-scheme-pack",
-    "name": "New Horizon schematics pack",
-    "version": "0.5.1",
-    "hidden": true,
-    "author": "Silin Veredno",
-    "lastUpdated": "2026-07-04T19:46:32Z",
-    "stars": 9,
-    "minGameVersion": "146",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "\nRU\nМод добавляет Схемы для модификации New Horizon. Тег: +\n\nENG\nThe mod adds Schematics for the New Horizon modification. Tag: +\nMy Discord: silinveredno_edmstep\n"
   },
   {
     "repo": "a-r-k-n-e-t/extended-erekir-campaign",
@@ -3990,6 +3990,20 @@
     "description": "Matter, void energy, advanced power, turrets, and units for Mindustry v8."
   },
   {
+    "repo": "itsxeroc/scheme-size",
+    "internalName": "scheme-size",
+    "name": "!Scheme Size",
+    "version": "3.0.0",
+    "hidden": true,
+    "author": "Mithra\nOriginal: xzxADIxzx",
+    "lastUpdated": "2026-11-25T11:13:27Z",
+    "stars": 4,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "A custom port of Scheme Size for newer Mindustry builds.\n\nStarted as a schematic size increase, now a set of QoL and admin tools: bigger schematics, building helpers, renderer options, AI, keybinds, CLaJ, and an advanced console.\n\nClient & server:\nSame jar works as a normal client mod and on a dedicated server. On a vanilla server (without this mod) you still get client QoL. If the server also has the jar, admin tools like fill, items, units, teleport and rules sync over the network - even when you are not the local host. Those actions require admin.\n\nRequires Mindustry v160+. One jar for desktop and mobile (v160+). Vanilla recommended.\n\nOriginal mod by xzxADIxzx. Port by Mithra. The original author is not involved in this port.\n\n\n - Schematic size 512\n - Building & renderer tools\n - Admin tools (optional server sync)\n - AI support\n - CLaJ, keybinds, updater\n - Advanced console & rule setter"
+  },
+  {
     "repo": "itzmellory/starlight",
     "internalName": "starlight",
     "name": "Starlight",
@@ -4102,20 +4116,6 @@
     "description": "Adds up to 4 live camera windows, so you can keep an eye on a factory, a front line or a build while you play somewhere else.\n\nWorks on desktop and Android. Android support is made for tablets; phones are experimental. iOS cannot load Java mods.\n\nControls on desktop\nF4 adds a camera at your current view, F2 hides or shows them all. Both keys can be changed in the mod's settings or the controls settings.\nRight-drag inside a window to move the camera and scroll to zoom. Drag the title bar to move the window and its corner to resize it.\n\nControls on Android\nUse the small bar on the left of the screen to add cameras and to hide or show them.\nDrag inside a window with one finger to move the camera and pinch to zoom. Drag the title bar to move the window and its corner to resize it.\n\nFeatures\nDrag a window to an edge of the screen for a split screen, or to a corner to snap it there, pin it in place, or move cameras to separate desktop windows (experimental, desktop only).\nRefresh rate, opacity and the look of the windows can be changed in the settings: pick the New or Legacy style, or make your own.\n\nClient-side only: servers do not need the mod, and cameras never show anything hidden by fog of war."
   },
   {
-    "repo": "logicswarm/xeoionlogicnest",
-    "internalName": "axeo-mod",
-    "name": "Axeon; Planet Mod",
-    "version": "1.6",
-    "hidden": false,
-    "author": "LogicNest",
-    "lastUpdated": "2026-12-29T21:49:20Z",
-    "stars": 4,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
-  },
-  {
     "repo": "justsharga/modar-sharga",
     "internalName": "mod-ar",
     "name": "Ark of Rebirth",
@@ -4170,6 +4170,20 @@
     "hasScripts": false,
     "hasJava": false,
     "description": "inspired by the periodic madness factorio mod\nDOESNT WORK WITH VANILLA MAPS\nTHIS MOD IS UNFINISHED"
+  },
+  {
+    "repo": "logicswarm/xeoionlogicnest",
+    "internalName": "axeo-mod",
+    "name": "Axeon; Planet Mod",
+    "version": "1.6",
+    "hidden": false,
+    "author": "LogicNest",
+    "lastUpdated": "2027-01-01T20:29:50Z",
+    "stars": 4,
+    "minGameVersion": "160.8",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Adds a new planet and faction for it by LogicNest!\n\n\n ----------------| Dependencies: |---------------\n \n > Need Cosmic out; makes a system map.\n \n ------------------| Credits: |------------------\n \n > Harrison - Remade Astro Tier 3 Tank Texture.\n "
   },
   {
     "repo": "justvi333/svapipai-mod",
@@ -4788,20 +4802,6 @@
     "description": "Automatically adds fluid cell items for every fluid in game, including those from mods."
   },
   {
-    "repo": "itsxeroc/scheme-size",
-    "internalName": "scheme-size",
-    "name": "!Scheme Size",
-    "version": "3.0.0",
-    "hidden": true,
-    "author": "Mithra\nOriginal: xzxADIxzx",
-    "lastUpdated": "2026-11-25T11:13:27Z",
-    "stars": 3,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "A custom port of Scheme Size for newer Mindustry builds.\n\nStarted as a schematic size increase, now a set of QoL and admin tools: bigger schematics, building helpers, renderer options, AI, keybinds, CLaJ, and an advanced console.\n\nClient & server:\nSame jar works as a normal client mod and on a dedicated server. On a vanilla server (without this mod) you still get client QoL. If the server also has the jar, admin tools like fill, items, units, teleport and rules sync over the network - even when you are not the local host. Those actions require admin.\n\nRequires Mindustry v160+. One jar for desktop and mobile (v160+). Vanilla recommended.\n\nOriginal mod by xzxADIxzx. Port by Mithra. The original author is not involved in this port.\n\n\n - Schematic size 512\n - Building & renderer tools\n - Admin tools (optional server sync)\n - AI support\n - CLaJ, keybinds, updater\n - Advanced console & rule setter"
-  },
-  {
     "repo": "mitemi/mitemi-difficulty",
     "internalName": "mitemidifficulty",
     "name": "Mitemi Difficulty",
@@ -4970,20 +4970,6 @@
     "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
   },
   {
-    "repo": "penguip/a-mindustry-mod",
-    "internalName": "beepdustry",
-    "name": "BEEPDUSTRY",
-    "version": "0.7",
-    "hidden": false,
-    "author": "DNAlly/penguip\nSound wave sprite from Asthosus\nRho shoot SFX from Napelus\nMelee tree shoot SFX from Exoprosopa",
-    "lastUpdated": "2026-12-28T20:45:39Z",
-    "stars": 3,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
-  },
-  {
     "repo": "determination-wind/pinyinsearchsupport",
     "internalName": "pinyinsearchsupport-dev",
     "name": "PinyinSearchSupport / 拼音搜索支持",
@@ -5012,20 +4998,6 @@
     "description": "磨米机库.\n2026-12-28"
   },
   {
-    "repo": "alexban01/depthustry",
-    "internalName": "depthustry",
-    "name": "Depthustry",
-    "version": "0.1.3",
-    "hidden": true,
-    "author": "ofetios",
-    "lastUpdated": "2026-12-31T19:54:23Z",
-    "stars": 3,
-    "minGameVersion": "160.8",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers.\n\nThis is still an alpha. It doesn't work with every other mod yet, and some can break the game while both are on. If that happens, turn one of them off and tell me which mod it was."
-  },
-  {
     "repo": "xpdustry/kotlin-runtime",
     "internalName": "kotlin-runtime",
     "name": "KotlinRuntime",
@@ -5038,20 +5010,6 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "A companion mod for Kotlin based mods and plugins."
-  },
-  {
-    "repo": "lethyle/mindustry-coach",
-    "internalName": "mindustry-coach",
-    "name": "Mindustry Coach [WIP]",
-    "version": "1.0.0-beta.2",
-    "hidden": true,
-    "author": "Lethyle",
-    "lastUpdated": "2027-01-01T12:32:18Z",
-    "stars": 3,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Place drills and edit conveyor routes before building. Press Ctrl+P to select a vein, compare drill layouts and check delivery rates. Drag conveyors to move them or Ctrl+drag to add a branch. Queue the full plan or build it in stages. Desktop only. Disabled in PvP."
   },
   {
     "repo": "meleych/modding-tools-melu",
@@ -5082,18 +5040,60 @@
     "description": "Quick bar + tabbed menu: help builders, build planner, auto mine, auto Heal, speed boost (works best ofline) , anti-grief, rebuild, overlays, and user detection."
   },
   {
+    "repo": "lethyle/mindustry-coach",
+    "internalName": "mindustry-coach",
+    "name": "Mindustry Coach [WIP]",
+    "version": "1.0.0-beta.2",
+    "hidden": true,
+    "author": "Lethyle",
+    "lastUpdated": "2027-01-01T19:23:53Z",
+    "stars": 3,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Place drills and edit conveyor routes before building. Press Ctrl+P to select a vein, compare drill layouts and check delivery rates. Drag conveyors to move them or Ctrl+drag to add a branch. Queue the full plan or build it in stages. Desktop only. Disabled in PvP."
+  },
+  {
     "repo": "teku-191/eactorio",
     "internalName": "ei-core",
     "name": "E星工厂-Eactorio",
     "version": "EI0.8.6",
     "hidden": false,
     "author": "teku191-佰玖拾壹(主要)",
-    "lastUpdated": "2027-01-01T16:26:13Z",
+    "lastUpdated": "2027-01-01T19:54:16Z",
     "stars": 3,
     "minGameVersion": "160",
     "hasScripts": false,
     "hasJava": true,
     "description": "模组兼容性警告：本模组对于混合模组的兼容性较差，很可能与大部分主流模组都不兼容，非常不建议同时开启其他模组(尤其是修改过原版数据的模组，如饱和火力)，在你打算混合多模组游玩之前，请务必先备份好你的存档！我们不对因此行为而发生的任何问题承担任何责任。\n“哎呀我去这个苏醒怎么这么坏啊”\n模组版本:开放测试版\n当前适配游戏版本：160~160.7\n\n本模组让原版战役中两颗星球的科技互相兼容了，你可以在赛普罗游玩埃里克尔的内容，也可以反过来在埃里克尔游玩赛普罗的内容，并且添加了一些工厂来让玩家可以在所在星球上生产另一星球的物品\n模组还修改，优化了大量原版的数值与机制，同时加入了一些新内容\n注意：因为模组修改了大量原版数据，所以大部分原版的蓝图可能无法在启用模组后正常工作\n还有就是 不要混淆模组数据与原版数据！！！也不要去其他模组群等地方跳脸！！！我们不对你的跳脸行为造成的后果承担任何责任\n模组直流群：866394576\n加群可第一时间获得模组最新版以及未来的更新计划等，还有群u可以陪你联机打游戏\n模组更新日志会发布在https://b23.tv/7dwNwzv 的Eactorio E星工厂 合集，你可以在那里了解到最新版本更新了什么内容(以及作者怎么发癫)\n\n部分Java功能来自大佬Momiji142857，详情见github上的Momiji142857/MomijiCrafterLib\n如果可以的话就去github上给ta点几个star叭\n\n捐赠致谢名单:Redstone Flux-捐赠30\n刘某-捐赠27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头-捐赠10\n玄猫-捐赠60\n\n致谢名单：\nMomiji142857-提供部分Java技术支持-“在幻想乡也能写Java吗？”\nguiY某人-提供自定义核心数据库前置模组-“故事要从这里说起”\n刘某-在提出大量平衡性建议与bug反馈的同时还制作了许多模组蓝图-“真正的模组玩家”\n玄猫-为本模组开发了扩展模组-“子程序了”\nDeepSeek-V4.1-帮助开发Java内容-“AI太好用了你知道吗”\n\n以及屏幕前的你\n\n\nCan't understand Chinese? Then look below!\nMod Compatibility Warning: This mod has poor compatibility with mixed mod setups and is very likely incompatible with most mainstream mods. We strongly advise against enabling other mods at the same time (especially mods that modify vanilla data, such as SaturationFirepower). Before you plan to play with multiple mods together, be sure to back up your saves! We accept no responsibility for any issues caused by doing so.\nMod Version: Open Beta\nCurrently compatible game version: 160~160.7\nThis mod makes the technologies of the two planets in the vanilla campaign compatible with each other. You can play erekir content on serpulo, and vice versa — play serpulo content on erekir. It also adds some factories so that players can produce items from the other planet on their current planet.\nThe mod also modifies and optimizes a large amount of vanilla stats and mechanics, while adding some new content.\nNote: Because the mod modifies a large amount of vanilla data, most vanilla blueprints may not work properly after enabling the mod.\nMod ''DC'' Group(There was supposed to be a Chinese pun joke here, but... you know.): 866394576 (Honestly, I'm not even sure if you can join this QQ group)\nJoining the group lets you get the latest version of the mod and future update plans first, and group members can also play multiplayer games with you.\nThe mod changelog will be posted in the ' Eactorio E星工厂 ' collection at https://b23.tv/7dwNwzv, where you can learn what's new in the latest version.\n\nSome Java features come from another developer, Momiji142857; see Momiji142857/MomijiCrafterLib on GitHub for details.\nIf you can, go give him a few stars on GitHub.\n\nDonation Acknowledgments: Redstone Flux - donated 30\n刘某 - donated 27.85\n宇宙雷霆霹雳超绝无敌炫彩骷髅头 - donated 10\n玄猫 - donated 60\n\nAcknowledgments:\nMomiji142857 - provided some Java technical support - Can you even write Java in Gensokyo?\nguiY某人 - provided the prerequisite mod AdaptiveCoreDatabase - The story starts here\n刘某 - while providing a large number of balance suggestions and bug reports, also created many mod blueprints - A true mod player\n玄猫 - developed an expansion mod for this mod - Subroutine\nDeepSeek-V4.1 - helped develop Java content - AI is so useful, you know?\n\nAnd you, the one looking at the screen."
+  },
+  {
+    "repo": "alexban01/depthustry",
+    "internalName": "depthustry",
+    "name": "Depthustry",
+    "version": "0.2.0",
+    "hidden": true,
+    "author": "ofetios",
+    "lastUpdated": "2027-01-01T20:23:44Z",
+    "stars": 3,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers.\n\nDesktop only for now. It doesn't work on phones or tablets.\n\nThis is still an alpha. It doesn't work with every other mod yet, and some can break the game while both are on. If that happens, turn one of them off and tell me which mod it was."
+  },
+  {
+    "repo": "penguip/a-mindustry-mod",
+    "internalName": "beepdustry",
+    "name": "BEEPDUSTRY",
+    "version": "0.7",
+    "hidden": false,
+    "author": "DNAlly/penguip\nSound wave sprite from Asthosus\nRho shoot SFX from Napelus\nMelee tree shoot SFX from Exoprosopa",
+    "lastUpdated": "2027-01-01T21:13:19Z",
+    "stars": 3,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6300,20 +6300,6 @@
     "description": "Меняет текстуры мода NewHorizon."
   },
   {
-    "repo": "accollide/minecraftdustryjson",
-    "internalName": "minecraftdustry",
-    "name": "Minecraftdustry",
-    "version": "0.1",
-    "hidden": false,
-    "author": "EchoSlayer",
-    "lastUpdated": "2026-12-31T05:21:26Z",
-    "stars": 2,
-    "minGameVersion": "136",
-    "hasScripts": false,
-    "hasJava": false,
-    "description": "Minecraft mod content release. 2/13 maps done. I have a forum for this on the mindustry discord if you want to check it out and see what im working on, suggest features or changes, help with mapping (please), see what I have planned, give feedback or just chill. \n Note existing some existing content WILL break when I switch dependencies from hjson++ to multicrafter for several reasons. \n https://discord.com/channels/391020510269669376/1583721832463470722 \n"
-  },
-  {
     "repo": "lainoy/erekir_fracture",
     "internalName": "erekir-fracture",
     "name": "Erekir Fracture",
@@ -6356,6 +6342,20 @@
     "description": "Adds an achievements menu to the game."
   },
   {
+    "repo": "omega-233/too-many-schem",
+    "internalName": "schematic-library",
+    "name": "Too Many Schem · 蓝图库增强",
+    "version": "1.1",
+    "hidden": true,
+    "author": "oMega · 欧米茄",
+    "lastUpdated": "2026-12-31T22:44:28Z",
+    "stars": 2,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Search and edit schematics in the existing library. Review duplicates, merge libraries and undo file operations. Includes optional clipboard and save-name retry actions."
+  },
+  {
     "repo": "anstar263/galaxy",
     "internalName": "galaxy",
     "name": "星系Galaxy",
@@ -6370,18 +6370,46 @@
     "description": "星系 Mod（由 Mindustry v5 完整重写为 Java Mod，适配 Mindustry v160.8）。\n包含星系完整物品链、工厂动画、特色炮塔、灵能盾墙与升级器、手摇发电机、重钢机甲与星际单位。\n\n星系为原版添加了多个星球以及更贴近现实的机制，如温度，气压，重力，辐射等（初步实现框架，具体机制请等待后续更新）。\n建造你的星舰（后续实现），航行于各星球之间，利用星际物流完成跨星际工程。\n逐步探索各个星球，每通关一个星球的所有战役地图，你将解锁一项强大魔幻能力（例如太阴星就是灵能量）。\n模组既有贴合现实世界的物理化学机制及合理配方，又有像灵能量这样的非现实机制。\n\n感谢 2356 整理科技树。\n\n如果你有任何问题或建议，请通过以下方式联系我们：\nQQ群: 953341609\n作者QQ: 2631444979\n作者邮箱：2631444979@qq.com\n\n---\n\nGalaxy Mod (completely rewritten in native Java from Mindustry v5, built for Mindustry v160.8).\nFeatures full Galaxy item chains, animated factories, unique turrets, Psionic Shield Walls & Upgrader, Hand-Crank Generator, Heavy Steel Mech, and interstellar units.\n\nGalaxy expands the vanilla game with multiple new planets and realistic environmental mechanics including temperature, atmospheric pressure, gravity, and radiation (core framework implemented; full gameplay effects coming in future updates).\nBuild your starship (planned), voyage across planets, and use interplanetary logistics to construct cross-planetary megaprojects.\nExplore planet by planet—clearing all campaign sectors on a planet unlocks a powerful arcane ability (such as Psionic Energy on Moon / Taiyin).\nThis mod blends grounded real-world physics, chemistry, and logical recipes with fantastical exotic mechanics like Psionic Energy.\n\nSpecial thanks to 2356 for organizing the tech tree.\n\nIf you have any questions or suggestions, feel free to contact us:\nQQ Group: 953341609\nAuthor QQ: 2631444979\nEmail: 2631444979@qq.com"
   },
   {
+    "repo": "meleych/trieg-melu",
+    "internalName": "trieg-melu",
+    "name": "Trieg",
+    "version": "0.0.8, build 18, act 1",
+    "hidden": false,
+    "author": "Trieg team <3",
+    "lastUpdated": "2027-01-01T19:42:49Z",
+    "stars": 2,
+    "minGameVersion": "159.4",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "This modification adds new planet called \"Trieg\" and other planet \"B-073\", anyways mod will be focused on trieg when B-073 will be a test polygon for my silly ideas :3\nThere is a list of peoples who helped with the mod: \nMelushka / Owner\nMuriloshko / Mapper / Spriter\nRuru / Spriter\n\nHave fun!"
+  },
+  {
     "repo": "akilis81x/fenadi",
     "internalName": "fenadi",
     "name": "Fenadi",
     "version": "0.1",
     "hidden": false,
     "author": "Akilis81",
-    "lastUpdated": "2027-01-01T13:31:32Z",
+    "lastUpdated": "2027-01-01T23:07:06Z",
     "stars": 2,
     "minGameVersion": "154.1",
     "hasScripts": true,
     "hasJava": false,
     "description": "English:\n\nExplores the materialistic chaos that once plagued the surface of Fenadi. (In progress, everything is temporary).\n\nA new planet that brings with it exclusively *156 blocks, 23 sectors with a difficulty that increases as you advance in the hostile world and as a personal addiction the story of the tragedy that happened to the celestial body Fenadi and how it came to such a state today.\n\nEspañol:\n\nExplora el caos materialista que una vez asoló la superficie de Fenadi. (En desarrollo, todo es temporal).\n\nUn nuevo planeta que trae consigo exclusivamente *156 bloques, *23 sectores con una dificultad que aumenta a medida que avanzas en el mundo hostil y como adicción personal la historia de la tragedia que le ocurrió al cuerpo celeste Fenadi y cómo llegó a tal estado hoy.\n\nmy Discord: akilidez_81x"
+  },
+  {
+    "repo": "accollide/minecraftdustryjson",
+    "internalName": "minecraftdustry",
+    "name": "Minecraftdustry",
+    "version": "0.1",
+    "hidden": false,
+    "author": "EchoSlayer",
+    "lastUpdated": "2027-01-01T23:17:07Z",
+    "stars": 2,
+    "minGameVersion": "136",
+    "hasScripts": false,
+    "hasJava": false,
+    "description": "Minecraft mod content release. 2/13 maps done. I have a forum for this on the mindustry discord if you want to check it out and see what im working on, suggest features or changes, help with mapping (please), see what I have planned, give feedback or just chill. \n Note existing some existing content WILL break when I switch dependencies from hjson++ to multicrafter for several reasons. \n https://discord.com/channels/391020510269669376/1583721832463470722 \n"
   },
   {
     "repo": "lehanchic/factory-units",
@@ -8512,20 +8540,6 @@
     "description": "Runs one campaign sector per server instance, with a shared campaign folder (sector saves, sector info, research). Server-side only. Part of the multi-sector campaign setup."
   },
   {
-    "repo": "omega-233/too-many-schem",
-    "internalName": "schematic-library",
-    "name": "Too Many Schem · 蓝图库增强",
-    "version": "1.1",
-    "hidden": true,
-    "author": "oMega · 欧米茄",
-    "lastUpdated": "2026-12-31T22:44:28Z",
-    "stars": 1,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Search and edit schematics in the existing library. Review duplicates, merge libraries and undo file operations. Includes optional clipboard and save-name retry actions."
-  },
-  {
     "repo": "october-maker/tri-mod",
     "internalName": "triangle",
     "name": "triangle-mod",
@@ -8596,20 +8610,6 @@
     "description": "将 Minecraft 经典模组 Lucky Block 的玩法移植到像素工厂。8 种幸运方块、幸运抽奖机、幸运剑/弓/药水炮塔，100+ 种随机结果。"
   },
   {
-    "repo": "simussrsg/live-mod-manager",
-    "internalName": "hotwire",
-    "name": "Live Mod Manager",
-    "version": "1.1.0",
-    "hidden": true,
-    "author": "Simuss",
-    "lastUpdated": "2027-01-01T10:54:20Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Enable, disable, reload & install mods live — zero game restarts! Includes GitHub browser, Dev Mode auto-reload & CrashGuard isolation. (Desktop JVM, Mindustry v160.9+)"
-  },
-  {
     "repo": "freatex1/extra-music",
     "internalName": "extra-music",
     "name": "Extra Music",
@@ -8636,6 +8636,48 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Красивые эффекты: новый вид пуль и снарядов, новый луч Испепелителя, всплески жидкостей, строительство/удаление, динамический свет, красивые планеты и космос, новые звуки, анимированное меню, текстуры жидкостей, силовые купола, красивая погода, следы юнитов, полоски здоровья и цифры урона, импульсы по линиям передач и искры на поворотах конвейеров, переключатель качества и совершенно новый интерфейс «Призма» (скошенные панели, плавные анимации окон и кнопок) с 7 темами."
+  },
+  {
+    "repo": "teku-191/momiji-tekulib",
+    "internalName": "momiji-lib",
+    "name": "MomijiLib",
+    "version": "1.9.2",
+    "hidden": false,
+    "author": "[sky]Momiji142857[white]",
+    "lastUpdated": "2027-01-01T19:46:28Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "磨米机库.\n2026-10-18"
+  },
+  {
+    "repo": "simussrsg/live-mod-manager",
+    "internalName": "hotwire",
+    "name": "Live Mod Manager",
+    "version": "1.1.3",
+    "hidden": true,
+    "author": "Simuss",
+    "lastUpdated": "2027-01-01T20:42:36Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Enable, disable, reload & install mods live — zero game restarts! Includes GitHub browser, Dev Mode auto-reload & CrashGuard isolation. (Desktop JVM, Mindustry v160.9+)"
+  },
+  {
+    "repo": "oleksiy1409liut/library-of-oleksia",
+    "internalName": "library-of-oleksia",
+    "name": "Library of Oleksia",
+    "version": "1.1",
+    "hidden": false,
+    "author": "olek",
+    "lastUpdated": "2027-01-01T22:10:01Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "One mod with Multiblock (rotatable blocks of any shape), Research Labs (a separate research tree) and Corrosion & Hazards (corrosion, fire and explosions in pipes and conveyors)."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10584,20 +10626,6 @@
     "description": "A new kind of map. You get some time to build, then enemies keep appearing one by one or in groups at random places along all edges of the map, in stages with pauses between them. Survive them all to win.\n\nTurn any map into a siege in the map editor: Map Info > Rules > Siege. Choose the units, their rate and the length of every stage, or generate a new sector made for a siege. Works on Serpulo and Erekir.\n\nIn multiplayer only the host needs the mod. Desktop only for now."
   },
   {
-    "repo": "god3532/new-era",
-    "internalName": "new_era",
-    "name": "New Era",
-    "version": "1.2.0",
-    "hidden": false,
-    "author": "god353",
-    "lastUpdated": "2026-12-31T11:03:52Z",
-    "stars": 0,
-    "minGameVersion": "154",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Новая эра индустрии и войны.\nДобавляет уникальные сплавы, вооружение и логистику.\n➤ Новые патроны, жидкости и производственные цепочки.\n➤ Сверхпрочные стены и мощные турели.\n➤ Улучшенные юниты и энергосистемы.\nВерсия 1.2 | Автор: god353"
-  },
-  {
     "repo": "reyortsedlana/testmodmdt",
     "internalName": "nvts",
     "name": "nava's test",
@@ -10668,20 +10696,6 @@
     "description": "实验性 Mod，不保证全部功能或版本可用。代码由 DeepSeek 编写，思路来自 yancat。在模组菜单或本地单人游戏的暂停菜单里一键重新加载全部 Mod，并自动恢复当前地图状态。"
   },
   {
-    "repo": "teku-191/momiji-tekulib",
-    "internalName": "momiji-lib",
-    "name": "MomijiLib",
-    "version": "1.9.2",
-    "hidden": false,
-    "author": "[sky]Momiji142857[white]",
-    "lastUpdated": "2027-01-01T16:19:17Z",
-    "stars": 0,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "磨米机库.\n2026-10-18"
-  },
-  {
     "repo": "keainie77/quick-wheel-menu",
     "internalName": "radial-action-wheel",
     "name": "快捷轮盘 / Radial Action Wheel",
@@ -10694,5 +10708,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Client-side radial action menu for building, game UI, blueprints, chat and local JS actions. / 客户端快捷动作轮盘，支持选建筑、打开游戏界面、放置蓝图、发送聊天和本地 JS 动作。"
+  },
+  {
+    "repo": "god3532/new-era",
+    "internalName": "new_era",
+    "name": "New Era",
+    "version": "1.2.0",
+    "hidden": false,
+    "author": "god353",
+    "lastUpdated": "2027-01-01T18:47:23Z",
+    "stars": 0,
+    "minGameVersion": "154",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Новая эра индустрии и войны.\nДобавляет уникальные сплавы, вооружение и логистику.\n➤ Новые патроны, жидкости и производственные цепочки.\n➤ Сверхпрочные стены и мощные турели.\n➤ Улучшенные юниты и энергосистемы.\nВерсия 1.2 | Автор: god353"
   }
 ]
