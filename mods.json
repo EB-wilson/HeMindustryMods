@@ -62,8 +62,8 @@
     "version": "v5.6.1-v8",
     "hidden": true,
     "author": "[#FFC2D1]S[#FFADC2]h[#FF97B3]a[#FF81A3]r[#FF6C94]l[#F45885]o[#E84375]t[#DD2F67]t[#D11A58]e[]",
-    "lastUpdated": "2027-01-01T07:24:30Z",
-    "stars": 268,
+    "lastUpdated": "2027-01-02T04:22:54Z",
+    "stars": 269,
     "minGameVersion": "160.7",
     "hasScripts": false,
     "hasJava": true,
@@ -105,7 +105,7 @@
     "hidden": true,
     "author": "sk7725",
     "lastUpdated": "2026-04-13T00:22:11Z",
-    "stars": 192,
+    "stars": 193,
     "minGameVersion": "136",
     "hasScripts": true,
     "hasJava": false,
@@ -140,6 +140,20 @@
     "description": "Install for fresh and revised mindustry experience"
   },
   {
+    "repo": "blackdeluxecat/mi2-utilities-java",
+    "internalName": "mi2-utilities-java",
+    "name": "MI2-Utilities Java",
+    "version": "1.16.2",
+    "hidden": true,
+    "author": "BlackDeluxeCat",
+    "lastUpdated": "2026-09-13T14:37:50Z",
+    "stars": 148,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "QOL Mod, powerful assists to vanilla gameplay. For destined Mindustry players."
+  },
+  {
     "repo": "3snake3/sapphirium",
     "internalName": "sapphirium",
     "name": "Sapphirium",
@@ -152,20 +166,6 @@
     "hasScripts": true,
     "hasJava": true,
     "description": "Ah the Sapphirium, sounds good right? \nLet us introduce the list of content it includes: A hell amount of fraction turrets, brand new fraction units and in the end new interesting materials. \nIn next updates we want to introduce some pretty big expansion to erekir, stay tune.\n\nContentmaker & Helpers List: \nKostolom - Balance maker, map maker, source of ideas. Discord profile kostolom#9777 \nLaim - Spriter, map maker, a small helper with a code. Discord profile LaIm-Ik.json#5237\nLiplum - Java coder. Discord profile Liplum#2623 \nFerret Fantasy - Spriter. Discord profile sundered#8134 \nDr.Shramberg - A small script helper. Discord profile ADG021222#7589 \nFox1va - A small helper. Discord profile Fox1va_#3532 \nVervalamis - Spriter. Discord profile Saigo no-nozomi#1206 \n\nThanks everyone for support."
-  },
-  {
-    "repo": "blackdeluxecat/mi2-utilities-java",
-    "internalName": "mi2-utilities-java",
-    "name": "MI2-Utilities Java",
-    "version": "1.16.2",
-    "hidden": true,
-    "author": "BlackDeluxeCat",
-    "lastUpdated": "2026-09-13T14:37:50Z",
-    "stars": 147,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "QOL Mod, powerful assists to vanilla gameplay. For destined Mindustry players."
   },
   {
     "repo": "eschatologue/unlimited-armament-works",
@@ -329,11 +329,25 @@
     "hidden": true,
     "author": "Pointifix",
     "lastUpdated": "2026-05-30T09:43:24Z",
-    "stars": 79,
+    "stars": 80,
     "minGameVersion": "158",
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds tools for automatically filling resource patches with drills"
+  },
+  {
+    "repo": "eb-wilson/toomanyitems",
+    "internalName": "tmi",
+    "name": "Too Many Items",
+    "version": "3.3",
+    "hidden": true,
+    "author": "EBwilson",
+    "lastUpdated": "2026-09-21T17:06:22Z",
+    "stars": 78,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "An auxiliary mod that provides you with quick retrieval of production and collection guidance information for materials, units, buildings, minerals, etc., so that you are no longer overwhelmed by installing too many mods.\n\n---\n\n一个辅助mod，为您提供快速检索材料，单位，建筑和矿物等的生产与采集引导信息，让您不再因为安装了太多mod而不知所措"
   },
   {
     "repo": "tnmspiroct/exoprosopa",
@@ -348,20 +362,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "  [#93E2EE]Exoprosopa[] adds a new planet, Frostnova, into the game.\n  Frostnova is a deceptively frozen planet. A volatile and hazardous tundra hides a dormant faction, Astral.\n  It has a fully playable campaign with 20 campaign and 11 optional maps. \n  \n  Polished content & linear campaign progression.\n  Contains over 320 pieces of unique content, including blocks, liquids, items, units and specialized guardian.\n  Pure modded without reuse any vanilla content.\n  \n  [accent]If you find any issues or want to gives suggestions\n  feel free to join the Exoprosopa Discord server.\n  Check it on my profile. My username is tnmspiroctmain[].\n  \n  [#93E2EE]Exoprosopa[] is available in the following languages:\n  - English\n  - Indonesian\n  - Russian\n  - Simplified Chinese\n\nEnjoy!"
-  },
-  {
-    "repo": "eb-wilson/toomanyitems",
-    "internalName": "tmi",
-    "name": "Too Many Items",
-    "version": "3.3",
-    "hidden": true,
-    "author": "EBwilson",
-    "lastUpdated": "2026-09-21T17:06:22Z",
-    "stars": 77,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "An auxiliary mod that provides you with quick retrieval of production and collection guidance information for materials, units, buildings, minerals, etc., so that you are no longer overwhelmed by installing too many mods.\n\n---\n\n一个辅助mod，为您提供快速检索材料，单位，建筑和矿物等的生产与采集引导信息，让您不再因为安装了太多mod而不知所措"
   },
   {
     "repo": "teamoct/fos",
@@ -385,7 +385,7 @@
     "hidden": false,
     "author": "DeerCarbonate",
     "lastUpdated": "2027-01-01T12:14:52Z",
-    "stars": 66,
+    "stars": 67,
     "minGameVersion": "160",
     "hasScripts": true,
     "hasJava": false,
@@ -399,7 +399,7 @@
     "hidden": true,
     "author": "MEEP of Faith",
     "lastUpdated": "2026-12-31T00:34:24Z",
-    "stars": 64,
+    "stars": 65,
     "minGameVersion": "158.1",
     "hasScripts": false,
     "hasJava": true,
@@ -510,7 +510,7 @@
     "version": "2.1.3.6",
     "hidden": false,
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2027-01-01T13:35:06Z",
+    "lastUpdated": "2027-01-02T03:02:52Z",
     "stars": 56,
     "minGameVersion": "160",
     "hasScripts": false,
@@ -3430,20 +3430,6 @@
     "description": "Visual effects only: water with reflections, ice and ground effects, directional block shadows, lights that blocks and units stop, metal glint, hand-drawn normal maps that light blocks and units by calculation, engines of units as streaks of light, shields like glass bubbles, explosions with shock waves and scorch marks, waves from menders, status effects shown on units, weather on the ground (rain, snow, sandstorms), heat haze, smoke shadows, slag, tar and cryofluid, day and night, lasers that burn what they hit, a living map behind the main menu, live previews beside the settings, and a colour pass. Every effect can be switched off in Settings > Shaders. Client-side, adds no content. Desktop and Android. Tested on v160.8 and v160.9."
   },
   {
-    "repo": "youming66681/magic",
-    "internalName": "magic",
-    "name": "幻境/magical",
-    "version": "0.21",
-    "hidden": false,
-    "author": "幻境模组制作团队",
-    "lastUpdated": "2026-12-31T09:39:40Z",
-    "stars": 5,
-    "minGameVersion": "159",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "幻境永无止境\n模组交流群：470748556\n密码：2023730\n服务器:103.40.14.91:42275\n备用:114.66.28.186:45689"
-  },
-  {
     "repo": "trmuhittin/mindtranslator",
     "internalName": "mindtranslator",
     "name": "MindTranslator",
@@ -3470,6 +3456,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "[#ff3030]// SIGNAL LOG //[]\n\n[#9b9b9b]Origin:[] [#ff0000]UNDETERMINED[]\n[#9b9b9b]Source:[] [#ff3030]UNKNOWN[]\n[#9b9b9b]Classification:[] [#ff8a24]UNIDENTIFIED[]\n\n[#e0e0e0]Something has appeared beyond the known territories of Erekir.[]\n\n[#ff8a24]New sectors have been discovered.[]\n[#00d9ff]Unfamiliar environments have been recorded.[]\n[#00d9ff]Unknown anomalies have been detected.[]\n\n[#e0e0e0]Explore the forgotten regions of [#ff8a24]Erekir[],\nuncover the secrets hidden within its uncharted sectors,\nand follow the signal to discover what lies beyond the known frontier.[]\n\n[#ff8a24]NEW TECHNOLOGIES DETECTED[]\n\n[#00d9ff]• New blocks[]\n[#00d9ff]• New turrets[]\n[#00d9ff]• New resources and technologies[]\n[#00d9ff]• New sectors and planet to explore[]\n\n[#ff3030]WARNING:[]\n[#cfcfcf]The source remains unidentified.[]\n[#cfcfcf]The signal is still active.[]\n\n[#777777]Proceed with caution.[]\n\n\n[#8a8a8a]Languages:[] [#00d9ff]English[], [#ff8a24]Russian[]"
+  },
+  {
+    "repo": "youming66681/magic",
+    "internalName": "magic",
+    "name": "幻境/magical",
+    "version": "0.21",
+    "hidden": false,
+    "author": "幻境模组制作团队",
+    "lastUpdated": "2027-01-02T04:56:31Z",
+    "stars": 5,
+    "minGameVersion": "159",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "幻境永无止境\n模组交流群：470748556\n密码：2023730\n服务器:103.40.14.91:42275\n备用:114.66.28.186:45689"
   },
   {
     "repo": "koctz34/canvases",
@@ -4156,6 +4156,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Endustry brings Minecraft's End dimension into Mindustry with Planet Enderia, Endore/Cyllium/Amberite ores, Endoflurin pools, Endapult island launchers, flying Endermites, turrets, reactors, and custom background music."
+  },
+  {
+    "repo": "meleych/modding-tools-melu",
+    "internalName": "modding-tools-melu",
+    "name": "Mod editor",
+    "version": "Build 6",
+    "hidden": false,
+    "author": "@Melushka_frr & Claude",
+    "lastUpdated": "2027-01-01T14:14:45Z",
+    "stars": 4,
+    "minGameVersion": "159",
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "(Vibecoded)\nThis mod adds few tools what can help with modding"
   },
   {
     "repo": "oleksiy1409liut/periodic-overhaul",
@@ -4956,20 +4970,6 @@
     "description": "3D visualizer of 2D space"
   },
   {
-    "repo": "idupe/delivarica-mod",
-    "internalName": "delivarica-mod",
-    "name": "Delivarica",
-    "version": "v0.1",
-    "hidden": false,
-    "author": "[#e06c4f]Remind[][#fed570]Team[] [#808080][]",
-    "lastUpdated": "2026-12-28T03:38:27Z",
-    "stars": 3,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
-  },
-  {
     "repo": "determination-wind/pinyinsearchsupport",
     "internalName": "pinyinsearchsupport-dev",
     "name": "PinyinSearchSupport / 拼音搜索支持",
@@ -5012,20 +5012,6 @@
     "description": "A companion mod for Kotlin based mods and plugins."
   },
   {
-    "repo": "meleych/modding-tools-melu",
-    "internalName": "modding-tools-melu",
-    "name": "Mod editor",
-    "version": "Build 6",
-    "hidden": false,
-    "author": "@Melushka_frr & Claude",
-    "lastUpdated": "2027-01-01T14:14:45Z",
-    "stars": 3,
-    "minGameVersion": "159",
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "(Vibecoded)\nThis mod adds few tools what can help with modding"
-  },
-  {
     "repo": "dark-matter-yt/mobile-tools",
     "internalName": "mobile-tools",
     "name": "Mobile Tools",
@@ -5038,20 +5024,6 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Quick bar + tabbed menu: help builders, build planner, auto mine, auto Heal, speed boost (works best ofline) , anti-grief, rebuild, overlays, and user detection."
-  },
-  {
-    "repo": "lethyle/mindustry-coach",
-    "internalName": "mindustry-coach",
-    "name": "Mindustry Coach [WIP]",
-    "version": "1.0.0-beta.2",
-    "hidden": true,
-    "author": "Lethyle",
-    "lastUpdated": "2027-01-01T19:23:53Z",
-    "stars": 3,
-    "minGameVersion": "160.9",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "Place drills and edit conveyor routes before building. Press Ctrl+P to select a vein, compare drill layouts and check delivery rates. Drag conveyors to move them or Ctrl+drag to add a branch. Queue the full plan or build it in stages. Desktop only. Disabled in PvP."
   },
   {
     "repo": "teku-191/eactorio",
@@ -5071,10 +5043,10 @@
     "repo": "alexban01/depthustry",
     "internalName": "depthustry",
     "name": "Depthustry",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "hidden": true,
     "author": "ofetios",
-    "lastUpdated": "2027-01-01T20:23:44Z",
+    "lastUpdated": "2027-01-02T02:19:30Z",
     "stars": 3,
     "minGameVersion": "160.9",
     "hasScripts": false,
@@ -5088,12 +5060,40 @@
     "version": "0.7",
     "hidden": false,
     "author": "DNAlly/penguip\nSound wave sprite from Asthosus\nRho shoot SFX from Napelus\nMelee tree shoot SFX from Exoprosopa",
-    "lastUpdated": "2027-01-01T21:13:19Z",
+    "lastUpdated": "2027-01-02T04:15:14Z",
     "stars": 3,
     "minGameVersion": "159",
     "hasScripts": true,
     "hasJava": false,
     "description": "Very DaF! based mod. Don't ask what that is.\nIn terms of content, the mod adds a new planet, Keisuris.\nA madman's creation, born of the fusion of many worlds.\nThe mod aims to strive for a unique experience compared to other mods.\nIt is in heavy beta as of current, and starring is greatly appreciated.\nThe core content has been finished. More will be added later, but now, the next step is the campaign."
+  },
+  {
+    "repo": "idupe/delivarica-mod",
+    "internalName": "delivarica-mod",
+    "name": "Delivarica",
+    "version": "v0.1",
+    "hidden": false,
+    "author": "[#e06c4f]Remind[][#fed570]Team[] [#808080][]",
+    "lastUpdated": "2027-01-02T04:33:03Z",
+    "stars": 3,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "[#fed570]Delivarica...[][#ffffff][] Everyone loves a good campaign on a brand-new planet. We know how annoying those [#fed570]cookie-cutter JSON mods[][#ffffff][] can get, so... Our mod brings a full-fledged playable planet to the table:\n\n• [#fed570]Brand-new, unique mechanics[][#ffffff][] (WIP)\n• [#fed570]40+ sectors[][#ffffff][] (WIP)\n• [#fed570]Custom polished visuals[][#ffffff][] (WIP)\n\nWe really went all out to pack this with as much awesome gameplay as possible. As this is our team's [#fed570]first-ever Java project[][#ffffff][], we'd hugely appreciate any feedback you've got!\n\n\n[#ffffff]-[] [#fed570] AUTHORS[] [#ffffff]-[]\n\n[#ffffff][] [#787878]Splinter[]  (Split)[#ffffff][] \n[#ffffff][]i[#d6cc94]Ð[][#cfbd5b]u[][#d1b930]p[#ffca2b]e[][#ffffff][]\n[#bd0029]Charizard[][#ffffff][]\n[#0052f7]Me[][#39a5f7]ch[][#39bbf7]an[][#00f7d2]ic[][#ffffff][]\n[#6ae861]Yartera[][#ffffff][]\n[#b681db]深[][#4d2e63]淵[][#ffffff][]\n\n\n[#ffffff]-[] [#fed570] SPECIAL THANKS [#ffffff]-[]\n\n[#fed570][] [#ffffff]Bloody Ocean[]\n[#fed570][] [#ffffff]Afarius[]"
+  },
+  {
+    "repo": "lethyle/mindustry-coach",
+    "internalName": "mindustry-coach",
+    "name": "Mindustry Coach [WIP]",
+    "version": "1.0.0-beta.2",
+    "hidden": true,
+    "author": "Lethyle",
+    "lastUpdated": "2027-01-02T04:53:56Z",
+    "stars": 3,
+    "minGameVersion": "160.9",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Place drills and edit conveyor routes before building. Press Ctrl+P to select a vein, compare drill layouts and check delivery rates. Drag conveyors to move them or Ctrl+drag to add a branch. Queue the full plan or build it in stages. Desktop only. Disabled in PvP."
   },
   {
     "repo": "leyn-pl/iconpicker",
@@ -6404,10 +6404,10 @@
     "version": "0.1",
     "hidden": false,
     "author": "EchoSlayer",
-    "lastUpdated": "2027-01-01T23:17:07Z",
+    "lastUpdated": "2027-01-02T04:21:26Z",
     "stars": 2,
     "minGameVersion": "136",
-    "hasScripts": false,
+    "hasScripts": true,
     "hasJava": false,
     "description": "Minecraft mod content release. 2/13 maps done. I have a forum for this on the mindustry discord if you want to check it out and see what im working on, suggest features or changes, help with mapping (please), see what I have planned, give feedback or just chill. \n Note existing some existing content WILL break when I switch dependencies from hjson++ to multicrafter for several reasons. \n https://discord.com/channels/391020510269669376/1583721832463470722 \n"
   },
@@ -8638,20 +8638,6 @@
     "description": "Красивые эффекты: новый вид пуль и снарядов, новый луч Испепелителя, всплески жидкостей, строительство/удаление, динамический свет, красивые планеты и космос, новые звуки, анимированное меню, текстуры жидкостей, силовые купола, красивая погода, следы юнитов, полоски здоровья и цифры урона, импульсы по линиям передач и искры на поворотах конвейеров, переключатель качества и совершенно новый интерфейс «Призма» (скошенные панели, плавные анимации окон и кнопок) с 7 темами."
   },
   {
-    "repo": "teku-191/momiji-tekulib",
-    "internalName": "momiji-lib",
-    "name": "MomijiLib",
-    "version": "1.9.2",
-    "hidden": false,
-    "author": "[sky]Momiji142857[white]",
-    "lastUpdated": "2027-01-01T19:46:28Z",
-    "stars": 1,
-    "minGameVersion": "160",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "磨米机库.\n2026-10-18"
-  },
-  {
     "repo": "simussrsg/live-mod-manager",
     "internalName": "hotwire",
     "name": "Live Mod Manager",
@@ -8678,6 +8664,20 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "One mod with Multiblock (rotatable blocks of any shape), Research Labs (a separate research tree) and Corrosion & Hazards (corrosion, fire and explosions in pipes and conveyors)."
+  },
+  {
+    "repo": "teku-191/momiji-tekulib",
+    "internalName": "momiji-tekulib",
+    "name": "Momiji-TekuLib",
+    "version": "1.0.1",
+    "hidden": false,
+    "author": "[sky]Momiji142857[white]&Teku191&guiY",
+    "lastUpdated": "2027-01-02T04:10:38Z",
+    "stars": 1,
+    "minGameVersion": "160",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "这是一个mindustry模组支持库，由MomijiLib与Adaptive Core Database改进而来，用于为不会Java与JavaScript的Json模组开发者提供一些预制好的，可以被json调用的新功能\nThis is a 'Mindustry' mod support library, improved from 'MomijiLib' and 'Adaptive Core Database', intended to provide 'Json' mod developers who do not know 'Java' or 'JavaScript' with some prebuilt new features that can be called from 'json'."
   },
   {
     "repo": "lorendoscsharp/tzarbimbajava",
@@ -10276,20 +10276,6 @@
     "description": "Tap the lock key (default L) to lock on to an enemy unit or building and focus fire. Commands selected units via the vanilla network command path. / 按锁定键（默认 L）锁定敌方单位或建筑并集火，选中的指挥单位通过原版网络命令路径集火。"
   },
   {
-    "repo": "keainie77/mindustry-filter-rejoin",
-    "internalName": "filter-rejoin",
-    "name": "Chat Filter & Rejoin 聊天过滤 & 自动重连",
-    "version": "1.0",
-    "hidden": true,
-    "author": "七七~,DeepSeek",
-    "lastUpdated": "2026-12-19T02:06:48Z",
-    "stars": 0,
-    "minGameVersion": "160.7",
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "过滤服务器聊天与弹窗、掉线自动重连。\nFilters server chat and pop-up notifications, and automatically reconnects after a disconnect."
-  },
-  {
     "repo": "pproton96/actionpanel",
     "internalName": "action-panel",
     "name": "ActionPanel",
@@ -10722,5 +10708,19 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Новая эра индустрии и войны.\nДобавляет уникальные сплавы, вооружение и логистику.\n➤ Новые патроны, жидкости и производственные цепочки.\n➤ Сверхпрочные стены и мощные турели.\n➤ Улучшенные юниты и энергосистемы.\nВерсия 1.2 | Автор: god353"
+  },
+  {
+    "repo": "keainie77/mindustry-filter-rejoin",
+    "internalName": "filter-rejoin",
+    "name": "聊天过滤 & 自动重连 / Chat Filter & Rejoin",
+    "version": "1.0",
+    "hidden": true,
+    "author": "DeepSeek",
+    "lastUpdated": "2027-01-02T04:04:57Z",
+    "stars": 0,
+    "minGameVersion": "160.7",
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "过滤服务器聊天与弹窗、掉线自动重连。\nFilters server chat and pop-up notifications, and automatically reconnects after a disconnect."
   }
 ]
